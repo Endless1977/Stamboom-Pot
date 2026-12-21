@@ -1,0 +1,15 @@
+# Familiearchief Pot en Eland
+
+Website met stamboom, kwartierstaat en fotoalbum. Zonder server en zonder externe bibliotheken: open `index.html` of zet de map op een webserver.
+
+**Openbaar deel.** `data/stamboom.js` bevat alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren. Bij elke persoon staan de bronnen.
+
+**Privédeel.** Namen van levende familieleden en foto's staan niet in deze repo. Je opent ze in de site onder *Archief*. Ze blijven dan in je eigen browser. `.gitignore` houdt `prive*`, zips, GEDCOM-bestanden en de map `fotos/` buiten Git.
+
+**Zeker en onzeker.** Personen zonder akte of met een onbewezen verbinding zijn gemarkeerd. Zet *Toon ook onzekere lijnen* uit om alleen te zien wat vaststaat.
+
+Bronnen: Open Archieven (Collectie Overijssel, Drents Archief, AlleFriezen, BHIC, Stadsarchief Rotterdam) en Family Tree Keith van Arthur Keith op Genealogie Online.
+
+Het schild in de kop is een getekend vignet, geen historisch familiewapen. Lettertypen: Grenze en Alegreya Sans (SIL Open Font License, zie `fonts/`).
+
+Een Endless-productie.

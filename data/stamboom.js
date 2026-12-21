@@ -1,0 +1,1146 @@
+// Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
+// De rest staat hier als "afgeschermd". Hun namen staan alleen in het privébestand, dat nooit in deze repo hoort.
+window.STAMBOOM = {
+ "uitgave": "2026-12-21a",
+ "start": "k1",
+ "personen": [
+  {
+   "id": "k1",
+   "geslacht": "m",
+   "afgeschermd": true,
+   "vader": "k2",
+   "moeder": "k3"
+  },
+  {
+   "id": "k2",
+   "geslacht": "m",
+   "afgeschermd": true,
+   "vader": "k4",
+   "moeder": "k5"
+  },
+  {
+   "id": "k3",
+   "geslacht": "v",
+   "afgeschermd": true,
+   "vader": "k6",
+   "moeder": "k7"
+  },
+  {
+   "id": "k7",
+   "geslacht": "v",
+   "afgeschermd": true
+  },
+  {
+   "id": "k4",
+   "voornamen": "Arend",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "geb": "31-10-1899",
+   "gebplaats": "Avereest",
+   "beroep": "Arbeider",
+   "notitie": "Zijn overlijden is nog niet gevonden.",
+   "vader": "k8",
+   "moeder": "k9",
+   "huwelijken": [
+    {
+     "partner": "k5",
+     "datum": "31-07-1925",
+     "plaats": "Avereest"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 31-07-1925, akte 54",
+     "url": "https://www.openarchieven.nl/hco:9AB2A992-7F92-4F6F-BF4C-D82BD24E4EB4"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Avereest, akte 158",
+     "url": "https://www.openarchieven.nl/hco:31D950F8-78E7-40B0-9C8A-8547C936354A"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Bevestigd door de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "voornamen": "Geesje",
+   "achternaam": "Wieten",
+   "geslacht": "v",
+   "gebplaats": "Avereest",
+   "beroep": "Dienstbode",
+   "notitie": "Haar geboortedatum is nog niet gevonden.\n\nIn de familie wordt verteld dat Wieten vroeger Tuinier heette en uit Gaasterland kwam. Het Friese deel klopt, maar het loopt via haar moeder: Hendrika Zagers, Antje Schokker en dan Bontje Geerts Tuinier, geboren in Balk. Voor een naamswissel van Tuinier naar Wieten is geen akte gevonden.",
+   "vader": "k10",
+   "moeder": "k11",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 31-07-1925, akte 54",
+     "url": "https://www.openarchieven.nl/hco:9AB2A992-7F92-4F6F-BF4C-D82BD24E4EB4"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Bevestigd door de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "voornamen": "Rocus of Hendrik",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "1917 of 1919",
+   "gebplaats": "Rotterdam",
+   "onzeker": true,
+   "notitie": "Jan Eland en Willemina Voogt kregen twee zonen van wie de geboorteakte is gevonden: Rocus (26 maart 1917) en Hendrik (8 januari 1919). Welke van de twee in deze lijn hoort, moet de familie nog bevestigen. Voor de voorouders maakt het niet uit: ze hebben dezelfde ouders.",
+   "vader": "k12",
+   "moeder": "k13",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Verteld door de familie, december 2026"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Geboorte Rocus Eland, Rotterdam 26-03-1917, akte 3087",
+     "url": "https://www.openarchieven.nl/srt:FDBD1C4C-072B-4714-A5A5-85DA67D01369"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Geboorte Hendrik Eland, Rotterdam 08-01-1919, akte 257",
+     "url": "https://www.openarchieven.nl/srt:C4315676-3B86-485F-B16D-D0DA1BFE26FC"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "voornamen": "Jacobus",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "geb": "25-07-1859",
+   "gebplaats": "Avereest",
+   "ovl": "17-05-1944",
+   "ovlplaats": "Avereest",
+   "beroep": "Arbeider, later rietdekker",
+   "notitie": "Hij trouwde op zijn 26e verjaardag.",
+   "vader": "k16",
+   "moeder": "k17",
+   "huwelijken": [
+    {
+     "partner": "k9",
+     "datum": "25-07-1885",
+     "plaats": "Avereest"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Avereest 25-07-1859, akte 131",
+     "url": "https://www.openarchieven.nl/hco:BBF54729-AE0D-44A2-98F8-774E40EBC7F7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
+     "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest, akte 55",
+     "url": "https://www.openarchieven.nl/hco:33B02882-87FC-4913-A807-828B33D4F17B"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "voornamen": "Truidje",
+   "achternaam": "Rolleman",
+   "geslacht": "v",
+   "geb": "ca. 1861",
+   "gebplaats": "Ambt Hardenberg",
+   "ovl": "21-01-1942",
+   "ovlplaats": "Avereest",
+   "beroep": "Dienstmeid",
+   "notitie": "Ook gespeld als Truitje.",
+   "vader": "k18",
+   "moeder": "k19",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
+     "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest, akte 4",
+     "url": "https://www.openarchieven.nl/hco:8805E10B-A568-4689-9A35-4950B91EDA99"
+    }
+   ]
+  },
+  {
+   "id": "k8a",
+   "voornamen": "Jentje",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "geb": "25-10-1885",
+   "gebplaats": "Avereest",
+   "ovl": "16-06-1971",
+   "ovlplaats": "Avereest",
+   "notitie": "Partner: Jakop van der Hulst.",
+   "vader": "k8",
+   "moeder": "k9",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest, akte 31",
+     "url": "https://www.openarchieven.nl/hco:EB6CB1DB-9156-4776-97C5-836B64C49828"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "voornamen": "Derk Jan",
+   "achternaam": "Wieten",
+   "geslacht": "m",
+   "geb": "27-01-1870",
+   "gebplaats": "Avereest",
+   "ovl": "31-05-1947",
+   "ovlplaats": "Avereest",
+   "beroep": "Arbeider",
+   "vader": "k20",
+   "moeder": "k21",
+   "huwelijken": [
+    {
+     "partner": "k11",
+     "datum": "28-04-1893",
+     "plaats": "Avereest"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Avereest, akte 15",
+     "url": "https://www.openarchieven.nl/hco:725FDB2E-E800-492C-B25F-351D3F8C871F"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 28-04-1893, akte 15",
+     "url": "https://www.openarchieven.nl/hco:3E29215C-524C-4288-8466-FF6D30571321"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest, akte 76",
+     "url": "https://www.openarchieven.nl/hco:1CE89F2D-E7E6-4679-9F55-00AE13FCEAA9"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "voornamen": "Hendrika",
+   "achternaam": "Zagers",
+   "geslacht": "v",
+   "geb": "14-01-1869",
+   "gebplaats": "Dedemsvaart (Ambt Hardenberg)",
+   "ovl": "22-12-1943",
+   "ovlplaats": "Avereest",
+   "beroep": "Dienstbode",
+   "notitie": "In haar overlijdensakte heet haar moeder Antje Scholten. Haar geboorteakte en trouwakte zeggen Schokker.",
+   "vader": "k22",
+   "moeder": "k23",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Ambt Hardenberg, akte 9",
+     "url": "https://www.openarchieven.nl/hco:B104FD31-67FB-40A1-9D1C-A1B31C650CD4"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 28-04-1893, akte 15",
+     "url": "https://www.openarchieven.nl/hco:3E29215C-524C-4288-8466-FF6D30571321"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest, akte 96",
+     "url": "https://www.openarchieven.nl/hco:1FE0CF80-9361-4918-BBE6-21C014BA4AB0"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "voornamen": "Jan",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "12-12-1895",
+   "gebplaats": "Rotterdam",
+   "ovl": "13-09-1946",
+   "ovlplaats": "Rotterdam",
+   "notitie": "Het huwelijk met Willemina Voogt werd op 25 februari 1927 ontbonden door de rechtbank in Rotterdam. Volgens een online stamboom hertrouwde hij in 1935 met Hendrika Bartelink. Ook zijn sterfdatum komt uit die stamboom.",
+   "vader": "k24",
+   "moeder": "k25",
+   "huwelijken": [
+    {
+     "partner": "k13",
+     "datum": "26-10-1916",
+     "plaats": "Klundert"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
+     "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Inschrijving echtscheiding Klundert 25-02-1928, akte 5",
+     "url": "https://www.openarchieven.nl/bhi:95dc5368-0a2a-3c38-b0ab-685391cad614"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Rotterdam, 1880-1940",
+     "url": "https://www.openarchieven.nl/srt:8DD4F0E1-8060-4E0E-9525-6C0C2A9EEF9D"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Bevestigd door de familie, december 2026"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "voornamen": "Willemina",
+   "achternaam": "Voogt",
+   "geslacht": "v",
+   "roepnaam": "Mien",
+   "geb": "12-05-1898",
+   "gebplaats": "Klundert",
+   "ovl": "1980",
+   "notitie": "Haar roepnaam en sterfjaar komen uit een online stamboom.",
+   "vader": "k26",
+   "moeder": "k27",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
+     "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Inschrijving echtscheiding Klundert 25-02-1928, akte 5",
+     "url": "https://www.openarchieven.nl/bhi:95dc5368-0a2a-3c38-b0ab-685391cad614"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Gezinskaart Rotterdam, 1880-1940",
+     "url": "https://www.openarchieven.nl/srt:8DD4F0E1-8060-4E0E-9525-6C0C2A9EEF9D"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
+    }
+   ]
+  },
+  {
+   "id": "k16",
+   "voornamen": "Arend",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "geb": "ca. 1828",
+   "gebplaats": "Avereest",
+   "beroep": "Rietdekker",
+   "vader": "k32",
+   "moeder": "k33",
+   "huwelijken": [
+    {
+     "partner": "k17",
+     "datum": "03-05-1855",
+     "plaats": "Avereest"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
+     "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
+     "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    }
+   ]
+  },
+  {
+   "id": "k17",
+   "voornamen": "Jeltje (Jantje)",
+   "achternaam": "Omvlee",
+   "geslacht": "v",
+   "geb": "08-06-1834",
+   "gebplaats": "Ambt Ommen",
+   "notitie": "In haar trouwakte van 1855 heet zij Jeltje, in latere akten Jantje. Dat het dezelfde vrouw is, is vrijwel zeker: haar vader heette Jacobus, net als haar zoon. Haar geboorte was niet in het register ingeschreven.",
+   "vader": "k34",
+   "moeder": "k35",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
+     "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
+     "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    }
+   ]
+  },
+  {
+   "id": "k18",
+   "voornamen": "Hendrik",
+   "achternaam": "Rolleman",
+   "geslacht": "m",
+   "geb": "ca. 1830",
+   "gebplaats": "Diffelen (Ambt Hardenberg)",
+   "beroep": "Boerenknecht, later landbouwer",
+   "vader": "k36",
+   "moeder": "k37",
+   "huwelijken": [
+    {
+     "partner": "k19",
+     "datum": "21-11-1856",
+     "plaats": "Ambt Hardenberg"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Ambt Hardenberg 21-11-1856, akte 46",
+     "url": "https://www.openarchieven.nl/hco:20424E6F-DC13-4B22-8553-262F7D68D9E8"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
+     "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    }
+   ]
+  },
+  {
+   "id": "k19",
+   "voornamen": "Hendrikjen",
+   "achternaam": "Veltman",
+   "geslacht": "v",
+   "geb": "ca. 1831",
+   "gebplaats": "Rheezerveen (Ambt Hardenberg)",
+   "vader": "k38",
+   "moeder": "k39",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Ambt Hardenberg 21-11-1856, akte 46",
+     "url": "https://www.openarchieven.nl/hco:20424E6F-DC13-4B22-8553-262F7D68D9E8"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
+     "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    }
+   ]
+  },
+  {
+   "id": "k20",
+   "voornamen": "Klaas",
+   "achternaam": "Wieten",
+   "geslacht": "m",
+   "geb": "ca. 1831",
+   "gebplaats": "Meppel",
+   "beroep": "Arbeider",
+   "vader": "k40",
+   "moeder": "k41",
+   "huwelijken": [
+    {
+     "partner": "k21",
+     "datum": "29-04-1864",
+     "plaats": "Avereest"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 29-04-1864, akte 22",
+     "url": "https://www.openarchieven.nl/hco:B9CBF2B5-BC81-4FD9-8014-67170F58E35A"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 28-04-1893, akte 15",
+     "url": "https://www.openarchieven.nl/hco:3E29215C-524C-4288-8466-FF6D30571321"
+    }
+   ]
+  },
+  {
+   "id": "k21",
+   "voornamen": "Janna",
+   "achternaam": "van Telgen",
+   "geslacht": "v",
+   "geb": "ca. 1840",
+   "gebplaats": "Heino",
+   "vader": "k42",
+   "moeder": "k43",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 29-04-1864, akte 22",
+     "url": "https://www.openarchieven.nl/hco:B9CBF2B5-BC81-4FD9-8014-67170F58E35A"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 28-04-1893, akte 15",
+     "url": "https://www.openarchieven.nl/hco:3E29215C-524C-4288-8466-FF6D30571321"
+    }
+   ]
+  },
+  {
+   "id": "k22",
+   "voornamen": "Douwe Tjerks",
+   "achternaam": "Zagers",
+   "geslacht": "m",
+   "geb": "ca. 1844",
+   "gebplaats": "Den Helder",
+   "beroep": "Landbouwer, later arbeider",
+   "vader": "k44",
+   "moeder": "k45",
+   "huwelijken": [
+    {
+     "partner": "k23",
+     "datum": "04-04-1868",
+     "plaats": "Zuidwolde"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Zuidwolde 04-04-1868, akte 5",
+     "url": "https://www.openarchieven.nl/dar:f517eba6-b6e8-4d8f-b127-a97a159cef0c"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 28-04-1893, akte 15",
+     "url": "https://www.openarchieven.nl/hco:3E29215C-524C-4288-8466-FF6D30571321"
+    }
+   ]
+  },
+  {
+   "id": "k23",
+   "voornamen": "Antje",
+   "achternaam": "Schokker",
+   "geslacht": "v",
+   "geb": "13-03-1849",
+   "gebplaats": "Dedemsvaart (Ambt Hardenberg)",
+   "vader": "k46",
+   "moeder": "k47",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Ambt Hardenberg, akte 38",
+     "url": "https://www.openarchieven.nl/hco:15D190BD-25D1-4337-BFF1-91C572F2D667"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Zuidwolde 04-04-1868, akte 5",
+     "url": "https://www.openarchieven.nl/dar:f517eba6-b6e8-4d8f-b127-a97a159cef0c"
+    }
+   ]
+  },
+  {
+   "id": "k24",
+   "voornamen": "Rocus",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "04-07-1857",
+   "gebplaats": "Klundert",
+   "ovl": "23-07-1919",
+   "ovlplaats": "Rotterdam",
+   "notitie": "De trouwakte van zijn zoon Jan bewijst dat hij diens vader is. De data komen uit een online stamboom. Volgens die stamboom was hij eerder getrouwd met Johanna Spuijbroek (1855-1894).",
+   "vader": "k48",
+   "moeder": "k49",
+   "huwelijken": [
+    {
+     "partner": "k25",
+     "datum": "18-09-1895",
+     "plaats": "Rotterdam"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
+     "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k25",
+   "voornamen": "Anna Maria",
+   "achternaam": "Röttger",
+   "geslacht": "v",
+   "geb": "1853",
+   "ovl": "1927",
+   "notitie": "De jaartallen komen uit een online stamboom.",
+   "vader": "k50",
+   "moeder": "k51",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
+     "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k26",
+   "voornamen": "Hendrik",
+   "achternaam": "Voogt",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k27"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
+     "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    }
+   ]
+  },
+  {
+   "id": "k27",
+   "voornamen": "Johanna",
+   "achternaam": "Hartman",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
+     "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    }
+   ]
+  },
+  {
+   "id": "k32",
+   "voornamen": "Jannes",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "beroep": "Rietdekker",
+   "notitie": "De oudste Pot die tot nu toe is gevonden. Jannes, zijn zoon Arend en zijn kleinzoon Jacobus waren alle drie rietdekker.\n\nFamilielegende, weerlegd: de familie zou afstammen van Pol Pot. Dat kan niet via de naam, want Pol Pot was een schuilnaam. Hij heette Saloth Sâr en werd in 1925 in Cambodja geboren. Toen dekten de Potten in Avereest al generaties lang daken.",
+   "huwelijken": [
+    {
+     "partner": "k33"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
+     "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    },
+    {
+     "soort": "naslag",
+     "tekst": "Pol Pot, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pol_Pot"
+    }
+   ]
+  },
+  {
+   "id": "k33",
+   "voornamen": "Jannegien",
+   "achternaam": "Willems",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
+     "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    }
+   ]
+  },
+  {
+   "id": "k34",
+   "voornamen": "Jacobus",
+   "achternaam": "Omvlee",
+   "geslacht": "m",
+   "beroep": "Landbouwer",
+   "huwelijken": [
+    {
+     "partner": "k35"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
+     "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    }
+   ]
+  },
+  {
+   "id": "k35",
+   "voornamen": "Jeltje Jans",
+   "achternaam": "Oostenbrink",
+   "geslacht": "v",
+   "beroep": "Landbouwster",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
+     "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    }
+   ]
+  },
+  {
+   "id": "k36",
+   "voornamen": "Teunis",
+   "achternaam": "Rolleman",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k37"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Ambt Hardenberg 21-11-1856, akte 46",
+     "url": "https://www.openarchieven.nl/hco:20424E6F-DC13-4B22-8553-262F7D68D9E8"
+    }
+   ]
+  },
+  {
+   "id": "k37",
+   "voornamen": "Hendrikjen",
+   "achternaam": "Olsman",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Ambt Hardenberg 21-11-1856, akte 46",
+     "url": "https://www.openarchieven.nl/hco:20424E6F-DC13-4B22-8553-262F7D68D9E8"
+    }
+   ]
+  },
+  {
+   "id": "k38",
+   "voornamen": "Hendrik",
+   "achternaam": "Veltman",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k39"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Ambt Hardenberg 21-11-1856, akte 46",
+     "url": "https://www.openarchieven.nl/hco:20424E6F-DC13-4B22-8553-262F7D68D9E8"
+    }
+   ]
+  },
+  {
+   "id": "k39",
+   "voornamen": "Jennigjen",
+   "achternaam": "Veltman",
+   "geslacht": "v",
+   "beroep": "Landbouwersche",
+   "notitie": "Zij heeft in de akte dezelfde achternaam als haar man.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Ambt Hardenberg 21-11-1856, akte 46",
+     "url": "https://www.openarchieven.nl/hco:20424E6F-DC13-4B22-8553-262F7D68D9E8"
+    }
+   ]
+  },
+  {
+   "id": "k40",
+   "voornamen": "Jan Danen Konink",
+   "achternaam": "Wieten",
+   "geslacht": "m",
+   "beroep": "Timmerman",
+   "notitie": "Uit te zoeken: waar komt de naam Wieten vandaan? In de familie wordt verteld dat Wieten vroeger Tuinier heette. Daarvan is nog geen bewijs gevonden.",
+   "huwelijken": [
+    {
+     "partner": "k41"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 29-04-1864, akte 22",
+     "url": "https://www.openarchieven.nl/hco:B9CBF2B5-BC81-4FD9-8014-67170F58E35A"
+    }
+   ]
+  },
+  {
+   "id": "k41",
+   "voornamen": "Jentien",
+   "achternaam": "Wolf",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 29-04-1864, akte 22",
+     "url": "https://www.openarchieven.nl/hco:B9CBF2B5-BC81-4FD9-8014-67170F58E35A"
+    }
+   ]
+  },
+  {
+   "id": "k42",
+   "voornamen": "Jan",
+   "achternaam": "van Telgen",
+   "geslacht": "m",
+   "beroep": "Arbeider",
+   "huwelijken": [
+    {
+     "partner": "k43"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 29-04-1864, akte 22",
+     "url": "https://www.openarchieven.nl/hco:B9CBF2B5-BC81-4FD9-8014-67170F58E35A"
+    }
+   ]
+  },
+  {
+   "id": "k43",
+   "voornamen": "Derkje",
+   "achternaam": "Meibergs",
+   "geslacht": "v",
+   "notitie": "In een andere akte staat zij als Derkien Meiberg.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Avereest 29-04-1864, akte 22",
+     "url": "https://www.openarchieven.nl/hco:B9CBF2B5-BC81-4FD9-8014-67170F58E35A"
+    }
+   ]
+  },
+  {
+   "id": "k44",
+   "voornamen": "Evert",
+   "achternaam": "Zagers",
+   "geslacht": "m",
+   "ovl": "voor april 1868",
+   "huwelijken": [
+    {
+     "partner": "k45"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Zuidwolde 04-04-1868, akte 5",
+     "url": "https://www.openarchieven.nl/dar:f517eba6-b6e8-4d8f-b127-a97a159cef0c"
+    }
+   ]
+  },
+  {
+   "id": "k45",
+   "voornamen": "Hendrika Douwes",
+   "achternaam": "de Jong",
+   "geslacht": "v",
+   "beroep": "Landbouwster",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Zuidwolde 04-04-1868, akte 5",
+     "url": "https://www.openarchieven.nl/dar:f517eba6-b6e8-4d8f-b127-a97a159cef0c"
+    }
+   ]
+  },
+  {
+   "id": "k46",
+   "voornamen": "Klaas Gerrits",
+   "achternaam": "Schokker",
+   "geslacht": "m",
+   "geb": "ca. 1817",
+   "gebplaats": "Oudehaske",
+   "beroep": "Arbeider en turfmaker",
+   "notitie": "Kort na het huwelijk verhuisde het paar van Friesland naar Dedemsvaart, waar hij turfmaker werd.",
+   "vader": "k92",
+   "moeder": "k93",
+   "huwelijken": [
+    {
+     "partner": "k47",
+     "datum": "16-01-1840",
+     "plaats": "Hemelumer Oldeferd"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+     "url": "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Zuidwolde 04-04-1868, akte 5",
+     "url": "https://www.openarchieven.nl/dar:f517eba6-b6e8-4d8f-b127-a97a159cef0c"
+    }
+   ]
+  },
+  {
+   "id": "k47",
+   "voornamen": "Bontje Geerts",
+   "achternaam": "Tuinier",
+   "geslacht": "v",
+   "geb": "ca. 1813",
+   "gebplaats": "Balk (Gaasterland)",
+   "beroep": "Arbeidster",
+   "notitie": "Zij is het bewezen Friese spoor in deze familie. Op 18 maart 1838 deed zij belijdenis in de hervormde kerk van Oudega en Kolderwolde. Op 3 februari 1840, ruim twee weken na haar trouwdag, vertrok zij naar Dedemsvaart.\n\nHet lidmatenregister noemt haar man Jentje Gerrits Schokker, de trouwakte Klaas Gerrits.",
+   "vader": "k94",
+   "moeder": "k95",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+     "url": "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Zuidwolde 04-04-1868, akte 5",
+     "url": "https://www.openarchieven.nl/dar:f517eba6-b6e8-4d8f-b127-a97a159cef0c"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Lidmatenregister Hervormde Gemeente Oudega en Kolderwolde",
+     "url": "https://www.openarchieven.nl/frl:e0b29007-5ece-47a0-9c73-cf74fe2a8187"
+    }
+   ]
+  },
+  {
+   "id": "k48",
+   "voornamen": "Rokus",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "1827",
+   "ovl": "1915",
+   "vader": "k96",
+   "moeder": "k97",
+   "huwelijken": [
+    {
+     "partner": "k49"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k49",
+   "voornamen": "Pieternella",
+   "achternaam": "den Hollander",
+   "geslacht": "v",
+   "geb": "1830",
+   "ovl": "1874",
+   "vader": "k98",
+   "moeder": "k99",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k50",
+   "voornamen": "Christiaan Fredrick",
+   "achternaam": "Röttger",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k51"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
+    }
+   ]
+  },
+  {
+   "id": "k51",
+   "voornamen": "Alida Maria",
+   "achternaam": "Hanegraaff",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
+    }
+   ]
+  },
+  {
+   "id": "k92",
+   "voornamen": "Gerrit Cornelis",
+   "achternaam": "Schokker",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k93"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+     "url": "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+    }
+   ]
+  },
+  {
+   "id": "k93",
+   "voornamen": "Geesjen Hendriks",
+   "achternaam": "Beute",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+     "url": "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+    }
+   ]
+  },
+  {
+   "id": "k94",
+   "voornamen": "Geert Annes",
+   "achternaam": "Tuinier",
+   "geslacht": "m",
+   "notitie": "Zijn vader heette waarschijnlijk Anne: Annes betekent zoon van Anne.",
+   "huwelijken": [
+    {
+     "partner": "k95"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+     "url": "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+    }
+   ]
+  },
+  {
+   "id": "k95",
+   "voornamen": "Antje Pieters",
+   "achternaam": "Staperda",
+   "geslacht": "v",
+   "notitie": "Een andere akte noemt haar Antje Pieters Stap.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+     "url": "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+    }
+   ]
+  },
+  {
+   "id": "k96",
+   "voornamen": "Rocus Corneliszn",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "1794",
+   "ovl": "1857",
+   "huwelijken": [
+    {
+     "partner": "k97"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k97",
+   "voornamen": "Adriana Klasina",
+   "achternaam": "Kerkhof",
+   "geslacht": "v",
+   "geb": "1792",
+   "ovl": "1840",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k98",
+   "voornamen": "Antonie",
+   "achternaam": "den Hollander",
+   "geslacht": "m",
+   "geb": "1798",
+   "ovl": "1861",
+   "huwelijken": [
+    {
+     "partner": "k99"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k99",
+   "voornamen": "Helena",
+   "achternaam": "den Lange",
+   "geslacht": "v",
+   "geb": "1801",
+   "ovl": "1867",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  }
+ ],
+ "fotos": []
+};
