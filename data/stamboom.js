@@ -1000,9 +1000,12 @@ window.STAMBOOM = {
    "voornamen": "Arend",
    "achternaam": "Pot",
    "geslacht": "m",
-   "geb": "ca. 1828",
+   "geb": "20-03-1828",
    "gebplaats": "Avereest",
-   "beroep": "Rietdekker",
+   "ovl": "19-12-1912",
+   "ovlplaats": "Ogden, Utah (Verenigde Staten)",
+   "beroep": "Arbeider en rietdekker",
+   "notitie": "De rietdekker uit Avereest die in Amerika stierf. Arend en zijn vrouw vertrokken op latere leeftijd naar Ogden in Utah. Daar werd hun naam als Pott geschreven.\n\nHun dochter Jentien stierf in 1882, en dochter Johanna trouwde in januari 1893 al in Utah. Het vertrek zelf is nog niet gevonden. Hun zonen Johannes en Jacobus bleven in Avereest.\n\nIn de familie wordt verteld dat er in Utah veel Potten wonen, in een mormoonse gemeenschap. Dat past bij deze gegevens: Ogden trok veel Nederlandse mormonen. Of Arend en Jeltje zelf lid waren van die kerk, is nog niet bewezen.\n\nVolgens de historische vereniging kregen zij elf kinderen. Zijn geboorte- en sterfdatum komen uit die stamboom.",
    "vader": "k32",
    "moeder": "k33",
    "huwelijken": [
@@ -1022,6 +1025,11 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
      "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
     }
    ]
   },
@@ -1030,9 +1038,12 @@ window.STAMBOOM = {
    "voornamen": "Jeltje (Jantje)",
    "achternaam": "Omvlee",
    "geslacht": "v",
+   "roepnaam": "Gertje (in Amerika)",
    "geb": "08-06-1834",
    "gebplaats": "Ambt Ommen",
-   "notitie": "In haar trouwakte van 1855 heet zij Jeltje, in latere akten Jantje. Dat het dezelfde vrouw is, is vrijwel zeker: haar vader heette Jacobus, net als haar zoon. Haar geboorte was niet in het register ingeschreven.",
+   "ovl": "09-12-1919",
+   "ovlplaats": "Ogden, Utah (Verenigde Staten)",
+   "notitie": "Zij werd 85 en ligt begraven in Ogden. In haar trouwakte van 1855 heet zij Jeltje, in latere Nederlandse akten Jantje. De historische vereniging in Hardenberg gaat ook uit van een en dezelfde vrouw. Haar geboorte was niet in het register ingeschreven. WikiTree noemt 8 juli als geboortedag, de trouwakte 8 juni.",
    "vader": "k34",
    "moeder": "k35",
    "bronnen": [
@@ -1045,6 +1056,103 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Avereest 25-07-1885, akte 35",
      "url": "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot en Jeltje Omvlee",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "WikiTree: Jeltje Omvlee, begraven in Ogden City Cemetery",
+     "url": "https://www.wikitree.com/wiki/Omvlee-6"
+    }
+   ]
+  },
+  {
+   "id": "k16a",
+   "voornamen": "Johannes",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "geb": "01-09-1857",
+   "gebplaats": "Dedemsvaart",
+   "ovl": "16-10-1943",
+   "ovlplaats": "Avereest",
+   "beroep": "Arbeider en rietdekker",
+   "notitie": "Bleef in Nederland. Partner: Maria Bokxem, getrouwd in 1887.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Johannes Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I92021.php"
+    }
+   ]
+  },
+  {
+   "id": "k16b",
+   "voornamen": "Willem",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "geb": "04-12-1861",
+   "gebplaats": "Dedemsvaart",
+   "notitie": "Uit te zoeken: ging hij mee naar Amerika?",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Willem Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I55689.php"
+    }
+   ]
+  },
+  {
+   "id": "k16c",
+   "voornamen": "Diena",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "geb": "1869",
+   "notitie": "In Amerika bekend als Diena Pott.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot en Jeltje Omvlee",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "WikiTree: Jeltje Omvlee, begraven in Ogden City Cemetery",
+     "url": "https://www.wikitree.com/wiki/Omvlee-6"
+    }
+   ]
+  },
+  {
+   "id": "k16d",
+   "voornamen": "Johanna",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "roepnaam": "Annie",
+   "geb": "06-03-1872",
+   "gebplaats": "Avereest",
+   "ovl": "22-02-1952",
+   "ovlplaats": "Escondido, Californie (Verenigde Staten)",
+   "notitie": "Trouwde op 23 januari 1893 in Weber County, Utah, met Pouwel van Komen (1865-1913). Zij kregen negen kinderen. Hun nakomelingen zijn dus verre familie in Amerika.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Johanna Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I98477.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "WikiTree: Johanna Pott",
+     "url": "https://www.wikitree.com/wiki/Pott-133"
     }
    ]
   },
@@ -1295,11 +1403,18 @@ window.STAMBOOM = {
    "voornamen": "Jannes",
    "achternaam": "Pot",
    "geslacht": "m",
-   "beroep": "Rietdekker",
-   "notitie": "De oudste Pot die tot nu toe is gevonden. Jannes, zijn zoon Arend en zijn kleinzoon Jacobus waren alle drie rietdekker.\n\nFamilielegende, weerlegd: de familie zou afstammen van Pol Pot. Dat kan niet via de naam, want Pol Pot was een schuilnaam. Hij heette Saloth Sâr en werd in 1925 in Cambodja geboren. Toen dekten de Potten in Avereest al generaties lang daken.",
+   "geb": "14-11-1791",
+   "gebplaats": "Nieuwleusen",
+   "ovl": "24-03-1867",
+   "ovlplaats": "Dedemsvaart",
+   "beroep": "Rietdekker, arbeider",
+   "vader": "k64",
+   "notitie": "Jannes, zijn zoon Arend en zijn kleinzoon Jacobus waren alle drie rietdekker.\n\nFamilielegende, weerlegd: de familie zou afstammen van Pol Pot. Dat kan niet via de naam, want Pol Pot was een schuilnaam. Hij heette Saloth Sâr en werd in 1925 in Cambodja geboren. Toen dekten de Potten in Avereest al generaties lang daken.",
    "huwelijken": [
     {
-     "partner": "k33"
+     "partner": "k33",
+     "datum": "10-06-1820",
+     "plaats": "Nieuwleusen"
     }
    ],
    "bronnen": [
@@ -1307,6 +1422,11 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
      "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Jannes Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6196.php"
     },
     {
      "soort": "naslag",
@@ -1317,14 +1437,71 @@ window.STAMBOOM = {
   },
   {
    "id": "k33",
-   "voornamen": "Jannegien",
-   "achternaam": "Willems",
+   "voornamen": "Jennegien Willems",
+   "achternaam": "Pot",
    "geslacht": "v",
+   "geb": "20-04-1795",
+   "gebplaats": "Nieuwleusen",
+   "ovl": "04-07-1863",
+   "ovlplaats": "Dedemsvaart",
+   "notitie": "Zij heette zelf ook Pot. In de trouwakte van haar zoon staat alleen Jannegien Willems: dochter van Willem.",
+   "vader": "k66",
+   "moeder": "k67",
    "bronnen": [
     {
      "soort": "akte",
      "tekst": "Huwelijk Avereest 03-05-1855, akte 15",
      "url": "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Jennegien Willems Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6197.php"
+    }
+   ]
+  },
+  {
+   "id": "k64",
+   "voornamen": "Jan",
+   "achternaam": "Podt",
+   "geslacht": "m",
+   "notitie": "De oudste Pot in deze lijn die tot nu toe is gevonden. Toen werd de naam nog als Podt geschreven.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Jannes Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6196.php"
+    }
+   ]
+  },
+  {
+   "id": "k66",
+   "voornamen": "Willem",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k67"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Jennegien Willems Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6197.php"
+    }
+   ]
+  },
+  {
+   "id": "k67",
+   "voornamen": "Janna",
+   "achternaam": "Alberts",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Historische Vereniging Hardenberg en Omgeving: Jennegien Willems Pot",
+     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6197.php"
     }
    ]
   },
