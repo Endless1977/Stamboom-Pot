@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen staan alleen in het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-21a",
+ "uitgave": "2026-12-21b",
  "start": "k1",
  "personen": [
   {
@@ -24,11 +24,6 @@ window.STAMBOOM = {
    "afgeschermd": true,
    "vader": "k6",
    "moeder": "k7"
-  },
-  {
-   "id": "k7",
-   "geslacht": "v",
-   "afgeschermd": true
   },
   {
    "id": "k4",
@@ -89,29 +84,299 @@ window.STAMBOOM = {
   },
   {
    "id": "k6",
-   "voornamen": "Rocus of Hendrik",
+   "voornamen": "Hendrik",
    "achternaam": "Eland",
    "geslacht": "m",
-   "geb": "1917 of 1919",
+   "geb": "08-01-1919",
    "gebplaats": "Rotterdam",
-   "onzeker": true,
-   "notitie": "Jan Eland en Willemina Voogt kregen twee zonen van wie de geboorteakte is gevonden: Rocus (26 maart 1917) en Hendrik (8 januari 1919). Welke van de twee in deze lijn hoort, moet de familie nog bevestigen. Voor de voorouders maakt het niet uit: ze hebben dezelfde ouders.",
+   "notitie": "Zijn overlijden is nog niet gevonden.",
+   "vader": "k12",
+   "moeder": "k13",
+   "huwelijken": [
+    {
+     "partner": "k7"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Rotterdam, akte 257",
+     "url": "https://www.openarchieven.nl/srt:C4315676-3B86-485F-B16D-D0DA1BFE26FC"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Bevestigd door de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k6a",
+   "voornamen": "Rocus",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "26-03-1917",
+   "gebplaats": "Rotterdam",
    "vader": "k12",
    "moeder": "k13",
    "bronnen": [
     {
-     "soort": "familie",
-     "tekst": "Verteld door de familie, december 2026"
-    },
-    {
-     "soort": "naslag",
-     "tekst": "Geboorte Rocus Eland, Rotterdam 26-03-1917, akte 3087",
+     "soort": "akte",
+     "tekst": "Geboorte Rotterdam, akte 3087",
      "url": "https://www.openarchieven.nl/srt:FDBD1C4C-072B-4714-A5A5-85DA67D01369"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "voornamen": "Maria Mathilda Johanna",
+   "achternaam": "Maas",
+   "geslacht": "v",
+   "geb": "1929",
+   "gebplaats": "Rotterdam",
+   "ovl": "2004",
+   "ovlplaats": "Rotterdam",
+   "notitie": "Mathilda wordt ook gespeld als Magtildis. Die naam komt van haar grootmoeder Van Anraad. Een tante, geboren in 1897, had precies dezelfde voornamen. Haar geboorteakte is nog niet openbaar.",
+   "vader": "k14",
+   "moeder": "k15",
+   "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Bevestigd door de familie, december 2026"
     },
     {
-     "soort": "naslag",
-     "tekst": "Geboorte Hendrik Eland, Rotterdam 08-01-1919, akte 257",
-     "url": "https://www.openarchieven.nl/srt:C4315676-3B86-485F-B16D-D0DA1BFE26FC"
+     "soort": "stamboom",
+     "tekst": "Genealogie Van der Giessen, via Stamboomzoeker",
+     "url": "https://www.stamboomzoeker.nl/index.php?a=search&sn=Maas"
+    }
+   ]
+  },
+  {
+   "id": "k14",
+   "voornamen": "Pieter Johannes Hendrikus",
+   "achternaam": "Maas",
+   "geslacht": "m",
+   "geb": "27-08-1895",
+   "gebplaats": "Rotterdam",
+   "ovl": "05-08-1964",
+   "ovlplaats": "Rotterdam",
+   "notitie": "De familie noemt hem Pieter en kent de naam Van Anraad als aangetrouwde familie. Dat past bij deze akten.",
+   "vader": "k28",
+   "moeder": "k29",
+   "huwelijken": [
+    {
+     "partner": "k15",
+     "datum": "15-05-1918",
+     "plaats": "Rotterdam"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Rotterdam, akte 4918",
+     "url": "https://www.openarchieven.nl/srt:341f2532-7fa2-4275-2619-e1815f868e29"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 15-05-1918",
+     "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam, akte 1920",
+     "url": "https://www.openarchieven.nl/srt:D184C0D5-5E99-4262-938B-9E103F351E7F"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Bevestigd door de familie, december 2026"
+    }
+   ]
+  },
+  {
+   "id": "k15",
+   "voornamen": "Trijntje",
+   "achternaam": "Monster",
+   "geslacht": "v",
+   "geb": "ca. 1900",
+   "gebplaats": "Rotterdam",
+   "vader": "k30",
+   "moeder": "k31",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 15-05-1918",
+     "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam, akte 1920",
+     "url": "https://www.openarchieven.nl/srt:D184C0D5-5E99-4262-938B-9E103F351E7F"
+    }
+   ]
+  },
+  {
+   "id": "k28",
+   "voornamen": "Hendrikus",
+   "achternaam": "Maas",
+   "geslacht": "m",
+   "geb": "ca. 1868",
+   "gebplaats": "Rotterdam",
+   "vader": "k56",
+   "moeder": "k57",
+   "huwelijken": [
+    {
+     "partner": "k29",
+     "datum": "29-11-1893",
+     "plaats": "Rotterdam"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 29-11-1893, akte 1591",
+     "url": "https://www.openarchieven.nl/srt:1cf20883-5ab5-70be-557b-bf32590642d8"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 15-05-1918",
+     "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    }
+   ]
+  },
+  {
+   "id": "k29",
+   "voornamen": "Antonetta Magtildis Maria",
+   "achternaam": "van Anraad",
+   "geslacht": "v",
+   "geb": "ca. 1869",
+   "gebplaats": "Rotterdam",
+   "vader": "k58",
+   "moeder": "k59",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 29-11-1893, akte 1591",
+     "url": "https://www.openarchieven.nl/srt:1cf20883-5ab5-70be-557b-bf32590642d8"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 15-05-1918",
+     "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    }
+   ]
+  },
+  {
+   "id": "k28a",
+   "voornamen": "Maria Mathilda Johanna",
+   "achternaam": "Maas",
+   "geslacht": "v",
+   "geb": "01-10-1897",
+   "gebplaats": "Rotterdam",
+   "notitie": "Partner: Cornelis Evertse, overleden in 1958.",
+   "vader": "k28",
+   "moeder": "k29",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Rotterdam, akte 7896",
+     "url": "https://www.openarchieven.nl/srt:F6EC849E-CEFF-4543-A9F7-2263273392B7"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden van haar man, Rotterdam 03-10-1958, akte 2177",
+     "url": "https://www.openarchieven.nl/srt:125283fd-083f-f89c-d0e2-48db45f1af8a"
+    }
+   ]
+  },
+  {
+   "id": "k30",
+   "voornamen": "Pieter",
+   "achternaam": "Monster",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k31"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 15-05-1918",
+     "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    }
+   ]
+  },
+  {
+   "id": "k31",
+   "voornamen": "Wesselina Johanna",
+   "achternaam": "Jobse",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 15-05-1918",
+     "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    }
+   ]
+  },
+  {
+   "id": "k56",
+   "voornamen": "Adrianus Woutherus",
+   "achternaam": "Maas",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k57"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 29-11-1893, akte 1591",
+     "url": "https://www.openarchieven.nl/srt:1cf20883-5ab5-70be-557b-bf32590642d8"
+    }
+   ]
+  },
+  {
+   "id": "k57",
+   "voornamen": "Maria Hendrika Petronella",
+   "achternaam": "Bischoff",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 29-11-1893, akte 1591",
+     "url": "https://www.openarchieven.nl/srt:1cf20883-5ab5-70be-557b-bf32590642d8"
+    }
+   ]
+  },
+  {
+   "id": "k58",
+   "voornamen": "Martinus Petrus",
+   "achternaam": "van Anraad",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k59"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 29-11-1893, akte 1591",
+     "url": "https://www.openarchieven.nl/srt:1cf20883-5ab5-70be-557b-bf32590642d8"
+    }
+   ]
+  },
+  {
+   "id": "k59",
+   "voornamen": "Pietronella Anna",
+   "achternaam": "van der Pluijm",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 29-11-1893, akte 1591",
+     "url": "https://www.openarchieven.nl/srt:1cf20883-5ab5-70be-557b-bf32590642d8"
     }
    ]
   },
