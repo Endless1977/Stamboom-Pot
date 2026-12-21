@@ -196,11 +196,16 @@ window.STAMBOOM = {
    "voornamen": "Trijntje",
    "achternaam": "Monster",
    "geslacht": "v",
-   "geb": "ca. 1900",
+   "geb": "21-02-1900",
    "gebplaats": "Rotterdam",
    "vader": "k30",
    "moeder": "k31",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Rotterdam, akte 1866",
+     "url": "https://www.openarchieven.nl/srt:1342AEF9-67E0-4809-A643-FA2A05ADF86C"
+    },
     {
      "soort": "akte",
      "tekst": "Huwelijk Rotterdam 15-05-1918",
@@ -292,16 +297,35 @@ window.STAMBOOM = {
    "voornamen": "Pieter",
    "achternaam": "Monster",
    "geslacht": "m",
+   "geb": "ca. 1864",
+   "gebplaats": "Numansdorp",
+   "ovl": "19-05-1933",
+   "ovlplaats": "Rotterdam",
+   "beroep": "Botteliersmaat bij de Marine (1889)",
+   "vader": "k60",
+   "moeder": "k61",
    "huwelijken": [
     {
-     "partner": "k31"
+     "partner": "k31",
+     "datum": "19-06-1889",
+     "plaats": "Vlissingen"
     }
    ],
    "bronnen": [
     {
      "soort": "akte",
+     "tekst": "Huwelijk Vlissingen 19-06-1889, akte 46",
+     "url": "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+    },
+    {
+     "soort": "akte",
      "tekst": "Huwelijk Rotterdam 15-05-1918",
      "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Rotterdam, akte 2111",
+     "url": "https://www.openarchieven.nl/srt:09d68a18-5929-84a2-0731-e007df3e9266"
     }
    ]
   },
@@ -310,11 +334,369 @@ window.STAMBOOM = {
    "voornamen": "Wesselina Johanna",
    "achternaam": "Jobse",
    "geslacht": "v",
+   "geb": "ca. 1871",
+   "gebplaats": "Vlissingen",
+   "vader": "k62",
+   "moeder": "k63",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Vlissingen 19-06-1889, akte 46",
+     "url": "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+    },
     {
      "soort": "akte",
      "tekst": "Huwelijk Rotterdam 15-05-1918",
      "url": "https://www.openarchieven.nl/srt:40519741-f182-2c09-b616-61fa3edae414"
+    }
+   ]
+  },
+  {
+   "id": "k60",
+   "voornamen": "Kornelis",
+   "achternaam": "Monster",
+   "geslacht": "m",
+   "geb": "ca. 1843",
+   "gebplaats": "Numansdorp",
+   "notitie": "Hij was 19 toen hij trouwde en stond onder voogdij van Bastiaan Monster. Christiaan Bos was toeziend voogd.",
+   "vader": "k120",
+   "moeder": "k121",
+   "huwelijken": [
+    {
+     "partner": "k61",
+     "datum": "04-07-1862",
+     "plaats": "Numansdorp"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 04-07-1862, akte 28",
+     "url": "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Vlissingen 19-06-1889, akte 46",
+     "url": "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+    }
+   ]
+  },
+  {
+   "id": "k61",
+   "voornamen": "Maria",
+   "achternaam": "Hoek",
+   "geslacht": "v",
+   "geb": "ca. 1842",
+   "gebplaats": "Numansdorp",
+   "vader": "k122",
+   "moeder": "k123",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 04-07-1862, akte 28",
+     "url": "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Vlissingen 19-06-1889, akte 46",
+     "url": "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+    }
+   ]
+  },
+  {
+   "id": "k62",
+   "voornamen": "Jan",
+   "achternaam": "Jobse",
+   "geslacht": "m",
+   "beroep": "Werkman",
+   "huwelijken": [
+    {
+     "partner": "k63"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Vlissingen 19-06-1889, akte 46",
+     "url": "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+    }
+   ]
+  },
+  {
+   "id": "k63",
+   "voornamen": "Wesselina Johanna",
+   "achternaam": "Harmsen",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Vlissingen 19-06-1889, akte 46",
+     "url": "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+    }
+   ]
+  },
+  {
+   "id": "k120",
+   "voornamen": "Arie",
+   "achternaam": "Monster",
+   "geslacht": "m",
+   "geb": "ca. 1794",
+   "gebplaats": "Klaaswaal",
+   "notitie": "Hij was weduwnaar van Jannigje van de Wetering.",
+   "vader": "k240",
+   "moeder": "k241",
+   "huwelijken": [
+    {
+     "partner": "k121",
+     "datum": "21-04-1833",
+     "plaats": "Numansdorp"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 04-07-1862, akte 28",
+     "url": "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+    }
+   ]
+  },
+  {
+   "id": "k121",
+   "voornamen": "Trijntje",
+   "achternaam": "de Neef",
+   "geslacht": "v",
+   "geb": "ca. 1803",
+   "gebplaats": "Numansdorp",
+   "vader": "k242",
+   "moeder": "k243",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 04-07-1862, akte 28",
+     "url": "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+    }
+   ]
+  },
+  {
+   "id": "k122",
+   "voornamen": "Arie",
+   "achternaam": "Hoek",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k123"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 04-07-1862, akte 28",
+     "url": "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+    }
+   ]
+  },
+  {
+   "id": "k123",
+   "voornamen": "Elizabeth",
+   "achternaam": "Burik",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 04-07-1862, akte 28",
+     "url": "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+    }
+   ]
+  },
+  {
+   "id": "k240",
+   "voornamen": "Pieter",
+   "achternaam": "Monster",
+   "geslacht": "m",
+   "geb": "1768",
+   "ovl": "1823",
+   "notitie": "De jaartallen komen uit een online stamboom.",
+   "vader": "k480",
+   "moeder": "k481",
+   "huwelijken": [
+    {
+     "partner": "k241",
+     "datum": "1793"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorname Geslachte en Eenvoudige Luyde, Geneanet",
+     "url": "https://gw.geneanet.org/schapekoppen?lang=en&m=N&v=monster"
+    }
+   ]
+  },
+  {
+   "id": "k241",
+   "voornamen": "Jannigje",
+   "achternaam": "Smits",
+   "geslacht": "v",
+   "geb": "1767",
+   "ovl": "1835",
+   "notitie": "De jaartallen komen uit een online stamboom.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Voorname Geslachte en Eenvoudige Luyde, Geneanet",
+     "url": "https://gw.geneanet.org/schapekoppen?lang=en&m=N&v=monster"
+    }
+   ]
+  },
+  {
+   "id": "k242",
+   "voornamen": "Wouter",
+   "achternaam": "de Neef",
+   "geslacht": "m",
+   "vader": "k484",
+   "moeder": "k485",
+   "huwelijken": [
+    {
+     "partner": "k243"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    }
+   ]
+  },
+  {
+   "id": "k243",
+   "voornamen": "Jannigje",
+   "achternaam": "van der Sluis",
+   "geslacht": "v",
+   "vader": "k486",
+   "moeder": "k487",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    }
+   ]
+  },
+  {
+   "id": "k480",
+   "voornamen": "Arij",
+   "achternaam": "Monster",
+   "geslacht": "m",
+   "geb": "1731",
+   "huwelijken": [
+    {
+     "partner": "k481",
+     "datum": "1763"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorname Geslachte en Eenvoudige Luyde, Geneanet",
+     "url": "https://gw.geneanet.org/schapekoppen?lang=en&m=N&v=monster"
+    }
+   ]
+  },
+  {
+   "id": "k481",
+   "voornamen": "Neeltje",
+   "achternaam": "Meeldijk",
+   "geslacht": "v",
+   "geb": "1742",
+   "ovl": "1812",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Voorname Geslachte en Eenvoudige Luyde, Geneanet",
+     "url": "https://gw.geneanet.org/schapekoppen?lang=en&m=N&v=monster"
+    }
+   ]
+  },
+  {
+   "id": "k484",
+   "voornamen": "Floris",
+   "achternaam": "de Neef",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k485"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    }
+   ]
+  },
+  {
+   "id": "k485",
+   "voornamen": "Lijsbeth",
+   "achternaam": "Fooijer",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    }
+   ]
+  },
+  {
+   "id": "k486",
+   "voornamen": "Corstiaan",
+   "achternaam": "van der Sluis",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k487"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
+    }
+   ]
+  },
+  {
+   "id": "k487",
+   "voornamen": "Trijntje",
+   "achternaam": "Weeda",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Numansdorp 21-04-1833, akte 5",
+     "url": "https://www.openarchieven.nl/rad:00590781-82a6-7342-f001-25d1a2553891"
     }
    ]
   },

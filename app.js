@@ -155,7 +155,7 @@ $('#lijnen').addEventListener('click', e => { const b = e.target.closest('[data-
 /* ---------- families: nakomelingen ---------- */
 let stamouder = 'k32'; try { stamouder = localStorage.potStam || stamouder; } catch {}
 function tekenFamilies() {
-  const keus = [['k32', 'Pot en Willems'], ['k8', 'Pot en Rolleman'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k96', 'Eland en Kerkhof'], ['k56', 'Maas en Bischoff']].filter(([i]) => P.has(i));
+  const keus = [['k32', 'Pot en Willems'], ['k8', 'Pot en Rolleman'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k96', 'Eland en Kerkhof'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
   let aantal = 0, dicht = 0;
   const tak = (p, pad) => {
     const ps = [...partners(p)].map(([q]) => P.get(q)), ks = pad.includes(p.id) ? [] : kinderen(p); aantal++; if (p.afgeschermd) dicht++;
