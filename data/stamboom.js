@@ -1512,7 +1512,7 @@ window.STAMBOOM = {
    "id": "openbaar-balk",
    "bestand": "Rechthuis Balk door Jan Bulthuis.jpg",
    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rechthuis_Balk_door_Jan_Bulthuis.jpg",
-   "titel": "Het rechthuis van Balk, waar Bontje Tuinier werd geboren",
+   "titel": "Balk met het rechthuis. In dit dorp werd Bontje Tuinier geboren",
    "jaar": "ca. 1785",
    "plaats": "Balk, Gaasterland",
    "personen": [
