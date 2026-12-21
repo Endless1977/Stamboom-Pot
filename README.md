@@ -8,6 +8,8 @@ Website met stamboom, kwartierstaat en fotoalbum. Zonder server en zonder extern
 
 **Zeker en onzeker.** Personen zonder akte of met een onbewezen verbinding zijn gemarkeerd. Zet *Toon ook onzekere lijnen* uit om alleen te zien wat vaststaat.
 
+De beelden bij *Foto's* zijn geen familiefoto's. Ze worden rechtstreeks geladen van Wikimedia Commons en zijn rechtenvrij of hebben een Creative Commons-licentie. Maker, licentie en link staan op de site bij elk beeld.
+
 Bronnen: Open Archieven (Collectie Overijssel, Drents Archief, AlleFriezen, BHIC, Stadsarchief Rotterdam) en Family Tree Keith van Arthur Keith op Genealogie Online.
 
 Het schild in de kop is een getekend vignet, geen historisch familiewapen. Lettertypen: Grenze en Alegreya Sans (SIL Open Font License, zie `fonts/`).

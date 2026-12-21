@@ -1407,5 +1407,174 @@ window.STAMBOOM = {
    ]
   }
  ],
- "fotos": []
+ "fotos": [
+  {
+   "id": "openbaar-tegel",
+   "bestand": "Beroepentegel, blauw, rietdekker, hoekmotief voluut, objectnr 17616.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beroepentegel%2C_blauw%2C_rietdekker%2C_hoekmotief_voluut%2C_objectnr_17616.JPG?width=960",
+   "titel": "Rietdekker met een bos riet, op een oude tegel",
+   "jaar": "1620-1670",
+   "plaats": "Museum Rotterdam",
+   "personen": [
+    "k32",
+    "k16",
+    "k8"
+   ],
+   "bron": "Foto Museum Rotterdam, CC BY-SA 3.0, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Beroepentegel%2C_blauw%2C_rietdekker%2C_hoekmotief_voluut%2C_objectnr_17616.JPG",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-rietdekkers",
+   "bestand": "Rietdekkers - Unknown - 20521608 - RCE.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rietdekkers_-_Unknown_-_20521608_-_RCE.jpg?width=960",
+   "titel": "Rietdekkers aan het werk",
+   "jaar": "1940",
+   "plaats": "Plaats onbekend",
+   "personen": [
+    "k32",
+    "k16",
+    "k8"
+   ],
+   "bron": "Foto G.H. Hartgerink, Rijksdienst voor het Cultureel Erfgoed, CC BY-SA 4.0, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Rietdekkers_-_Unknown_-_20521608_-_RCE.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-rietdekkers2",
+   "bestand": "9x12 Rietdekkers, Bestanddeelnr 256-4804.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/9x12_Rietdekkers%2C_Bestanddeelnr_256-4804.jpg?width=960",
+   "titel": "Rietdekkers bij een huis",
+   "jaar": "begin 20e eeuw (schatting)",
+   "plaats": "Plaats onbekend",
+   "personen": [
+    "k32",
+    "k16",
+    "k8"
+   ],
+   "bron": "Foto Arbeidsinspectie, Nationaal Archief, CC0, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:9x12_Rietdekkers%2C_Bestanddeelnr_256-4804.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-avereest",
+   "bestand": "Kaart Avereest 1868.PNG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaart_Avereest_1868.PNG?width=960",
+   "titel": "Kaart van de gemeente Avereest",
+   "jaar": "1868",
+   "plaats": "Avereest",
+   "personen": [
+    "k16",
+    "k17",
+    "k8",
+    "k20",
+    "k21"
+   ],
+   "bron": "Kaart van Hugo Suringar, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Kaart_Avereest_1868.PNG",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-dedemsvaart",
+   "bestand": "Nederland, Dedemsvaart, SFA022009840.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nederland%2C_Dedemsvaart%2C_SFA022009840.jpg?width=960",
+   "titel": "Feest in Dedemsvaart: het dorp bestaat 100 jaar",
+   "jaar": "1909",
+   "plaats": "Dedemsvaart",
+   "personen": [
+    "k4",
+    "k8",
+    "k9",
+    "k10",
+    "k11",
+    "k23"
+   ],
+   "bron": "Fotograaf onbekend, Spaarnestad Photo, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Nederland%2C_Dedemsvaart%2C_SFA022009840.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-turf",
+   "bestand": "Turfwinning, SFA022809009.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turfwinning%2C_SFA022809009.jpg?width=960",
+   "titel": "Turf ligt te drogen op het veld",
+   "jaar": "1918",
+   "plaats": "Bij Rotterdam",
+   "personen": [
+    "k46",
+    "k47"
+   ],
+   "bron": "Fotograaf onbekend, Spaarnestad Photo, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Turfwinning%2C_SFA022809009.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-balk",
+   "bestand": "Rechthuis Balk door Jan Bulthuis.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rechthuis_Balk_door_Jan_Bulthuis.jpg",
+   "titel": "Het rechthuis van Balk, waar Bontje Tuinier werd geboren",
+   "jaar": "ca. 1785",
+   "plaats": "Balk, Gaasterland",
+   "personen": [
+    "k47",
+    "k94",
+    "k95"
+   ],
+   "bron": "Tekening van Jan Bulthuis, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Rechthuis_Balk_door_Jan_Bulthuis.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-meppel",
+   "bestand": "Gracht Meppel door Johannes Christiaan Karel Klinkenberg (1852 1924).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gracht_Meppel_door_Johannes_Christiaan_Karel_Klinkenberg_%281852_1924%29.jpg?width=960",
+   "titel": "Gracht in Meppel met de kerk",
+   "jaar": "1916",
+   "plaats": "Meppel",
+   "personen": [
+    "k20",
+    "k40",
+    "k41"
+   ],
+   "bron": "Schilderij van Karel Klinkenberg, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Gracht_Meppel_door_Johannes_Christiaan_Karel_Klinkenberg_%281852_1924%29.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-klundert",
+   "bestand": "Stadhuis Klundert P1170489.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stadhuis_Klundert_P1170489.jpg?width=960",
+   "titel": "Het stadhuis van Klundert",
+   "jaar": "2018",
+   "plaats": "Klundert",
+   "personen": [
+    "k24",
+    "k13",
+    "k12"
+   ],
+   "bron": "Foto G.Lanting, CC BY 4.0, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Stadhuis_Klundert_P1170489.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-rotterdam",
+   "bestand": "The embankment, Rotterdam, Holland-LCCN2001699529.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_embankment%2C_Rotterdam%2C_Holland-LCCN2001699529.jpg?width=960",
+   "titel": "Haven in Rotterdam",
+   "jaar": "1890-1900",
+   "plaats": "Rotterdam",
+   "personen": [
+    "k12",
+    "k24",
+    "k14",
+    "k28",
+    "k29",
+    "k6",
+    "k7"
+   ],
+   "bron": "Photochrom Print Collection, Library of Congress, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:The_embankment%2C_Rotterdam%2C_Holland-LCCN2001699529.jpg",
+   "achterop": ""
+  }
+ ]
 };
