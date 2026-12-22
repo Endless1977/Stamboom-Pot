@@ -1138,7 +1138,7 @@ window.VERHALEN = [
   "titel": "De andere rietdekker",
   "ondertitel": "Jacob Troost uit de Hoeksche Waard, 1536 tot 1807",
   "personen": [
-   "k13058",
+   "k13954",
    "k6977",
    "k6976",
    "k3488",
@@ -1157,7 +1157,7 @@ window.VERHALEN = [
    },
    {
     "tekst": [
-     "[[k1744|Jacob [[k3488|Leendert]]s Troost]] werd rond 1659 geboren in Heinenoord, in de Hoeksche Waard. Hij was meester rietdekker. In de rekeningen van Mijnsheerenland staat dat hij in 1686 en 1687 werd betaald voor de korenmolen. In 1719 kreeg hij nog geld voor het herstel van het armenhuis in de Hitsert, het huidige Zuid-Beijerland."
+     "[[k1744|Jacob Leenderts Troost]] werd rond 1659 geboren in Heinenoord, in de Hoeksche Waard. Hij was meester rietdekker. In de rekeningen van Mijnsheerenland staat dat hij in 1686 en 1687 werd betaald voor de korenmolen. In 1719 kreeg hij nog geld voor het herstel van het armenhuis in de Hitsert, het huidige Zuid-Beijerland."
     ],
     "foto": {
      "id": "openbaar-rietdekkers2",
@@ -1171,7 +1171,7 @@ window.VERHALEN = [
    },
    {
     "tekst": [
-     "De naam Troost komt eigenlijk van een vrouw. [[k6977|Anne Jansdochter Troost]] trouwde met [[k6976|Jacob Pietersz]], die geen achternaam gebruikte. Hun zoon Leendert nam de naam van zijn moeder over. Haar vader [[k13058|Jan Adriaense Troost]] was dan ook iemand: hij was in 1566 schout van Heinenoord."
+     "De naam Troost komt eigenlijk van een vrouw. [[k6977|Anne Jansdochter Troost]] trouwde met [[k6976|Jacob Pietersz]], die geen achternaam gebruikte. Hun [[k3488|zoon Leendert]] nam de naam van zijn moeder over. Haar vader [[k13954|Jan Adriaense Troost]] was dan ook iemand: hij was in 1566 schout van Heinenoord."
     ]
    }
   ],
@@ -1181,7 +1181,7 @@ window.VERHALEN = [
     "datum": "1566",
     "tekst": "Jan Adriaense Troost is schout van Heinenoord",
     "personen": [
-     "k13058"
+     "k13954"
     ]
    },
    {
