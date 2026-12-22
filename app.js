@@ -7,9 +7,9 @@ const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).sl
 const DB = {
   open() {
     return this.p ??= new Promise((ok, fout) => {
-      const r = indexedDB.open('stamboom-pot', 1);
-      r.onupgradeneeded = () => ['personen', 'fotos', 'taken'].forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
-      r.onsuccess = () => ok(r.result); r.onerror = () => fout(r.error);
+      const r = indexedDB.open('stamboom-pot', 2);
+      r.onupgradeneeded = () => ['personen', 'fotos', 'taken', 'verhalen'].forEach(n => r.result.objectStoreNames.contains(n) || r.result.createObjectStore(n, { keyPath: 'id' }));
+      r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); }; r.onerror = () => fout(r.error);
     });
   },
   async doe(vak, wijze, werk) {
@@ -26,16 +26,16 @@ const DB = {
 };
 
 /* ---------- toestand ---------- */
-let eigen = new Map(), P = new Map(), fotos = [], taken = [];
+let eigen = new Map(), P = new Map(), fotos = [], taken = [], priveVerhalen = [];
 // Een zip kan zeggen vanuit wie de stamboom wordt bekeken.
 let begin = STAMBOOM.start; try { begin = localStorage.potBegin || begin; } catch {}
 let midden = begin, metOnbewezen = true;
 
 async function laad() {
   try {
-    [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
+    [eigen, fotos, taken, priveVerhalen] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken'), DB.alles('verhalen')]);
     eigen = new Map(eigen.map(p => [p.id, p]));
-  } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  } catch { eigen = new Map(); fotos = []; taken = []; priveVerhalen = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
   fotos = [...(STAMBOOM.fotos || []), ...fotos]; // openbare afbeeldingen horen bij de site en gaan niet mee in de zip
   voegSamen();
 }
@@ -155,7 +155,7 @@ $('#lijnen').addEventListener('click', e => { const b = e.target.closest('[data-
 /* ---------- families: nakomelingen ---------- */
 let stamouder = 'k32'; try { stamouder = localStorage.potStam || stamouder; } catch {}
 function tekenFamilies() {
-  const keus = [['k32', 'Pot en Pot'], ['k16', 'Pot in Utah'], ['k8', 'Pot en Rolleman'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k96', 'Eland en Kerkhof'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
+  const keus = [['k32', 'Pot en Pot'], ['k16', 'Pot in Utah'], ['k8', 'Pot en Rolleman'], ['k34', 'Omvlee en Oostenbrink'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k96', 'Eland en Kerkhof'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
   let aantal = 0, dicht = 0;
   const tak = (p, pad) => {
     const ps = [...partners(p)].map(([q]) => P.get(q)), ks = pad.includes(p.id) ? [] : kinderen(p); aantal++; if (p.afgeschermd) dicht++;
@@ -204,6 +204,7 @@ dlg.addEventListener('click', e => {
   const { doe, id } = b.dataset;
   if (doe === 'persoon') toonPersoon(id);
   if (doe === 'foto') toonFoto(id);
+  if (doe === 'verhaal') toonVerhaal(id);
   if (doe === 'midden') { midden = id; dlg.close(); teken(); scrollTo(0, 0); }
   if (doe === 'bewerk') bewerkPersoon(id);
   if (doe === 'ouder') bewerkPersoon(null, { kind: id, w: b.dataset.w });
@@ -215,6 +216,26 @@ dlg.addEventListener('click', e => {
 const plink = p => `<button class="link" data-doe="persoon" data-id="${esc(p.id)}">${esc(naam(p))}</button>${jaren(p) ? ` <span class="stil">${jaren(p)}</span>` : ''} ${merk(p)}`;
 const SOORT = { akte: 'Akte', familie: 'Familie', stamboom: 'Online stamboom', naslag: 'Naslagwerk' };
 const veiligeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
+
+/* ---------- verhalen ---------- */
+// Openbare verhalen horen bij de site. Privéverhalen komen uit de zip en blijven op dit apparaat.
+const verhalen = () => [...priveVerhalen.map(v => ({ ...v, prive: true })), ...(STAMBOOM.verhalen || [])];
+const alineas = t => String(t).split(/\n{2,}/);
+function toonVerhaal(id) {
+  const v = verhalen().find(x => x.id === id); if (!v) return;
+  const f = fotos.find(x => x.id === v.foto);
+  paneel(`<h2>${esc(v.titel)}</h2><p class="stil">${esc([v.jaren, v.prive && 'Privé, alleen op dit apparaat'].filter(Boolean).join('. '))}</p>
+    ${f ? `<button class="verhaalfoto" data-doe="foto" data-id="${esc(f.id)}"><img src="${esc(fotoUrl(f, 'blob'))}" alt="${esc(f.titel)}"></button><p class="stil">${esc([f.titel, f.jaar].filter(Boolean).join(', '))}</p>` : ''}
+    <div class="verhaal">${alineas(v.tekst).map(a => `<p>${esc(a)}</p>`).join('')}</div>
+    <h3>In dit verhaal</h3><ul>${(v.personen || []).map(i => P.get(i)).filter(Boolean).map(p => `<li>${plink(p)}</li>`).join('')}</ul>
+    <h3>Bronnen</h3><ul>${(v.bronnen || []).map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>`);
+}
+function tekenVerhalen() {
+  const kaart = v => `<li><button data-id="${esc(v.id)}"><b>${esc(v.titel)}</b><span>${esc(v.jaren)}</span><p>${esc(alineas(v.tekst)[0])}</p></button></li>`;
+  const eigenV = verhalen().filter(v => v.prive), rest = verhalen().filter(v => !v.prive);
+  $('#tab-verhalen').innerHTML = `<h2>Verhalen</h2>${eigenV.length ? `<h3>Alleen voor de familie</h3><p class="stil">Deze verhalen staan alleen op dit apparaat, niet op internet.</p><ul class="verhalen">${eigenV.map(kaart).join('')}</ul><h3>Voor iedereen</h3>` : ''}<ul class="verhalen">${rest.map(kaart).join('')}</ul>`;
+}
+$('#tab-verhalen').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonVerhaal(b.dataset.id); });
 
 function toonPersoon(id) {
   const p = P.get(id); if (!p) return;
@@ -233,6 +254,7 @@ function toonPersoon(id) {
       ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
     ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
+    ${verhalen().some(v => v.personen.includes(id)) ? `<h3>Verhalen</h3><ul>${verhalen().filter(v => v.personen.includes(id)).map(v => `<li><button class="link" data-doe="verhaal" data-id="${esc(v.id)}">${esc(v.titel)}</button></li>`).join('')}</ul>` : ''}
     ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f, 'klein')}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
     ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
 }
@@ -380,7 +402,7 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'stamboom-pot', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst };
+    const j = { type: 'stamboom-pot', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, verhalen: priveVerhalen, fotos: lijst };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `stamboom-pot-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
@@ -396,17 +418,17 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     if (dubbel && !confirm(`${dubbel} personen staan al op dit apparaat. Vervangen door de versie uit het bestand?`)) return;
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
-    if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
+    if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('verhalen', j.verhalen || []) && await bewaar('fotos', fs))) return;
     try { localStorage.potUitgave = j.uitgave || ''; if (j.stam) localStorage.potStam = j.stam; if (j.begin) localStorage.potBegin = j.begin; } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
-    await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
+    await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's, ${(j.verhalen || []).length} verhalen en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
     if (location.hash === '#begin') { location.hash = 'families'; scrollTo(0, 0); }
   } catch (x) { alert(x.message); }
 };
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
-  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['potUitgave', 'potStam', 'potBegin'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k32'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+  await Promise.all(['personen', 'fotos', 'taken', 'verhalen'].map(v => DB.leeg(v))); try { ['potUitgave', 'potStam', 'potBegin'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k32'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
 };
 $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
@@ -439,7 +461,7 @@ function teken() {
   $('#waaierTitel').textContent = m.afgeschermd ? 'Voorouders' : `Voorouders van ${naam(m)}`;
   $('#terug').hidden = midden === begin;
   $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
-  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
+  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenVerhalen(); tekenFotos(); tekenZoek(); stand();
 }
 function tab(n) {
   if (!document.getElementById('tab-' + n)) n = 'waaier';

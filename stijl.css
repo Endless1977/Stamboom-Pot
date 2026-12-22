@@ -127,3 +127,9 @@ form.veld .breed{grid-column:1/-1}
 @media print{.kop nav,.balk>:not(h2),.melding{display:none!important} body{background:#fff}}
 
 .voet{display:flex;align-items:center;gap:.8rem;background:var(--schild);color:#d5cfee;padding:.8rem clamp(1rem,3vw,2.5rem)} .voet p{margin:0}
+.verhalen{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem}
+.verhalen button{width:100%;height:100%;text-align:left;font:inherit;color:inherit;background:var(--zwaan);border:0;border-top:5px solid var(--oranje);padding:1rem 1.1rem;cursor:pointer;display:flex;flex-direction:column;gap:.2rem}
+.verhalen button:hover{background:#faf8ff}
+.verhalen b{font:700 1.4rem/1.1 Grenze,serif}.verhalen span{color:var(--stil)}.verhalen p{margin:.3rem 0 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.verhaal{font-size:1.12rem;line-height:1.6;max-width:62ch}
+dialog .verhaalfoto{padding:0;border:0;display:block;width:100%}.verhaalfoto img{display:block;max-width:100%;max-height:24rem;margin:0 auto}

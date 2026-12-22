@@ -1,10 +1,10 @@
 # Familiearchief Pot en Eland
 
-Website met stamboom, kwartierstaat en fotoalbum. Zonder server en zonder externe bibliotheken: open `index.html` of zet de map op een webserver.
+Website met stamboom, kwartierstaat, verhalen en fotoalbum. Zonder server en zonder externe bibliotheken: open `index.html` of zet de map op een webserver.
 
 **Openbaar deel.** `data/stamboom.js` bevat alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren. Bij elke persoon staan de bronnen.
 
-**Privédeel.** Namen van levende familieleden en foto's staan niet in deze repo. Je opent ze in de site onder *Archief*. Ze blijven dan in je eigen browser. `.gitignore` houdt `prive*`, zips, GEDCOM-bestanden en de map `fotos/` buiten Git.
+**Privédeel.** Namen van levende familieleden, privéverhalen en privéfoto's staan niet in deze repo. Je opent ze in de site onder *Archief*. Ze blijven dan in je eigen browser. `.gitignore` houdt `prive*`, zips, GEDCOM-bestanden en de map `fotos/` buiten Git.
 
 **Zeker en onzeker.** Personen zonder akte of met een onbewezen verbinding zijn gemarkeerd. Zet *Toon ook onzekere lijnen* uit om alleen te zien wat vaststaat.
 
