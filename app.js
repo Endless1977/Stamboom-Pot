@@ -267,6 +267,87 @@ function toonPersoon(id) {
     ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
 }
 
+/* ---------- kaart ---------- */
+const plaatsVan = t => t ? KAART.plaatsen.find(p => new RegExp(p.zoek).test(t)) : null;
+function plaatsen() {
+  const uit = new Map(), kant = kanten();
+  const erbij = (t, p, wat) => {
+    if (!t) return;
+    const d = plaatsVan(t) || { naam: t, ver: true, tekst: 'Deze plaats staat nog niet op de kaart.' };
+    if (!uit.has(d.naam)) uit.set(d.naam, { ...d, wie: new Map(), kanten: new Set(), jaren: [] });
+    const u = uit.get(d.naam), j = jaar(wat[1]);
+    if (!u.wie.has(p.id)) u.wie.set(p.id, []);
+    u.wie.get(p.id).push(`${wat[0]}${j ? ' ' + (/ca/.test(wat[1]) ? 'ca. ' : '') + j : ''}`); if (j) u.jaren.push(+j);
+    (kant.get(p.id) || []).forEach(k => u.kanten.add(k));
+  };
+  for (const p of P.values()) {
+    if (p.afgeschermd) continue;
+    erbij(p.gebplaats, p, ['geboren', p.geb]);
+    for (const [q, h] of partners(p)) if (h.plaats) erbij(h.plaats, p, ['getrouwd', h.datum]);
+    erbij(p.ovlplaats, p, ['overleden', p.ovl]);
+  }
+  return uit;
+}
+const mensen = n => `${n} ${n === 1 ? 'persoon' : 'personen'}`;
+const periode = u => u.jaren.length ? (Math.min(...u.jaren) === Math.max(...u.jaren) ? String(u.jaren[0]) : `${Math.min(...u.jaren)}–${Math.max(...u.jaren)}`) : '';
+const kantKlas = u => u.kanten.has('v') && u.kanten.has('m') ? 'beide' : u.kanten.has('m') ? 'm' : u.kanten.has('v') ? 'v' : 'geen';
+const STREEK = { x: 2030, y: -5290, b: 460, h: 285 };
+let plekken = new Map();
+function tekenKaart() {
+  if (!window.KAART || !$('#tab-kaart')) return;
+  plekken = plaatsen();
+  const op = [...plekken.values()].filter(u => !u.ver).sort((a, b) => b.wie.size - a.wie.size);
+  const inStreek = u => u.x > STREEK.x && u.x < STREEK.x + STREEK.b && u.y > STREEK.y && u.y < STREEK.y + STREEK.h;
+  const land = `<g class="land">${KAART.vlakken.map(d => `<path d="${d}"/>`).join('')}</g>`;
+  const punt = s => u => {
+    const r = (4.5 + 1.7 * Math.sqrt(u.wie.size)) * s, a = r + 5 * s;
+    const [dx, dy, anker] = { r: [a, 5 * s, 'start'], l: [-a, 5 * s, 'end'], boven: [0, -a - 2 * s, 'middle'], onder: [0, a + 13 * s, 'middle'] }[u.label];
+    return `<g class="punt ${kantKlas(u)}" data-plek="${esc(u.naam)}" tabindex="0" role="button" aria-label="${esc(`${u.naam}, ${mensen(u.wie.size)}`)}"><circle class="raak" cx="${u.x}" cy="${u.y}" r="${Math.max(r, 9 * s)}"/><circle cx="${u.x}" cy="${u.y}" r="${r}"/><text x="${u.x + dx}" y="${u.y + dy}" text-anchor="${anker}" font-size="${17 * s}" stroke-width="${4 * s}">${esc(u.naam)}</text></g>`;
+  };
+  const dichtbij = op.filter(inStreek), samen = new Set(dichtbij.flatMap(u => [...u.wie.keys()])).size;
+  const knop = u => `<li><button data-plek="${esc(u.naam)}"><b>${esc(u.naam)}</b> <span class="stil">${mensen(u.wie.size)}</span></button></li>`;
+  const ver = [...plekken.values()].filter(u => u.ver);
+  $('#tab-kaart').innerHTML = `<h2>Waar woonde de familie?</h2><p>Een punt is een plaats waar iemand werd geboren, trouwde of overleed. Hoe groter het punt, hoe meer mensen. Tik of klik erop om te zien wie dat waren.</p>
+    <ul class="uitleg"><li><i class="stip v"></i>${esc(kantnaam('v'))}, de kant van vader</li><li><i class="stip m"></i>${esc(kantnaam('m'))}, de kant van moeder</li></ul>
+    <div class="kaarten"><figure><svg id="kaartNL" viewBox="100 -6220 2720 3180" role="group" aria-label="Kaart van Nederland">${land}
+      <g class="streek" data-streek tabindex="0" role="button" aria-label="Streek rond Dedemsvaart, ${mensen(samen)}"><rect x="${STREEK.x}" y="${STREEK.y}" width="${STREEK.b}" height="${STREEK.h}"/><text x="${STREEK.x + STREEK.b / 2}" y="${STREEK.y + 125}" font-size="68">Dedemsvaart</text><text x="${STREEK.x + STREEK.b / 2}" y="${STREEK.y + 200}" font-size="68">e.o.</text></g>
+      ${op.filter(u => !inStreek(u)).map(punt(4.2)).join('')}</svg><figcaption>Nederland. Het oranje kader is op de tweede kaart uitvergroot.</figcaption></figure>
+    <figure id="kaartStreek" tabindex="-1"><svg viewBox="${STREEK.x} ${STREEK.y} ${STREEK.b} ${STREEK.h}" role="group" aria-label="Streek rond Dedemsvaart">${land}${dichtbij.map(punt(.78)).join('')}</svg><figcaption>De streek rond Dedemsvaart, met ${mensen(samen)}</figcaption>
+      ${ver.length ? `<h3>Buiten de kaart</h3><ul class="plekken">${ver.map(knop).join('')}</ul>` : ''}</figure></div>
+    <h3>Alle plaatsen</h3><ul class="plekken">${op.map(knop).join('')}</ul>
+    <p class="stil">Mensen zonder bekende plaats en afgeschermde familieleden staan er niet op. Kaart: CBS en Kadaster via PDOK, bewerkt door cartomap. Plaatsen: GeoNames en Wikipedia.</p><div id="tip" role="tooltip" hidden></div>`;
+}
+function toonPlek(n) {
+  const u = plekken.get(n); if (!u) return;
+  const v = verhalen().find(x => x.id === u.verhaal), wie = [...u.wie].map(([id, w]) => [P.get(id), w]).sort((a, b) => (jaar(a[0].geb) || '9999').localeCompare(jaar(b[0].geb) || '9999'));
+  paneel(`<h2>${esc(u.naam)}</h2><p class="stil">${esc([mensen(wie.length), periode(u)].filter(Boolean).join(', '))}</p><p>${esc(u.tekst)}</p>
+    ${v ? `<h3>Verhaal</h3><p><button class="link" data-doe="verhaal" data-id="${esc(v.id)}">${esc(v.titel)}</button></p>` : ''}
+    <h3>Wie</h3><ul>${wie.map(([p, w]) => `<li>${plink(p)}<br><span class="stil">${esc(w.join(', '))}</span></li>`).join('')}</ul>`);
+}
+if (window.KAART && $('#tab-kaart')) { // een oudere, door de browser bewaarde pagina heeft nog geen kaart
+  const vak = $('#tab-kaart'), weg = () => { const t = $('#tip'); if (t) t.hidden = true; };
+  const kies = e => {
+    const b = e.target.closest('[data-plek]'); weg();
+    if (b) toonPlek(b.dataset.plek); else if (e.target.closest('[data-streek]')) { $('#kaartStreek').scrollIntoView({ block: 'center' }); $('#kaartStreek').focus({ preventScroll: true }); }
+  };
+  const tip = e => {
+    const g = e.target.closest('svg [data-plek], [data-streek]'), t = $('#tip'); if (!g || !t) return weg();
+    const u = plekken.get(g.dataset.plek);
+    t.innerHTML = u ? `<b>${esc(u.naam)}</b><span>${esc([mensen(u.wie.size), periode(u)].filter(Boolean).join(', '))}</span><p>${esc(u.tekst)}</p><span>${esc([...new Set([...u.wie.keys()].map(i => P.get(i).achternaam).filter(Boolean))].slice(0, 6).join(', '))}</span>` : '<b>Streek rond Dedemsvaart</b><p>Klik voor de uitvergroting.</p>';
+    t.hidden = false;
+    const r = (g.querySelector('circle:not(.raak), rect')).getBoundingClientRect(), b = t.getBoundingClientRect();
+    t.style.left = Math.max(8, Math.min(innerWidth - b.width - 8, r.left + r.width / 2 - b.width / 2)) + 'px';
+    t.style.top = (r.top - b.height - 10 > 0 ? r.top - b.height - 10 : r.bottom + 10) + 'px';
+  };
+  vak.addEventListener('click', kies);
+  vak.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('svg g')) { e.preventDefault(); kies(e); } if (e.key === 'Escape') weg(); });
+  vak.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') tip(e); });
+  vak.addEventListener('pointerleave', weg);
+  vak.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) tip(e); });
+  vak.addEventListener('focusout', weg);
+  addEventListener('scroll', weg, { passive: true });
+}
+
 /* ---------- persoon bewerken ---------- */
 const keuzes = (gekozen, zonder) => '<option value="">Onbekend</option>' + [...P.values()].filter(p => !p.afgeschermd && p.id !== zonder).sort((a, b) => naam(a).localeCompare(naam(b), 'nl')).map(p => `<option value="${esc(p.id)}"${p.id === gekozen ? ' selected' : ''}>${esc(naam(p))}${jaren(p) ? ` (${jaren(p)})` : ''}</option>`).join('');
 function bewerkPersoon(id, nieuw) {
@@ -469,7 +550,7 @@ function teken() {
   $('#waaierTitel').textContent = m.afgeschermd ? 'Voorouders' : `Voorouders van ${naam(m)}`;
   $('#terug').hidden = midden === begin;
   $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
-  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenVerhalen(); tekenFotos(); tekenZoek(); stand();
+  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenVerhalen(); tekenKaart(); tekenFotos(); tekenZoek(); stand();
 }
 function tab(n) {
   if (!document.getElementById('tab-' + n)) n = 'waaier';

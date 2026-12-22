@@ -126,6 +126,18 @@ form.veld .breed{grid-column:1/-1}
 }
 @media print{.kop nav,.balk>:not(h2),.melding{display:none!important} body{background:#fff}}
 
+.kaarten{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.5rem 2rem;align-items:start}.kaarten figure{margin:0;outline-offset:4px}.kaarten svg{display:block;width:100%;height:auto;background:#dcd8e8}.kaarten figcaption{color:var(--stil);padding-top:.3rem}
+.land path{fill:#fff;stroke:#b3abcd;stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.punt,.streek{cursor:pointer;outline:none}.punt circle{fill:var(--stil);stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}.punt .raak{fill:transparent;stroke:none}
+.punt.v circle:not(.raak),.stip.v{fill:var(--oranje);background:var(--oranje)}.punt.m circle:not(.raak),.stip.m{fill:var(--golf);background:var(--golf)}.punt.beide circle:not(.raak){fill:var(--schild)}
+.punt text,.streek text{font-family:"Alegreya Sans",sans-serif;font-weight:700;fill:var(--inkt);stroke:#fff;paint-order:stroke;stroke-linejoin:round}
+.punt:hover circle:not(.raak),.punt:focus-visible circle:not(.raak){stroke:var(--inkt);stroke-width:3}
+.streek rect{fill:var(--oranje);fill-opacity:.3;stroke:var(--oranje);stroke-width:2.5;vector-effect:non-scaling-stroke}.streek text{text-anchor:middle;stroke-width:14}.streek:hover rect,.streek:focus-visible rect{fill-opacity:.55}
+.stip{display:inline-block;width:.9em;height:.9em;border-radius:50%;margin-right:.45em;vertical-align:-.08em}
+.plekken{list-style:none;padding:0;margin:.5rem 0 1rem;display:flex;flex-wrap:wrap;gap:.5rem}.plekken button{font:inherit;color:inherit;background:var(--zwaan);border:1.5px solid var(--lijn);border-radius:3px;padding:.35rem .8rem;min-height:44px;cursor:pointer;text-align:left}.plekken button:hover{border-color:var(--oranje)}
+#tip{position:fixed;z-index:5;max-width:min(19rem,calc(100vw - 16px));background:var(--schild);color:#fff;padding:.7rem .9rem;border-top:4px solid var(--oranje);pointer-events:none;line-height:1.35}#tip b{display:block;font:700 1.25rem/1.1 Grenze,serif}#tip p{margin:.3rem 0}#tip span{color:#d5cfee}
+@media(max-width:800px){.kaarten{grid-template-columns:minmax(0,1fr)}}
+
 .voet{display:flex;align-items:center;gap:.8rem;background:var(--schild);color:#d5cfee;padding:.8rem clamp(1rem,3vw,2.5rem)} .voet p{margin:0}
 .verhalen{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem}
 .verhalen button{width:100%;height:100%;text-align:left;font:inherit;color:inherit;background:var(--zwaan);border:0;border-top:5px solid var(--oranje);padding:1rem 1.1rem;cursor:pointer;display:flex;flex-direction:column;gap:.2rem}
