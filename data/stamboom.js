@@ -772,7 +772,7 @@ window.STAMBOOM = {
    "ovl": "17-05-1944",
    "ovlplaats": "Avereest",
    "beroep": "Arbeider, later rietdekker",
-   "notitie": "Hij trouwde op zijn 26e verjaardag.",
+   "notitie": "De stamvader van de Nederlandse tak: hij bleef hier toen zijn ouders in 1892 naar Utah vertrokken.\n\nHij trouwde op zijn 26e verjaardag.",
    "vader": "k16",
    "moeder": "k17",
    "huwelijken": [
@@ -1005,7 +1005,7 @@ window.STAMBOOM = {
    "ovl": "19-12-1912",
    "ovlplaats": "Ogden, Utah (Verenigde Staten)",
    "beroep": "Rietdekker",
-   "notitie": "De rietdekker die op zijn 64e naar Amerika vertrok.\n\nOp 27 augustus 1892 emigreerden Arend en Jeltje uit Avereest. Op 14 september 1892 staan zij in Amerika ingeschreven als passagiers van het stoomschip Alaska, samen met hun dochter Diena van 23. Bij hun herkomst staat Germany. Zij gingen wonen in Ogden, Utah, waar de naam Pott werd. Hun kinderen Willem en Johanna woonden daar later ook. De zonen Johannes en Jacobus bleven in Avereest.\n\nWaren zij mormoons? Daar wijst veel op. Ogden trok veel Nederlandse mormonen, en de Alaska voer voor de Guion Line, de rederij die bijna alle mormoonse emigranten vervoerde. Een doop- of lidmaatregister is nog niet gevonden, dus bewezen is het niet.\n\nZijn grafsteen en een uittreksel uit 1855 geven 22 maart als geboortedag. De historische vereniging in Hardenberg noemt 20 maart.",
+   "notitie": "De rietdekker die op zijn 64e naar Amerika vertrok.\n\nOp 27 augustus 1892 emigreerden Arend en Jeltje uit Avereest. Op 14 september 1892 staan zij in Amerika ingeschreven als passagiers van het stoomschip Alaska, samen met hun dochter Diena van 23. Bij hun herkomst staat Germany. Zij gingen wonen in Ogden, Utah, waar de naam Pott werd. Hun kinderen Willem en Johanna woonden daar later ook. De zonen Johannes en Jacobus bleven in Avereest.\n\nZij kregen elf kinderen, onder wie een doodgeboren dochtertje in 1877. Vijf van hen leefden nog toen Arend en Jeltje vertrokken.\n\nVolgens de overlevering was de familie mormoons. Daar wijst veel op. Ogden trok veel Nederlandse mormonen, en de Alaska voer voor de Guion Line, de rederij die bijna alle mormoonse emigranten vervoerde. Een doop- of lidmaatregister is nog niet gevonden, dus bewezen is het niet.\n\nZijn grafsteen en een uittreksel uit 1855 geven 22 maart als geboortedag. De historische vereniging in Hardenberg noemt 20 maart.",
    "vader": "k32",
    "moeder": "k33",
    "huwelijken": [
@@ -1045,6 +1045,11 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot",
      "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
+    },
+    {
+     "soort": "familie",
+     "tekst": "Familieboek Pot, passage doorgegeven in december 2026",
+     "url": ""
     }
    ]
   },
@@ -1109,6 +1114,11 @@ window.STAMBOOM = {
    "moeder": "k17",
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest 16-10-1943",
+     "url": "https://www.openarchieven.nl/hco:1BC1DB63-881E-4EB4-AC7B-2E5EA5306EFA"
+    },
+    {
      "soort": "stamboom",
      "tekst": "Historische Vereniging Hardenberg en Omgeving: Johannes Pot",
      "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I92021.php"
@@ -1161,6 +1171,11 @@ window.STAMBOOM = {
    "moeder": "k17",
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Geboorte Avereest 04-03-1869",
+     "url": "https://www.openarchieven.nl/hco:3589FA0D-F973-4E6F-8272-480E4CDBF034"
+    },
+    {
      "soort": "stamboom",
      "tekst": "Stichting Historische Projecten, emigranten: gezin Pot-Omvlee",
      "url": "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
@@ -1192,6 +1207,11 @@ window.STAMBOOM = {
    "moeder": "k17",
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Geboorte Avereest 06-03-1872",
+     "url": "https://www.openarchieven.nl/hco:27C3172A-8758-4A83-8E7B-336460D58BD8"
+    },
+    {
      "soort": "stamboom",
      "tekst": "Historische Vereniging Hardenberg en Omgeving: Johanna Pot",
      "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I98477.php"
@@ -1200,6 +1220,125 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "WikiTree: Johanna Pott",
      "url": "https://www.wikitree.com/wiki/Pott-133"
+    }
+   ]
+  },
+  {
+   "id": "k16e",
+   "voornamen": "Jantje",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "geb": "14-10-1855",
+   "gebplaats": "Avereest",
+   "ovl": "17-05-1863",
+   "ovlplaats": "Dedemsvaart (Ambt Hardenberg)",
+   "notitie": "Zij werd 7 jaar. Twee latere zusjes kregen ook de naam Jantje.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden 17-05-1863",
+     "url": "https://www.openarchieven.nl/hco:114A31E7-3069-49B4-A751-774DAEF6F98F"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+    }
+   ]
+  },
+  {
+   "id": "k16f",
+   "voornamen": "Jantje",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "geb": "27-01-1864",
+   "gebplaats": "Ambt Hardenberg",
+   "ovl": "21-11-1870",
+   "ovlplaats": "Avereest",
+   "notitie": "Zij werd 6 jaar.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest 21-11-1870",
+     "url": "https://www.openarchieven.nl/hco:66FA5A1D-E8F8-4EF9-8AA8-F60BE7F5DD23"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+    }
+   ]
+  },
+  {
+   "id": "k16g",
+   "voornamen": "Jentien",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "geb": "07-03-1866",
+   "gebplaats": "Avereest",
+   "ovl": "31-12-1882",
+   "ovlplaats": "Avereest",
+   "notitie": "Zij overleed op oudejaarsdag, 16 jaar oud.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Avereest 07-03-1866",
+     "url": "https://www.openarchieven.nl/hco:4BD0E397-86EB-433D-A1DC-7DDE1D66C37D"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Avereest 31-12-1882",
+     "url": "https://www.openarchieven.nl/hco:0471B9E3-5C4B-4607-90EF-39F3BB12200E"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+    }
+   ]
+  },
+  {
+   "id": "k16h",
+   "voornamen": "Jan",
+   "achternaam": "Pot",
+   "geslacht": "m",
+   "geb": "21-03-1871",
+   "gebplaats": "Avereest",
+   "ovl": "04-04-1871",
+   "ovlplaats": "Avereest",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+    }
+   ]
+  },
+  {
+   "id": "k16i",
+   "voornamen": "Jantje",
+   "achternaam": "Pot",
+   "geslacht": "v",
+   "geb": "27-05-1874",
+   "gebplaats": "Avereest",
+   "ovl": "22-06-1876",
+   "ovlplaats": "Avereest",
+   "notitie": "De derde dochter met deze naam. Zij werd 2 jaar.",
+   "vader": "k16",
+   "moeder": "k17",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
     }
    ]
   },
@@ -2503,7 +2642,7 @@ window.STAMBOOM = {
     "k34b",
     "k17"
    ],
-   "tekst": "Jacobus Omvlee kwam rond 1790 in Leiden ter wereld. Hij werkte er op het land rond de stad en trouwde met Elisabeth Kerkvliet. Zij kregen zes kinderen. Ergens tussen 1823 en 1826 verhuisde het gezin naar een heel andere wereld: de Ommerschans, een oud fort in het veen bij Ommen.\n\nDaar had de Maatschappij van Weldadigheid een kolonie ingericht. In het gesticht zaten bedelaars en landlopers opgesloten. Rondom lagen ruim twintig boerderijen. Jacobus zat niet in het gesticht. Hij was hoevenaar: de boer op een van die hoeven. Volgens de ene bron was dat hoeve 7, volgens de andere hoeve 19.\n\nOp 26 juni 1826 overleed Elisabeth, 41 jaar oud. Ruim vijf maanden later, op 7 december, hertrouwde Jacobus met Jeltje Jans Oostenbrink uit Vledder. Hij was 36, zij 34. Samen kregen ze nog vijf kinderen: Cornelis, Reintje, Keetje, Jan en in 1834 Jeltje.\n\nIn 1836 sloeg het noodlot twee keer toe. In mei stierf Keetje, vijf jaar oud. In juli werd Jacobus als hoevenaar ontslagen. Het gezin begon opnieuw in Dedemsvaart, en daar overleed in maart 1837 ook Reintje.\n\nJacobus werd hovenier en later visser. Jeltje Oostenbrink stierf in juli 1865. Een half jaar later, op 3 januari 1866, ging de oude man terug naar de stad waar hij was geboren. Hij overleed in Leiden op 21 december 1869 en werd 79.\n\nZijn jongste dochter Jeltje trouwde met de rietdekker Arend Pot. Haar verhaal eindigt nog veel verder van huis.",
+   "tekst": "Jacobus Omvlee kwam rond 1790 in Leiden ter wereld. Hij werkte er op het land rond de stad en trouwde met Elisabeth Kerkvliet. Zij kregen zes kinderen. Ergens tussen 1823 en 1826 verhuisde het gezin naar een heel andere wereld: de Ommerschans, een oud fort in het veen bij Ommen.\n\nDaar had de Maatschappij van Weldadigheid een kolonie ingericht. In het gesticht zaten bedelaars en landlopers opgesloten. Rondom lagen ruim twintig boerderijen. Jacobus zat niet in het gesticht. Hij was hoevenaar: de boer op een van die hoeven. Volgens de ene bron was dat hoeve 7, volgens de andere hoeve 19.\n\nOp 26 juni 1826 overleed Elisabeth, 41 jaar oud. Ruim vijf maanden later, op 7 december, hertrouwde Jacobus met Jeltje Jans Oostenbrink uit Vledder. Hij was 36, zij 34. Samen kregen ze nog vijf kinderen: Cornelis, Reintje, Keetje, Jan en in 1834 Jeltje. Het familieboek noemt een gezin van negen kinderen. In de akten en stambomen zijn er elf te vinden, uit twee huwelijken.\n\nIn 1836 sloeg het noodlot twee keer toe. In mei stierf Keetje, vijf jaar oud. In juli werd Jacobus als hoevenaar ontslagen. Het gezin begon opnieuw in Dedemsvaart, en daar overleed in maart 1837 ook Reintje.\n\nJacobus werd hovenier en later visser. Jeltje Oostenbrink stierf in juli 1865. Een half jaar later, op 3 januari 1866, ging de oude man terug naar de stad waar hij was geboren. Hij overleed in Leiden op 21 december 1869 en werd 79.\n\nZijn jongste dochter Jeltje trouwde met de rietdekker Arend Pot. Haar verhaal eindigt nog veel verder van huis.",
    "bronnen": [
     {
      "soort": "familie",
@@ -2583,12 +2722,22 @@ window.STAMBOOM = {
     "k16b",
     "k16d"
    ],
-   "tekst": "De meeste landverhuizers waren jong. Arend Pot was 64 toen hij op 27 augustus 1892 uit Avereest vertrok. Zijn vrouw Jeltje was 58. Hun dochter Diena van 23 ging mee.\n\nOp 14 september 1892 staan zij in Amerika ingeschreven als passagiers van het stoomschip Alaska. Ze reisden door naar Ogden in Utah, aan de voet van de bergen en zo'n duizend kilometer van de oceaan. Daar werd Pot al snel Pott.\n\nHet gezin viel in tweeën. Ook de kinderen Willem en Johanna kwamen in Ogden terecht. Willem noemde zich William, trouwde er in 1899 en was klompenmaker van beroep. Johanna trouwde er al in januari 1893 met Pouwel van Komen en kreeg negen kinderen. Johannes en Jacobus bleven in Avereest. Van Jacobus stamt de Nederlandse tak van deze site af.\n\nWaarom gingen ze? Ogden lag midden in het gebied van de mormonen, en veel Nederlandse bekeerlingen trokken daarheen. De Alaska voer bovendien voor de rederij die de meeste mormoonse reizigers vervoerde. Het past allemaal, maar een doopinschrijving is nog niet gevonden. Het blijft dus een sterk vermoeden.\n\nArend overleed in Ogden op 19 december 1912. Hij werd 84.",
+   "tekst": "De meeste landverhuizers waren jong. Arend Pot was 64 toen hij op 27 augustus 1892 uit Avereest vertrok. Zijn vrouw Jeltje was 58. Hun dochter Diena van 23 ging mee.\n\nOp 14 september 1892 staan zij in Amerika ingeschreven als passagiers van het stoomschip Alaska. Ze reisden door naar Ogden in Utah, aan de voet van de bergen en zo'n duizend kilometer van de oceaan. Daar werd Pot al snel Pott.\n\nArend en Jeltje hadden elf kinderen gekregen, allemaal in Nederland. Zes daarvan waren al gestorven, onder wie drie meisjes die alle drie Jantje heetten. Vijf waren er in 1892 nog over.\n\nDat gezin viel in tweeën. Ook de kinderen Willem en Johanna kwamen in Ogden terecht. Willem noemde zich William, trouwde er in 1899 en was klompenmaker van beroep. Johanna trouwde er al in januari 1893 met Pouwel van Komen. Hun kinderen werden Amerikanen. Een dochter kreeg de naam Yelta, net als oma. Johannes en Jacobus bleven in Avereest. Jacobus werd de stamvader van de Nederlandse tak.\n\nWaarom gingen ze? Volgens de overlevering was de familie mormoons. Ogden lag midden in het gebied van de mormonen, en veel Nederlandse bekeerlingen trokken daarheen. De Alaska voer bovendien voor de rederij die de meeste mormoonse reizigers vervoerde. Het past allemaal bij elkaar. Alleen een doopinschrijving is nog niet gevonden.\n\nArend overleed in Ogden op 19 december 1912. Hij werd 84.",
    "bronnen": [
+    {
+     "soort": "familie",
+     "tekst": "Familieboek Pot, passage doorgegeven in december 2026",
+     "url": ""
+    },
     {
      "soort": "stamboom",
      "tekst": "Stichting Historische Projecten: gezin Pot-Omvlee",
      "url": "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
     },
     {
      "soort": "stamboom",

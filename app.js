@@ -5,15 +5,18 @@ const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).sl
 
 /* ---------- opslag in deze browser ---------- */
 const DB = {
-  open() {
-    return this.p ??= new Promise((ok, fout) => {
-      const r = indexedDB.open('stamboom-pot', 2);
-      r.onupgradeneeded = () => ['personen', 'fotos', 'taken', 'verhalen'].forEach(n => r.result.objectStoreNames.contains(n) || r.result.createObjectStore(n, { keyPath: 'id' }));
-      r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); }; r.onerror = () => fout(r.error);
+  // Zonder versienummer: zo hoeft de site nooit te wachten op een ander tabblad.
+  p: {},
+  open(vak) {
+    const los = vak === 'verhalen', naam = los ? 'stamboom-pot-verhalen' : 'stamboom-pot';
+    return this.p[naam] ??= new Promise((ok, fout) => {
+      const r = indexedDB.open(naam);
+      r.onupgradeneeded = () => (los ? ['verhalen'] : ['personen', 'fotos', 'taken']).forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
+      r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); }; r.onblocked = () => fout(new Error('Sluit andere tabbladen met deze site.')); r.onerror = () => fout(r.error);
     });
   },
   async doe(vak, wijze, werk) {
-    const db = await this.open();
+    const db = await this.open(vak);
     return new Promise((ok, fout) => {
       const t = db.transaction(vak, wijze), r = werk(t.objectStore(vak));
       t.oncomplete = () => ok(r?.result); t.onerror = t.onabort = () => fout(t.error);
@@ -234,6 +237,11 @@ function tekenVerhalen() {
   const kaart = v => `<li><button data-id="${esc(v.id)}"><b>${esc(v.titel)}</b><span>${esc(v.jaren)}</span><p>${esc(alineas(v.tekst)[0])}</p></button></li>`;
   const eigenV = verhalen().filter(v => v.prive), rest = verhalen().filter(v => !v.prive);
   $('#tab-verhalen').innerHTML = `<h2>Verhalen</h2>${eigenV.length ? `<h3>Alleen voor de familie</h3><p class="stil">Deze verhalen staan alleen op dit apparaat, niet op internet.</p><ul class="verhalen">${eigenV.map(kaart).join('')}</ul><h3>Voor iedereen</h3>` : ''}<ul class="verhalen">${rest.map(kaart).join('')}</ul>`;
+}
+// Een door de browser bewaarde oudere pagina kent dit onderdeel nog niet. Maak het dan zelf.
+if (!$('#tab-verhalen')) {
+  $('#tab-fotos').insertAdjacentHTML('beforebegin', '<section id="tab-verhalen" hidden></section>');
+  $('nav [data-tab=fotos]').insertAdjacentHTML('beforebegin', '<button data-tab="verhalen">Verhalen</button>');
 }
 $('#tab-verhalen').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonVerhaal(b.dataset.id); });
 
