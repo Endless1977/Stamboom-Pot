@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen staan alleen in het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-22c",
+ "uitgave": "2026-12-22d",
  "start": "k1",
  "personen": [
   {
@@ -2629,53 +2629,9 @@ window.STAMBOOM = {
      "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
      "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
     }
-   ]
-  },
-  {
-   "id": "k192",
-   "voornamen": "Cornelis Benjamin",
-   "achternaam": "Eland",
-   "geslacht": "m",
-   "geb": "1758",
-   "ovl": "1832",
-   "notitie": "Zijn jaartallen en tweede naam komen uit een online stamboom.",
-   "huwelijken": [
-    {
-     "partner": "k193"
-    }
    ],
-   "bronnen": [
-    {
-     "soort": "akte",
-     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
-     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
-    },
-    {
-     "soort": "stamboom",
-     "tekst": "Family Tree Keith (Arthur Keith), Rocus Corneliszn Eland",
-     "url": "https://www.genealogieonline.nl/family-tree-keith/P9618.php"
-    }
-   ]
-  },
-  {
-   "id": "k193",
-   "voornamen": "Adriana",
-   "achternaam": "Borstlap",
-   "geslacht": "v",
-   "geb": "1767",
-   "ovl": "1837",
-   "bronnen": [
-    {
-     "soort": "akte",
-     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
-     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
-    },
-    {
-     "soort": "stamboom",
-     "tekst": "Family Tree Keith (Arthur Keith), Rocus Corneliszn Eland",
-     "url": "https://www.genealogieonline.nl/family-tree-keith/P9618.php"
-    }
-   ]
+   "vader": "k194",
+   "moeder": "k195"
   },
   {
    "id": "k98",
@@ -2774,7 +2730,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k204",
+   "moeder": "k205"
   },
   {
    "id": "k103",
@@ -2786,7 +2744,10 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k206",
+   "moeder": "k207",
+   "ouderTwijfel": true
   },
   {
    "id": "k104",
@@ -2832,13 +2793,13 @@ window.STAMBOOM = {
   {
    "id": "k105",
    "voornamen": "Hendrika",
-   "achternaam": "Schot",
+   "achternaam": "Sohet",
    "geslacht": "v",
    "geb": "1806",
    "gebplaats": "Klundert",
    "ovl": "27-03-1872",
    "ovlplaats": "Klundert",
-   "notitie": "Haar achternaam wisselt: Schot, Schet of Sohet.",
+   "notitie": "In akten staat zij ook als Schot en Schet. Haar vader heette Sohet.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2859,7 +2820,9 @@ window.STAMBOOM = {
      "tekst": "Family Tree Keith (Arthur Keith), Engel Voogd",
      "url": "https://www.genealogieonline.nl/family-tree-keith/P14300.php"
     }
-   ]
+   ],
+   "vader": "k210",
+   "moeder": "k211"
   },
   {
    "id": "k208",
@@ -2868,9 +2831,11 @@ window.STAMBOOM = {
    "geslacht": "m",
    "geb": "1781",
    "ovl": "1838",
+   "notitie": "Ook Jan Junij genoemd.\n\nUit te zoeken: zijn ouders. De kwartierstaat denkt aan de familie van Johannes Voogt, gedoopt in Steenbergen in 1759. Een online stamboom noemt Frans Voogt en Marie van Gastel.",
    "huwelijken": [
     {
-     "partner": "k209"
+     "partner": "k209",
+     "datum": "1803"
     }
    ],
    "bronnen": [
@@ -2878,6 +2843,10 @@ window.STAMBOOM = {
      "soort": "akte",
      "tekst": "Overlijden Klundert 25-09-1839, akte 27",
      "url": "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2891,9 +2860,11 @@ window.STAMBOOM = {
    "voornamen": "Teuntje",
    "achternaam": "Eland",
    "geslacht": "v",
-   "geb": "1780",
-   "ovl": "1811",
-   "notitie": "Ook een Eland. Of zij familie was van Rocus Eland is nog niet uitgezocht. Haar jaartallen komen uit een online stamboom.",
+   "geb": "01-11-1780",
+   "gebplaats": "Klundert",
+   "ovl": "16-09-1811",
+   "ovlplaats": "Klundert",
+   "notitie": "De tweede Eland-lijn in deze stamboom. De kwartierstaat noemt haar een nakomeling van Cornelis Claessen Eland. Andere stambomen laten zien dat zij van zijn broer Benjamin afstamt.",
    "bronnen": [
     {
      "soort": "akte",
@@ -2901,9 +2872,2748 @@ window.STAMBOOM = {
      "url": "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
     },
     {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
      "soort": "stamboom",
      "tekst": "Family Tree Keith (Arthur Keith), Engel Voogd",
      "url": "https://www.genealogieonline.nl/family-tree-keith/P14300.php"
+    }
+   ],
+   "vader": "k418",
+   "moeder": "k419"
+  },
+  {
+   "id": "k418",
+   "voornamen": "Engel",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "30-05-1750",
+   "gebplaats": "Klundert",
+   "ovl": "17-01-1801",
+   "ovlplaats": "Klundert",
+   "huwelijken": [
+    {
+     "partner": "k419",
+     "datum": "27-10-1776",
+     "plaats": "Klundert"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Doop Klundert 31-05-1750",
+     "url": "https://www.openarchieven.nl/bhi:a7f78b27-868f-6716-d263-8cf04a0c5d31"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Engel Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P12145.php"
+    }
+   ],
+   "vader": "k836",
+   "moeder": "k837"
+  },
+  {
+   "id": "k419",
+   "voornamen": "Maria Paulus",
+   "achternaam": "Huijsers",
+   "geslacht": "v",
+   "geb": "1740",
+   "ovl": "1816",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Engel Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P12145.php"
+    }
+   ]
+  },
+  {
+   "id": "k836",
+   "voornamen": "Benjamin Engelsz",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "12-10-1723",
+   "gebplaats": "Klundert",
+   "ovl": "februari 1766",
+   "ovlplaats": "Klundert",
+   "huwelijken": [
+    {
+     "partner": "k837"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Doop Klundert 31-05-1750",
+     "url": "https://www.openarchieven.nl/bhi:a7f78b27-868f-6716-d263-8cf04a0c5d31"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Familie Korteweg, Klundertse tak",
+     "url": "http://www.korteweg.org/genealogie/Klundert.pdf"
+    }
+   ],
+   "vader": "k1672",
+   "moeder": "k1673"
+  },
+  {
+   "id": "k837",
+   "voornamen": "Teuntje Adriaans",
+   "achternaam": "Korteweg",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Doop Klundert 31-05-1750",
+     "url": "https://www.openarchieven.nl/bhi:a7f78b27-868f-6716-d263-8cf04a0c5d31"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    }
+   ]
+  },
+  {
+   "id": "k1672",
+   "voornamen": "Engel Benjaminsz",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "notitie": "Hij was in 1750 getuige bij de doop van zijn kleinzoon Engel.",
+   "huwelijken": [
+    {
+     "partner": "k1673"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Doop Klundert 31-05-1750",
+     "url": "https://www.openarchieven.nl/bhi:a7f78b27-868f-6716-d263-8cf04a0c5d31"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    }
+   ],
+   "vader": "k3344"
+  },
+  {
+   "id": "k1673",
+   "voornamen": "Aartje Aris",
+   "achternaam": "de Man",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Doop Klundert 31-05-1750",
+     "url": "https://www.openarchieven.nl/bhi:a7f78b27-868f-6716-d263-8cf04a0c5d31"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    }
+   ]
+  },
+  {
+   "id": "k3344",
+   "voornamen": "Benjamin Claesz",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "1662",
+   "ovl": "1729",
+   "vader": "k1536",
+   "moeder": "k1537",
+   "notitie": "Broer van Cornelis Claessen Eland. Hier komen de twee Eland-lijnen samen.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Dinteloord en omliggende gemeenten",
+     "url": "https://www.genealogieonline.nl/en/dinteloord-en-omliggende-gemeenten/I53455.php"
+    }
+   ]
+  },
+  {
+   "id": "k192",
+   "voornamen": "Cornelis Benjamin",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "05-09-1758",
+   "gebplaats": "Lage Zwaluwe",
+   "ovl": "28-06-1832",
+   "ovlplaats": "Klundert",
+   "beroep": "Landbouwer",
+   "notitie": "Gedoopt op 10 september 1758.",
+   "huwelijken": [
+    {
+     "partner": "k193",
+     "datum": "23-11-1788",
+     "plaats": "Zevenbergen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
+     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Cornelis Benjamin Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P739.php"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k384",
+   "moeder": "k385"
+  },
+  {
+   "id": "k193",
+   "voornamen": "Adriana",
+   "achternaam": "Borstlap",
+   "geslacht": "v",
+   "geb": "1767",
+   "gebplaats": "Dongen",
+   "ovl": "17-04-1837",
+   "ovlplaats": "Klundert",
+   "notitie": "Gedoopt op 8 februari 1767.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
+     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Cornelis Benjamin Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P739.php"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k386",
+   "moeder": "k387"
+  },
+  {
+   "id": "k194",
+   "voornamen": "Leendert",
+   "achternaam": "Kerkhof",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k195"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k195",
+   "voornamen": "Johanna",
+   "achternaam": "Dudok",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k204",
+   "voornamen": "Jan",
+   "achternaam": "Hanegraaff",
+   "geslacht": "m",
+   "geb": "1759",
+   "gebplaats": "Brakel",
+   "ovl": "17-01-1833",
+   "ovlplaats": "Brakel",
+   "beroep": "Schipper",
+   "notitie": "Gedoopt op 25 februari 1759. Hij trouwde vijf keer. Na Pietertje Stoef waren dat Elisabeth Dijna Boeser, Alida van Leenhoff (Rotterdam, 1810), Teunisken van Anrooij (Zuilichem) en Lijntje van Hemert (Gameren, 2 december 1822).",
+   "huwelijken": [
+    {
+     "partner": "k205",
+     "datum": "11-03-1781",
+     "plaats": "Brakel"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k408",
+   "moeder": "k409"
+  },
+  {
+   "id": "k205",
+   "voornamen": "Pietertje",
+   "achternaam": "Stoef",
+   "geslacht": "v",
+   "ovl": "voor 11 oktober 1795",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k206",
+   "voornamen": "Hendrik",
+   "achternaam": "van Leenhoff",
+   "geslacht": "m",
+   "notitie": "In de kwartierstaat staat een vraagteken bij hem.",
+   "huwelijken": [
+    {
+     "partner": "k207"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "koppeling": "k103"
+  },
+  {
+   "id": "k207",
+   "voornamen": "Susanna",
+   "achternaam": "van Luttervelt",
+   "geslacht": "v",
+   "notitie": "In de kwartierstaat staat een vraagteken bij haar.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "koppeling": "k103"
+  },
+  {
+   "id": "k210",
+   "voornamen": "Joseph",
+   "achternaam": "Sohet",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k211"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k211",
+   "voornamen": "Pieternella",
+   "achternaam": "Boumans",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k212",
+   "voornamen": "Cornelis",
+   "achternaam": "de Gast",
+   "geslacht": "m",
+   "ovl": "08-08-1877",
+   "ovlplaats": "Fijnaart en Heijningen",
+   "huwelijken": [
+    {
+     "partner": "k213"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k424",
+   "moeder": "k425"
+  },
+  {
+   "id": "k213",
+   "voornamen": "Christina (Stijntje)",
+   "achternaam": "Prinse",
+   "geslacht": "v",
+   "ovl": "18-06-1858",
+   "ovlplaats": "Fijnaart en Heijningen",
+   "notitie": "Ook Catharina en Prinsen.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k214",
+   "voornamen": "Roeland",
+   "achternaam": "Ronge",
+   "geslacht": "m",
+   "gebplaats": "Willemstad",
+   "ovl": "10-04-1821",
+   "ovlplaats": "Willemstad",
+   "notitie": "Ook Roelof.",
+   "huwelijken": [
+    {
+     "partner": "k215",
+     "datum": "24-02-1813",
+     "plaats": "Fijnaart en Heijningen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k428",
+   "moeder": "k429"
+  },
+  {
+   "id": "k215",
+   "voornamen": "Hendrina",
+   "achternaam": "Saarloos",
+   "geslacht": "v",
+   "gebplaats": "Fijnaart en Heijningen",
+   "ovl": "02-05-1831",
+   "ovlplaats": "Willemstad",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k430",
+   "moeder": "k431"
+  },
+  {
+   "id": "k216",
+   "voornamen": "Cornelis",
+   "achternaam": "Hartman",
+   "geslacht": "m",
+   "geb": "1761",
+   "gebplaats": "Roosendaal",
+   "ovl": "22-06-1812",
+   "ovlplaats": "Oud Gastel",
+   "notitie": "Gedoopt op 1 november 1761.",
+   "huwelijken": [
+    {
+     "partner": "k217",
+     "datum": "24-03-1787",
+     "plaats": "Oud Gastel"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k432",
+   "moeder": "k433"
+  },
+  {
+   "id": "k217",
+   "voornamen": "Johanna Geeraerts",
+   "achternaam": "van Aken",
+   "geslacht": "v",
+   "geb": "1763",
+   "gebplaats": "Oud Gastel",
+   "ovl": "20-10-1845",
+   "ovlplaats": "Oud Gastel",
+   "notitie": "Gedoopt op 22 mei 1763.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k434",
+   "moeder": "k435"
+  },
+  {
+   "id": "k218",
+   "voornamen": "Cornelis",
+   "achternaam": "Troost",
+   "geslacht": "m",
+   "geb": "1767",
+   "gebplaats": "Zuid-Beijerland",
+   "ovl": "1837",
+   "ovlplaats": "Dinteloord en Prinsenland",
+   "notitie": "Een online stamboom geeft 1830 als sterfjaar.",
+   "huwelijken": [
+    {
+     "partner": "k219",
+     "datum": "1792",
+     "plaats": "Dinteloord"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k436",
+   "moeder": "k437"
+  },
+  {
+   "id": "k219",
+   "voornamen": "Maria",
+   "achternaam": "Ruijtenburg",
+   "geslacht": "v",
+   "geb": "1768",
+   "gebplaats": "Dinteloord",
+   "ovl": "1826",
+   "ovlplaats": "Dinteloord en Prinsenland",
+   "notitie": "Gedoopt op 21 februari 1768.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k220",
+   "voornamen": "Cornelis",
+   "achternaam": "van den Meeberg",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k221"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k221",
+   "voornamen": "Willemijntje",
+   "achternaam": "Dekkers",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k222",
+   "voornamen": "Gijmen",
+   "achternaam": "Agterdenbos",
+   "geslacht": "m",
+   "geb": "1758",
+   "gebplaats": "Heesbeen",
+   "notitie": "Gedoopt op 19 februari 1758. Ook Bosman genoemd.",
+   "huwelijken": [
+    {
+     "partner": "k223",
+     "datum": "",
+     "plaats": "Fijnaart"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k444",
+   "moeder": "k445"
+  },
+  {
+   "id": "k223",
+   "voornamen": "Willemijntje",
+   "achternaam": "de Hollander",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k384",
+   "voornamen": "Benjamin Cornelisz",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "12-10-1732",
+   "gebplaats": "Zevenbergen",
+   "ovl": "19-11-1808",
+   "ovlplaats": "Zevenbergen",
+   "beroep": "Bouwman",
+   "notitie": "Gedoopt op 10 april 1740. Hij was zeven toen hij werd gedoopt, en zijn vader was bij zijn geboorte al rond de zeventig. In 1769 hertrouwde hij met Johanna Michiels de Leeuw. Online stambomen geven 1818 als sterfjaar.",
+   "huwelijken": [
+    {
+     "partner": "k385",
+     "datum": "30-07-1758",
+     "plaats": "Zevenbergen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Cornelis Benjamin Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P739.php"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k768",
+   "moeder": "k769"
+  },
+  {
+   "id": "k385",
+   "voornamen": "Geertruij Margaretha",
+   "achternaam": "Rouwbosch",
+   "geslacht": "v",
+   "geb": "1734",
+   "gebplaats": "Lage Zwaluwe",
+   "ovl": "voor 5 mei 1769",
+   "ovlplaats": "Zevenbergen",
+   "notitie": "Gedoopt op 21 februari 1734. Ook Roubos.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Cornelis Benjamin Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P739.php"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k770",
+   "moeder": "k771"
+  },
+  {
+   "id": "k386",
+   "voornamen": "Rochus Dircxe",
+   "achternaam": "Borstlap",
+   "geslacht": "m",
+   "geb": "1719",
+   "gebplaats": "'s Gravenmoer",
+   "ovl": "14-02-1799",
+   "ovlplaats": "Dongen",
+   "notitie": "Gedoopt op 7 mei 1719. De huwelijksdatum is die van de ondertrouw.",
+   "huwelijken": [
+    {
+     "partner": "k387",
+     "datum": "11-04-1744",
+     "plaats": "Dongen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k772",
+   "moeder": "k773"
+  },
+  {
+   "id": "k387",
+   "voornamen": "Dingena Lamberts",
+   "achternaam": "Scheerders",
+   "geslacht": "v",
+   "geb": "1723",
+   "gebplaats": "Dongen",
+   "ovl": "01-05-1798",
+   "ovlplaats": "Dongen",
+   "notitie": "Gedoopt op 13 maart 1723.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k774",
+   "moeder": "k775"
+  },
+  {
+   "id": "k408",
+   "voornamen": "Bastiaan",
+   "achternaam": "Hanegraaff",
+   "geslacht": "m",
+   "geb": "1730",
+   "gebplaats": "Werkendam",
+   "ovl": "09-03-1816",
+   "ovlplaats": "Brakel",
+   "beroep": "Schipper",
+   "notitie": "Gedoopt op 22 november 1730.",
+   "huwelijken": [
+    {
+     "partner": "k409",
+     "datum": "24-04-1757",
+     "plaats": "Brakel"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k816",
+   "moeder": "k817"
+  },
+  {
+   "id": "k409",
+   "voornamen": "Elisabeth",
+   "achternaam": "van der Meijden",
+   "geslacht": "v",
+   "geb": "1735",
+   "gebplaats": "Brakel",
+   "ovl": "1775",
+   "ovlplaats": "Brakel",
+   "notitie": "Gedoopt op 15 november 1735.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k818",
+   "moeder": "k819"
+  },
+  {
+   "id": "k424",
+   "voornamen": "Pieter",
+   "achternaam": "de Gast",
+   "geslacht": "m",
+   "geb": "1755",
+   "gebplaats": "Dussen",
+   "ovl": "1802",
+   "ovlplaats": "Willemstad",
+   "notitie": "Gedoopt op 20 december 1755. Begraven op 21 oktober 1802.",
+   "huwelijken": [
+    {
+     "partner": "k425",
+     "datum": "12-03-1786",
+     "plaats": "Willemstad"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k848",
+   "moeder": "k849"
+  },
+  {
+   "id": "k425",
+   "voornamen": "Elisabeth",
+   "achternaam": "van Draalst",
+   "geslacht": "v",
+   "geb": "1763",
+   "gebplaats": "Willemstad",
+   "ovl": "18-09-1810",
+   "ovlplaats": "Willemstad",
+   "notitie": "Gedoopt op 26 februari 1763.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k850",
+   "moeder": "k851"
+  },
+  {
+   "id": "k428",
+   "voornamen": "Antoine",
+   "achternaam": "Ronge",
+   "geslacht": "m",
+   "notitie": "Ook Antonie.",
+   "huwelijken": [
+    {
+     "partner": "k429"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k429",
+   "voornamen": "Elisabeth",
+   "achternaam": "Defrel",
+   "geslacht": "v",
+   "notitie": "Ook De Frel.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k430",
+   "voornamen": "Pierre",
+   "achternaam": "Saarloos",
+   "geslacht": "m",
+   "notitie": "Ook Pieter.",
+   "huwelijken": [
+    {
+     "partner": "k431"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k431",
+   "voornamen": "Maria",
+   "achternaam": "Vermaas",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k432",
+   "voornamen": "Laurentius Johannes",
+   "achternaam": "Hartman",
+   "geslacht": "m",
+   "geb": "1720",
+   "gebplaats": "Roosendaal",
+   "ovl": "15-09-1794",
+   "ovlplaats": "Roosendaal",
+   "notitie": "Gedoopt op 8 januari 1720.",
+   "huwelijken": [
+    {
+     "partner": "k433",
+     "datum": "19-07-1749",
+     "plaats": "Roosendaal"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k864",
+   "moeder": "k865"
+  },
+  {
+   "id": "k433",
+   "voornamen": "Maria Cornelis",
+   "achternaam": "Smul",
+   "geslacht": "v",
+   "geb": "1723",
+   "gebplaats": "Zundert",
+   "ovl": "27-08-1794",
+   "ovlplaats": "Roosendaal",
+   "notitie": "Gedoopt op 25 maart 1723. Zij en haar man stierven nog geen drie weken na elkaar.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k434",
+   "voornamen": "Geraert Cornelis",
+   "achternaam": "van Aken",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k435"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k868",
+   "moeder": "k869"
+  },
+  {
+   "id": "k435",
+   "voornamen": "Rachel",
+   "achternaam": "Valck",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k436",
+   "voornamen": "Willem",
+   "achternaam": "Troost",
+   "geslacht": "m",
+   "geb": "1735",
+   "gebplaats": "Numansdorp",
+   "ovl": "1774",
+   "ovlplaats": "Zuid-Beijerland",
+   "huwelijken": [
+    {
+     "partner": "k437",
+     "datum": "1764",
+     "plaats": "Zuid-Beijerland"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k872",
+   "moeder": "k873"
+  },
+  {
+   "id": "k437",
+   "voornamen": "Reinburgje",
+   "achternaam": "Boenders",
+   "geslacht": "v",
+   "geb": "1734",
+   "gebplaats": "Buitensluis (Numansdorp)",
+   "ovl": "1788",
+   "ovlplaats": "Numansdorp",
+   "notitie": "Haar voornaam kwam terug bij haar kleindochter Reinburgje Troost.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k874",
+   "moeder": "k875"
+  },
+  {
+   "id": "k444",
+   "voornamen": "Gerrit",
+   "achternaam": "Agterdenbos",
+   "geslacht": "m",
+   "geb": "28-10-1731",
+   "gebplaats": "Herpt",
+   "notitie": "Ook Bosman genoemd. In de kwartierstaat staat dat hij voor 1837 overleed. Dat jaartal is waarschijnlijk een tikfout.",
+   "huwelijken": [
+    {
+     "partner": "k445",
+     "datum": "30-06-1754",
+     "plaats": "Heesbeen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k888",
+   "moeder": "k889"
+  },
+  {
+   "id": "k445",
+   "voornamen": "Adriaantje",
+   "achternaam": "Garstman",
+   "geslacht": "v",
+   "geb": "1737",
+   "gebplaats": "Heesbeen",
+   "notitie": "Gedoopt op 14 december 1737.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k890",
+   "moeder": "k891"
+  },
+  {
+   "id": "k768",
+   "voornamen": "Cornelis Claessen",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "ca. 1660",
+   "gebplaats": "Klundert",
+   "ovl": "tussen 10 april 1740 en 29 juli 1741",
+   "ovlplaats": "Zevenbergen",
+   "beroep": "Bouwman in de polder Niervaart, schepen van Klundert",
+   "notitie": "Hij trouwde eerst in 1692 met Catharina Leenderts Jonckint. Op zijn oude dag hertrouwde hij met de achttienjarige Teuntje Witbols.",
+   "huwelijken": [
+    {
+     "partner": "k769",
+     "datum": "23-10-1728",
+     "plaats": "Zevenbergen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1536",
+   "moeder": "k1537"
+  },
+  {
+   "id": "k769",
+   "voornamen": "Teuntje Jans",
+   "achternaam": "Witbols",
+   "geslacht": "v",
+   "geb": "1710",
+   "gebplaats": "Lage Zwaluwe",
+   "ovl": "1783",
+   "ovlplaats": "Zevenbergen",
+   "notitie": "Gedoopt op 28 september 1710. Begraven op 18 oktober 1783. Na de dood van Cornelis trouwde zij op 29 juli 1741 met Pieter Leenderts van der Heijden.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1538",
+   "moeder": "k1539"
+  },
+  {
+   "id": "k770",
+   "voornamen": "Johannes Hendriks",
+   "achternaam": "Roubos",
+   "geslacht": "m",
+   "geb": "1703",
+   "gebplaats": "Dussen",
+   "ovl": "30-12-1769",
+   "ovlplaats": "Dussen",
+   "notitie": "Gedoopt op 30 september 1703.",
+   "huwelijken": [
+    {
+     "partner": "k771",
+     "datum": "20-01-1730",
+     "plaats": "Waspik"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k771",
+   "voornamen": "Chieltje Wouterse",
+   "achternaam": "Seijlman",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k772",
+   "voornamen": "Dirk Jansz",
+   "achternaam": "Borstlap",
+   "geslacht": "m",
+   "geb": "1679",
+   "gebplaats": "'s Gravenmoer",
+   "ovl": "januari 1744",
+   "ovlplaats": "'s Gravenmoer",
+   "notitie": "Gedoopt op 25 juni 1679. De huwelijksdatum is die van de ondertrouw.",
+   "huwelijken": [
+    {
+     "partner": "k773",
+     "datum": "14-08-1706",
+     "plaats": "'s Gravenmoer"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1544",
+   "moeder": "k1545"
+  },
+  {
+   "id": "k773",
+   "voornamen": "Cornelia Adriaans",
+   "achternaam": "van Seters",
+   "geslacht": "v",
+   "geb": "1679",
+   "gebplaats": "'s Gravenmoer",
+   "ovl": "januari 1755",
+   "ovlplaats": "'s Gravenmoer",
+   "notitie": "Gedoopt op 8 januari 1679.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k774",
+   "voornamen": "Lambert Adriaan",
+   "achternaam": "Scheerders",
+   "geslacht": "m",
+   "geb": "1686",
+   "gebplaats": "Dongen",
+   "notitie": "Gedoopt op 19 mei 1686.",
+   "huwelijken": [
+    {
+     "partner": "k775"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1548",
+   "moeder": "k1549"
+  },
+  {
+   "id": "k775",
+   "voornamen": "Anthonia",
+   "achternaam": "Cluijtenaars",
+   "geslacht": "v",
+   "geb": "1687",
+   "gebplaats": "Breda",
+   "ovl": "15-01-1742",
+   "ovlplaats": "Dongen",
+   "notitie": "Gedoopt op 5 april 1687.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1550",
+   "moeder": "k1551"
+  },
+  {
+   "id": "k816",
+   "voornamen": "Jan",
+   "achternaam": "Hanegraaff",
+   "geslacht": "m",
+   "geb": "1695",
+   "gebplaats": "Werkendam",
+   "notitie": "Gedoopt op 14 augustus 1695. De huwelijksdatum is die van de ondertrouw. In 1734 hertrouwde hij met Bastiaentje de Haen.",
+   "huwelijken": [
+    {
+     "partner": "k817",
+     "datum": "20-06-1723",
+     "plaats": "Werkendam"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1632",
+   "moeder": "k1633"
+  },
+  {
+   "id": "k817",
+   "voornamen": "Anneke",
+   "achternaam": "Heijmans",
+   "geslacht": "v",
+   "geb": "1700",
+   "gebplaats": "Werkendam",
+   "notitie": "Gedoopt op 1 augustus 1700.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1634",
+   "moeder": "k1635"
+  },
+  {
+   "id": "k818",
+   "voornamen": "Jan",
+   "achternaam": "van der Meijden",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k819",
+     "datum": "ca. 1730",
+     "plaats": ""
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k819",
+   "voornamen": "Mayke",
+   "achternaam": "de Groot",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k848",
+   "voornamen": "Cornelis",
+   "achternaam": "de Gast",
+   "geslacht": "m",
+   "geb": "1730",
+   "gebplaats": "Dussen",
+   "beroep": "Watermolenaar",
+   "notitie": "Gedoopt op 3 december 1730. In 1759 was hij watermolenaar in Hoeven. Hij trouwde eerst in 1753 met Pieternel de Vos.",
+   "huwelijken": [
+    {
+     "partner": "k849",
+     "datum": "24-07-1755",
+     "plaats": "Dussen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1696",
+   "moeder": "k1697"
+  },
+  {
+   "id": "k849",
+   "voornamen": "Maria",
+   "achternaam": "Nederveen",
+   "geslacht": "v",
+   "geb": "1733",
+   "gebplaats": "Dussen",
+   "notitie": "Gedoopt op 19 juli 1733.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1698",
+   "moeder": "k1699"
+  },
+  {
+   "id": "k850",
+   "voornamen": "Paulus",
+   "achternaam": "van Draalst",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k851"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k851",
+   "voornamen": "Hendrikje",
+   "achternaam": "de Quartel",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k864",
+   "voornamen": "Johannes",
+   "achternaam": "Hartman",
+   "geslacht": "m",
+   "geb": "1689",
+   "gebplaats": "Breda",
+   "ovlplaats": "Roosendaal",
+   "notitie": "Gedoopt op 1 maart 1689.",
+   "huwelijken": [
+    {
+     "partner": "k865",
+     "datum": "15-07-1714",
+     "plaats": "Heusden"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1728"
+  },
+  {
+   "id": "k865",
+   "voornamen": "Maria",
+   "achternaam": "van Munster",
+   "geslacht": "v",
+   "geb": "1692",
+   "gebplaats": "Hilvarenbeek",
+   "ovl": "04-08-1752",
+   "ovlplaats": "Roosendaal",
+   "notitie": "Gedoopt op 14 maart 1692.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1730",
+   "moeder": "k1731"
+  },
+  {
+   "id": "k868",
+   "voornamen": "Cornelis Gerritsz",
+   "achternaam": "van Aken",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k869"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k869",
+   "voornamen": "Aertien Marcelissen",
+   "achternaam": "Roodbeen",
+   "geslacht": "v",
+   "notitie": "Ook Anna.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k872",
+   "voornamen": "Ary Jacobs",
+   "achternaam": "Troost",
+   "geslacht": "m",
+   "geb": "1704",
+   "gebplaats": "Zuid-Beijerland",
+   "ovl": "1768",
+   "ovlplaats": "Numansdorp",
+   "beroep": "Meester gareelmaker",
+   "notitie": "Een gareelmaker maakte tuig voor trekpaarden. Hij trouwde eerst met Ariaantje van Dam.",
+   "huwelijken": [
+    {
+     "partner": "k873",
+     "datum": "1730",
+     "plaats": "Zuid-Beijerland"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1744",
+   "moeder": "k1745"
+  },
+  {
+   "id": "k873",
+   "voornamen": "Maike Willems",
+   "achternaam": "Vermaas",
+   "geslacht": "v",
+   "geb": "1705",
+   "gebplaats": "Numansdorp",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1746",
+   "moeder": "k1747"
+  },
+  {
+   "id": "k874",
+   "voornamen": "Arie Ariens",
+   "achternaam": "Boender",
+   "geslacht": "m",
+   "geb": "ca. 1697",
+   "gebplaats": "Zuid-Beijerland",
+   "huwelijken": [
+    {
+     "partner": "k875",
+     "datum": "1718",
+     "plaats": "Mijnsheerenland"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k875",
+   "voornamen": "Jannetje Cornelis",
+   "achternaam": "de Koome",
+   "geslacht": "v",
+   "geb": "ca. 1700",
+   "gebplaats": "Mijnsheerenland",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k888",
+   "voornamen": "Jan Goosen",
+   "achternaam": "Agterdenbos",
+   "geslacht": "m",
+   "gebplaats": "Bern",
+   "beroep": "Meesterknecht",
+   "huwelijken": [
+    {
+     "partner": "k889",
+     "datum": "07-02-1723",
+     "plaats": "Hedikhuizen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1776",
+   "moeder": "k1777"
+  },
+  {
+   "id": "k889",
+   "voornamen": "Elisabeth Jan",
+   "achternaam": "Stevense",
+   "geslacht": "v",
+   "gebplaats": "Herpt",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k1778",
+   "moeder": "k1779"
+  },
+  {
+   "id": "k890",
+   "voornamen": "Jan Goosens",
+   "achternaam": "Garstman",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k891"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k891",
+   "voornamen": "Gijsbertje Simons",
+   "achternaam": "van Bommel",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1536",
+   "voornamen": "Claes Jansz",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "ca. 1607",
+   "gebplaats": "Klundert",
+   "ovl": "tussen 24 september 1677 en 8 februari 1678",
+   "ovlplaats": "Klundert",
+   "beroep": "Bouwman in de Grote Polder, schepen van Klundert",
+   "notitie": "Hij trouwde eerst in 1637 met Soetke Thonisdr., weduwe van Cornelis Gijsbrechts. Van zijn zonen Cornelis en Benjamin stammen beide Eland-lijnen in deze stamboom af.",
+   "huwelijken": [
+    {
+     "partner": "k1537",
+     "datum": "ca. 1658",
+     "plaats": ""
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3072"
+  },
+  {
+   "id": "k1537",
+   "voornamen": "Laureyske",
+   "achternaam": "Barents",
+   "geslacht": "v",
+   "geb": "ca. 1641",
+   "ovl": "1713",
+   "ovlplaats": "Klundert",
+   "notitie": "Begraven op 6 januari 1713. Zij hertrouwde op 2 september 1679 met Arie Japhten.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3074",
+   "moeder": "k3075"
+  },
+  {
+   "id": "k1538",
+   "voornamen": "Johannes Antoon",
+   "achternaam": "Witbol",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k1539"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1539",
+   "voornamen": "Syke Ariens",
+   "achternaam": "Arisman",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1544",
+   "voornamen": "Jan Adamsz",
+   "achternaam": "Borstlap",
+   "geslacht": "m",
+   "ovl": "voor 6 augustus 1703",
+   "ovlplaats": "'s Gravenmoer",
+   "huwelijken": [
+    {
+     "partner": "k1545",
+     "datum": "ca. 1668",
+     "plaats": ""
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3088",
+   "moeder": "k3089"
+  },
+  {
+   "id": "k1545",
+   "voornamen": "Elisabeth Stevens",
+   "achternaam": "Block",
+   "geslacht": "v",
+   "gebplaats": "Dongen",
+   "ovl": "08-09-1728",
+   "ovlplaats": "'s Gravenmoer",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1548",
+   "voornamen": "Adriaen Hendricks",
+   "achternaam": "Scheerders",
+   "geslacht": "m",
+   "geb": "1643",
+   "gebplaats": "Dongen",
+   "huwelijken": [
+    {
+     "partner": "k1549"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3096",
+   "moeder": "k3097"
+  },
+  {
+   "id": "k1549",
+   "voornamen": "Adriaentje Gerrit Jan",
+   "achternaam": "van de Nieuwenhuijsen",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1550",
+   "voornamen": "Adriaen",
+   "achternaam": "Cluijtenaers",
+   "geslacht": "m",
+   "geb": "ca. 1650",
+   "ovl": "ca. 1688",
+   "ovlplaats": "Breda",
+   "huwelijken": [
+    {
+     "partner": "k1551",
+     "datum": "1681",
+     "plaats": "Breda"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1551",
+   "voornamen": "Maria",
+   "achternaam": "Brouwers",
+   "geslacht": "v",
+   "geb": "ca. 1655",
+   "ovlplaats": "Dongen",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1632",
+   "voornamen": "Bastiaen Joosten",
+   "achternaam": "Hanegraaff",
+   "geslacht": "m",
+   "geb": "1668",
+   "gebplaats": "Werkendam",
+   "ovl": "november 1740",
+   "ovlplaats": "Werkendam",
+   "beroep": "Schepen van Werkendam, kerkmeester, diaken en ouderling",
+   "notitie": "Gedoopt op 1 januari 1668. Hij was kerkmeester in 1705, schepen van 1718 tot 1730, diaken in 1726 en 1727 en daarna een paar keer ouderling.",
+   "huwelijken": [
+    {
+     "partner": "k1633",
+     "datum": "ca. 1694",
+     "plaats": ""
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3264",
+   "moeder": "k3265"
+  },
+  {
+   "id": "k1633",
+   "voornamen": "Mayke Gerrits",
+   "achternaam": "van de Koppel",
+   "geslacht": "v",
+   "geb": "ca. 1670",
+   "gebplaats": "Almkerk",
+   "ovlplaats": "Werkendam",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3266",
+   "moeder": "k3267"
+  },
+  {
+   "id": "k1634",
+   "voornamen": "Arien",
+   "achternaam": "Heijmans",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k1635"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1635",
+   "voornamen": "Anneke",
+   "achternaam": "Febris",
+   "geslacht": "v",
+   "notitie": "De maker van de kwartierstaat denkt dat zij familie was van Hendrick Febris, de tweede man van Jannegie van Wenschen.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1696",
+   "voornamen": "Peter",
+   "achternaam": "de Gast",
+   "geslacht": "m",
+   "geb": "1700",
+   "gebplaats": "Dussen",
+   "notitie": "Gedoopt op 7 maart 1700.",
+   "huwelijken": [
+    {
+     "partner": "k1697",
+     "datum": "13-06-1723",
+     "plaats": "Dussen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3392",
+   "moeder": "k3393"
+  },
+  {
+   "id": "k1697",
+   "voornamen": "Lesia",
+   "achternaam": "Legrouw",
+   "geslacht": "v",
+   "geb": "ca. 1704",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3394",
+   "moeder": "k3395"
+  },
+  {
+   "id": "k1698",
+   "voornamen": "Michiel",
+   "achternaam": "Nederveen",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k1699"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1699",
+   "voornamen": "Cornelia",
+   "achternaam": "van Itersum",
+   "geslacht": "v",
+   "notitie": "Ook Van Hersum.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1728",
+   "voornamen": "Joannes",
+   "achternaam": "Hartman",
+   "geslacht": "m",
+   "notitie": "Woonde in 1689 in Breda.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1730",
+   "voornamen": "Leonardus",
+   "achternaam": "van Munster",
+   "geslacht": "m",
+   "ovl": "voor 1702",
+   "huwelijken": [
+    {
+     "partner": "k1731",
+     "datum": "14-06-1691",
+     "plaats": "Hilvarenbeek"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1731",
+   "voornamen": "Joanna Claes Wouters",
+   "achternaam": "van Goirle",
+   "geslacht": "v",
+   "geb": "1663",
+   "gebplaats": "Hilvarenbeek",
+   "notitie": "Gedoopt op 9 juni 1663. Ook Jenneke.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3462",
+   "moeder": "k3463"
+  },
+  {
+   "id": "k1744",
+   "voornamen": "Jacob Leenderts",
+   "achternaam": "Troost",
+   "geslacht": "m",
+   "geb": "ca. 1659",
+   "gebplaats": "Heinenoord",
+   "beroep": "Meester rietdekker",
+   "notitie": "Ook aan deze kant van de familie een rietdekker. In 1686 en 1687 dekte hij de korenmolen van Mijnsheerenland. Hij woonde in de Hitsert, bij Zuid-Beijerland.",
+   "huwelijken": [
+    {
+     "partner": "k1745",
+     "datum": "1683",
+     "plaats": "Mijnsheerenland"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "André den Haan, genealogie Hoeksche Waard",
+     "url": "https://andredenhaan.mijnstamboomonline.nl/genealogie-hoeksche-waard/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k3488",
+   "moeder": "k3489"
+  },
+  {
+   "id": "k1745",
+   "voornamen": "Maria Pieters",
+   "achternaam": "Blankert",
+   "geslacht": "v",
+   "geb": "ca. 1660",
+   "notitie": "De kwartierstaat zegt: geboren voor 1659.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1746",
+   "voornamen": "Willem Leenders",
+   "achternaam": "Vermaas",
+   "geslacht": "m",
+   "notitie": "Woonde in Zuid-Beijerland.",
+   "huwelijken": [
+    {
+     "partner": "k1747"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1747",
+   "voornamen": "Ariaantje Goosens",
+   "achternaam": "van Es",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1776",
+   "voornamen": "Goosen",
+   "achternaam": "Agterdenbos",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k1777"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1777",
+   "voornamen": "Maria",
+   "achternaam": "Allons",
+   "geslacht": "v",
+   "ovl": "voor 1686",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1778",
+   "voornamen": "Jan",
+   "achternaam": "Stevense",
+   "geslacht": "m",
+   "beroep": "Soldaat",
+   "huwelijken": [
+    {
+     "partner": "k1779"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k1779",
+   "voornamen": "Johanna",
+   "achternaam": "Huijberts",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3072",
+   "voornamen": "Jan Claesz",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "ca. 1579",
+   "notitie": "De oudste Eland in deze lijn. Zijn vrouw is niet bekend. De naam werd ook als Elant geschreven.",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Drogtrop, nakomelingen van Jan Claesz Eland",
+     "url": "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3074",
+   "voornamen": "Barent",
+   "achternaam": "Barentsz",
+   "geslacht": "m",
+   "ovl": "voor 13 december 1667",
+   "beroep": "Landpachter",
+   "huwelijken": [
+    {
+     "partner": "k3075",
+     "datum": "23-06-1641",
+     "plaats": "Klundert"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3075",
+   "voornamen": "Beatrijs",
+   "achternaam": "Benjamins",
+   "geslacht": "v",
+   "ovl": "voor 23 juni 1643",
+   "notitie": "Haar vadersnaam Benjamin werd bij de Elanden een voornaam die steeds terugkwam.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3088",
+   "voornamen": "Adam Adriaensz",
+   "achternaam": "Borstlap",
+   "geslacht": "m",
+   "ovl": "1698",
+   "ovlplaats": "'s Gravenmoer",
+   "notitie": "Begraven op 30 augustus 1698.",
+   "huwelijken": [
+    {
+     "partner": "k3089"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3089",
+   "voornamen": "Anneke Jans",
+   "achternaam": "Lambrechts",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3096",
+   "voornamen": "Hendrik Jan Peters",
+   "achternaam": "Scheerders",
+   "geslacht": "m",
+   "geb": "ca. 1600",
+   "gebplaats": "Dongen",
+   "ovl": "1645",
+   "ovlplaats": "Dongen",
+   "notitie": "Begraven op 9 april 1645.",
+   "huwelijken": [
+    {
+     "partner": "k3097",
+     "datum": "30-01-1631",
+     "plaats": "Dongen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3097",
+   "voornamen": "Barbera Adriaen",
+   "achternaam": "van Heijst",
+   "geslacht": "v",
+   "geb": "ca. 1605",
+   "gebplaats": "Dongen",
+   "ovl": "1675",
+   "ovlplaats": "Dongen",
+   "notitie": "Voluit Barbera Adriaen Jan Danielszoon van Heijst.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3264",
+   "voornamen": "Joost Paulusz",
+   "achternaam": "Hanegraeff",
+   "geslacht": "m",
+   "geb": "1635",
+   "gebplaats": "Werkendam",
+   "ovl": "21-11-1715",
+   "ovlplaats": "Werkendam",
+   "beroep": "Schepen van Werkendam",
+   "notitie": "Gedoopt op 14 augustus 1635.",
+   "huwelijken": [
+    {
+     "partner": "k3265",
+     "datum": "02-09-1660",
+     "plaats": "Werkendam"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k6528",
+   "moeder": "k6529"
+  },
+  {
+   "id": "k3265",
+   "voornamen": "Jannegie Jans",
+   "achternaam": "van Wenschen",
+   "geslacht": "v",
+   "ovl": "na 1711",
+   "notitie": "Zij trouwde eerder met Cornelis Cornelisz Croon (1649) en Hendrick Dirckse Febris (1658).",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k6530",
+   "moeder": "k6531"
+  },
+  {
+   "id": "k3266",
+   "voornamen": "Gerrit Willemsz",
+   "achternaam": "van de Koppel",
+   "geslacht": "m",
+   "beroep": "Schepen van Almkerk",
+   "huwelijken": [
+    {
+     "partner": "k3267",
+     "datum": "ca. 1650",
+     "plaats": "Emmikhoven"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3267",
+   "voornamen": "Lijsbeth Jacobs",
+   "achternaam": "Snoeck",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3392",
+   "voornamen": "Gerrit Cornelisz",
+   "achternaam": "de Gast",
+   "geslacht": "m",
+   "notitie": "Woonde in Dussen.",
+   "huwelijken": [
+    {
+     "partner": "k3393"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3393",
+   "voornamen": "Jenneke Dircks",
+   "achternaam": "van de Linde",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3394",
+   "voornamen": "Mozes",
+   "achternaam": "Legrouw",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k3395"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3395",
+   "voornamen": "Theuntje",
+   "achternaam": "Kind",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3462",
+   "voornamen": "Nicolaes Wouters Jan",
+   "achternaam": "van Goirle",
+   "geslacht": "m",
+   "geb": "ca. 1625",
+   "ovl": "ca. 1707",
+   "ovlplaats": "Hilvarenbeek",
+   "huwelijken": [
+    {
+     "partner": "k3463"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k6924"
+  },
+  {
+   "id": "k3463",
+   "voornamen": "Maria Nicolaes",
+   "achternaam": "Woestenbergh",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k3488",
+   "voornamen": "Leendert Jacobsz",
+   "achternaam": "Troost",
+   "geslacht": "m",
+   "geb": "1624",
+   "gebplaats": "Heinenoord",
+   "huwelijken": [
+    {
+     "partner": "k3489"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k6976",
+   "moeder": "k6977"
+  },
+  {
+   "id": "k3489",
+   "voornamen": "Neeltje Aertsdr.",
+   "achternaam": "Verkes",
+   "geslacht": "v",
+   "notitie": "In andere stambomen heet zij Van der Kest.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k6528",
+   "voornamen": "Poulus Woutersz",
+   "achternaam": "Hanegraeff",
+   "geslacht": "m",
+   "geb": "ca. 1605",
+   "ovl": "voor 1 juni 1675",
+   "ovlplaats": "Werkendam",
+   "notitie": "De huwelijksdatum is die van de ondertrouw. Hij hertrouwde in 1651 met Huijbertje Jansdr. van Capel en in 1654 met Heijltje Goverts. Ook Haneveer genoemd.",
+   "huwelijken": [
+    {
+     "partner": "k6529",
+     "datum": "28-10-1632",
+     "plaats": "Werkendam"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Hagenbeek, Hanegraef uit Werkendam",
+     "url": "https://www.hagenbeekgenealogie.nl/GDP/hagenbeek004061.htm"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k13056",
+   "moeder": "k13057"
+  },
+  {
+   "id": "k6529",
+   "voornamen": "Ariaantje Joosten",
+   "achternaam": "Mink",
+   "geslacht": "v",
+   "ovl": "december 1650",
+   "ovlplaats": "Werkendam",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k13058",
+   "moeder": "k13059"
+  },
+  {
+   "id": "k6530",
+   "voornamen": "Jan Jans",
+   "achternaam": "Cremer",
+   "geslacht": "m",
+   "ovl": "voor 22 mei 1658",
+   "ovlplaats": "Werkendam",
+   "notitie": "Ook Van Wenschen genoemd.",
+   "huwelijken": [
+    {
+     "partner": "k6531"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k6531",
+   "voornamen": "Neeltjen",
+   "achternaam": "",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k6924",
+   "voornamen": "Wouter Jansen Claes",
+   "achternaam": "van Goirle",
+   "geslacht": "m",
+   "geb": "1605",
+   "gebplaats": "Hilvarenbeek",
+   "ovl": "ca. 1667",
+   "notitie": "Gedoopt op 21 juni 1605. In het Latijn Walterus.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k6976",
+   "voornamen": "Jacob",
+   "achternaam": "Pietersz",
+   "geslacht": "m",
+   "notitie": "Hij gebruikte de naam Troost nog niet. Zijn zoon nam die over van zijn moeder.",
+   "huwelijken": [
+    {
+     "partner": "k6977"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k6977",
+   "voornamen": "Anne Jansdr.",
+   "achternaam": "Troost",
+   "geslacht": "v",
+   "geb": "ca. 1585",
+   "ovl": "voor 1665",
+   "ovlplaats": "Heinenoord",
+   "notitie": "Haar geboortejaar komt uit een online stamboom. Via haar kwam de naam Troost in deze lijn.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k13954",
+   "moeder": "k13955"
+  },
+  {
+   "id": "k13056",
+   "voornamen": "Wouter Woutersz",
+   "achternaam": "Hanegraeff",
+   "geslacht": "m",
+   "geb": "ca. 1575",
+   "ovl": "1642",
+   "ovlplaats": "Werkendam",
+   "beroep": "Timmerman, schepen en leenman van Werkendam",
+   "notitie": "Begraven op 15 maart 1642. Hij noemde zich De Jonge. In 1610 hertrouwde hij met Lijsbeth Jansdr. Over zijn geboortejaar lopen stambomen uiteen, van 1550 tot 1575.",
+   "huwelijken": [
+    {
+     "partner": "k13057",
+     "datum": "ca. 1600",
+     "plaats": ""
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Hagenbeek, Hanegraef uit Werkendam",
+     "url": "https://www.hagenbeekgenealogie.nl/GDP/hagenbeek004061.htm"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k26112",
+   "moeder": "k26113"
+  },
+  {
+   "id": "k13057",
+   "voornamen": "Grietje Stoffels Bastiaens",
+   "achternaam": "den Boer",
+   "geslacht": "v",
+   "ovlplaats": "Werkendam",
+   "notitie": "Ook Timmerman genoemd.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k13058",
+   "voornamen": "Joost",
+   "achternaam": "Minck",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k13059"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k13059",
+   "voornamen": "Maeycke",
+   "achternaam": "Claesdr.",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k13954",
+   "voornamen": "Jan Adriaense",
+   "achternaam": "Troost",
+   "geslacht": "m",
+   "geb": "ca. 1536",
+   "gebplaats": "Heinenoord",
+   "ovl": "na 1588",
+   "ovlplaats": "Heinenoord",
+   "beroep": "Schout en schepen van Heinenoord",
+   "notitie": "Schout in 1566 en 1570, schepen van 1576 tot 1588. Zijn geboortejaar komt uit een online stamboom.",
+   "huwelijken": [
+    {
+     "partner": "k13955"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "André den Haan, kwartierstaat",
+     "url": "https://andredenhaan.mijnstamboomonline.nl/de-voorouders-van-a-b-den-haan/kwartierstaat-van-a-b-den-haan-generatie-xiii-en-volgende/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k13955",
+   "voornamen": "Anneke",
+   "achternaam": "Adriaensdr.",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "André den Haan, kwartierstaat",
+     "url": "https://andredenhaan.mijnstamboomonline.nl/de-voorouders-van-a-b-den-haan/kwartierstaat-van-a-b-den-haan-generatie-xiii-en-volgende/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k26112",
+   "voornamen": "Wouter Woutersz",
+   "achternaam": "Hanegraeff",
+   "geslacht": "m",
+   "geb": "ca. 1538",
+   "beroep": "Schrijnmaker",
+   "notitie": "Timmermansgezel in 1556 en 1574, poorter van 's-Hertogenbosch in 1575 en vier keer deken van het timmerliedenambacht, tussen 1576 en 1595. Rond 1575 hertrouwde hij met Gerardke Eijmertsdr. van Schevingshuizen.",
+   "huwelijken": [
+    {
+     "partner": "k26113",
+     "datum": "ca. 1570",
+     "plaats": ""
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "Hagenbeek, Hanegraef uit Werkendam",
+     "url": "https://www.hagenbeekgenealogie.nl/GDP/hagenbeek004061.htm"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "John Ooms, geslacht Hanegraaf",
+     "url": "https://johnooms.nl/welgeborenen/hanegraaf/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ],
+   "vader": "k52224",
+   "moeder": "k52225"
+  },
+  {
+   "id": "k26113",
+   "voornamen": "Catharina Peters Goijaerts",
+   "achternaam": "van Waderle",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k52224",
+   "voornamen": "Wouter",
+   "achternaam": "Michielsz",
+   "geslacht": "m",
+   "ovl": "1539",
+   "beroep": "Leenman",
+   "notitie": "In 1522 kreeg hij acht morgen land bij het Crayevelt in leen, een Hollands leen.\n\nNiet bewezen: volgens de kwartierstaat stamde hij waarschijnlijk af van Jan, heer van Endhoven, een ridder die in 1380 overleed.",
+   "huwelijken": [
+    {
+     "partner": "k52225"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "stamboom",
+     "tekst": "John Ooms, geslacht Hanegraaf",
+     "url": "https://johnooms.nl/welgeborenen/hanegraaf/"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k52225",
+   "voornamen": "Jenneke",
+   "achternaam": "",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
    ]
   },
@@ -2927,7 +5637,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k212",
+   "moeder": "k213"
   },
   {
    "id": "k107",
@@ -2940,7 +5652,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k214",
+   "moeder": "k215"
   },
   {
    "id": "k108",
@@ -2969,7 +5683,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k216",
+   "moeder": "k217"
   },
   {
    "id": "k109",
@@ -2991,7 +5707,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k218",
+   "moeder": "k219"
   },
   {
    "id": "k110",
@@ -3015,7 +5733,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k220",
+   "moeder": "k221"
   },
   {
    "id": "k111",
@@ -3033,7 +5753,9 @@ window.STAMBOOM = {
      "soort": "papier",
      "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
-   ]
+   ],
+   "vader": "k222",
+   "moeder": "k223"
   }
  ],
  "fotos": [

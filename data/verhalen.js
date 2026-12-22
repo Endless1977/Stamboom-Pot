@@ -780,21 +780,37 @@ window.VERHALEN = [
  {
   "id": "eland",
   "titel": "De Elanden van Klundert",
-  "ondertitel": "Drie keer Rocus en een raadsel, 1794 tot 1915",
+  "ondertitel": "Van bouwman in de polder tot stadsmens, 1579 tot 1915",
   "personen": [
+   "k3072",
+   "k1536",
+   "k768",
+   "k769",
+   "k384",
    "k96",
    "k97",
    "k48",
    "k24",
    "k104",
    "k209",
+   "k3344",
    "k52"
   ],
   "beeld": "openbaar-klundert",
   "delen": [
    {
     "tekst": [
-     "De familie Eland komt uit de klei van westelijk Brabant: Zevenbergen, Klundert, Fijnaart. [[k96|Rocus Eland]] werd in 1794 in Zevenbergen geboren. Hij was bouwman, dagloner, landbouwer en vrachtrijder, wat er maar te doen was."
+     "De familie Eland komt uit de klei van westelijk Brabant. De oudste die bekend is, [[k3072|Jan Claesz Eland]], werd rond 1579 geboren. [[k1536|Zijn zoon Claes]] was bouwman in de Grote Polder van Klundert en schepen, dus lid van het bestuur en de rechtbank."
+    ]
+   },
+   {
+    "tekst": [
+     "Claes had een [[k768|zoon Cornelis]], die ook bouwman en schepen werd. Cornelis trouwde in 1728 voor de tweede keer. Hij was ver in de zestig, zijn bruid [[k769|Teuntje Witbols]] was achttien. Vier jaar later kregen zij een [[k384|zoon, Benjamin]]. Van hem stamt deze familie af."
+    ]
+   },
+   {
+    "tekst": [
+     "[[k96|Rocus Eland]] was een kleinzoon van Benjamin, geboren in 1794 in Zevenbergen. Hij was bouwman, dagloner, landbouwer en vrachtrijder, wat er maar te doen was."
     ]
    },
    {
@@ -809,7 +825,7 @@ window.VERHALEN = [
    },
    {
     "tekst": [
-     "[[k48|Zijn zoon]] heette ook Rocus. Die bleef in Brabant en werd 87. En diens zoon, alweer een Rocus, werd in 1857 in Klundert geboren, vijf maanden na de dood van zijn grootvader. Hij ging naar Rotterdam en trouwde daar in 1895. Zijn zoon Jan zocht zijn vrouw toch weer in Klundert: [[k13|Willemina Voogt]]."
+     "Zijn [[k48|zoon heette ook Rocus]]. Die bleef in Brabant en werd 87. En diens zoon, alweer een Rocus, werd in 1857 in Klundert geboren, vijf maanden na de dood van zijn grootvader. Hij ging naar Rotterdam en trouwde daar in 1895. Zijn zoon Jan zocht zijn vrouw toch weer in Klundert: [[k13|Willemina Voogt]]."
     ],
     "foto": {
      "id": "openbaar-klundert",
@@ -818,7 +834,12 @@ window.VERHALEN = [
    },
    {
     "tekst": [
-     "Bij de familie Voogt zit nog een verrassing. De moeder van [[k104|Engel Voogt]] heette [[k209|Teuntje Eland]]. Er zit dus aan twee kanten een Eland in de stamboom. Of dat familie van elkaar was, is nog niet uitgezocht."
+     "Bij de familie Voogt zit nog een verrassing. De moeder van [[k104|Engel Voogt]] heette [[k209|Teuntje Eland]]. Zij stamde af van een andere zoon van Claes, ook een Benjamin. Toen Jan Eland in 1916 met Willemina Voogt trouwde, trouwde hij dus met heel verre familie. Dat zal hij niet hebben geweten."
+    ]
+   },
+   {
+    "tekst": [
+     "Uit dezelfde familie Eland kwam ook Kornelis Eland, van 1897 tot 1901 minister van Oorlog."
     ]
    },
    {
@@ -830,6 +851,39 @@ window.VERHALEN = [
   "tijdlijn": [
    {
     "id": "t1",
+    "datum": "ca. 1579",
+    "tekst": "Jan Claesz Eland geboren",
+    "personen": [
+     "k3072"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "12 december 1637",
+    "tekst": "Claes trouwt voor het eerst",
+    "personen": [
+     "k1536"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "23 oktober 1728",
+    "tekst": "Cornelis hertrouwt met Teuntje Witbols",
+    "personen": [
+     "k768",
+     "k769"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "12 oktober 1732",
+    "tekst": "Benjamin geboren",
+    "personen": [
+     "k384"
+    ]
+   },
+   {
+    "id": "t5",
     "datum": "5 oktober 1794",
     "tekst": "Rocus gedoopt in Zevenbergen",
     "personen": [
@@ -837,7 +891,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t2",
+    "id": "t6",
     "datum": "4 mei 1815",
     "tekst": "Trouwt met Adriana Kerkhof",
     "personen": [
@@ -846,7 +900,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t3",
+    "id": "t7",
     "datum": "16 juli 1827",
     "tekst": "Zoon Rocus geboren",
     "personen": [
@@ -854,7 +908,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t4",
+    "id": "t8",
     "datum": "25 september 1839",
     "tekst": "Engel Voogt overlijdt, 34 jaar oud",
     "personen": [
@@ -862,7 +916,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t5",
+    "id": "t9",
     "datum": "24 oktober 1840",
     "tekst": "Adriana overlijdt",
     "personen": [
@@ -870,7 +924,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t6",
+    "id": "t10",
     "datum": "1855",
     "tekst": "Rocus woont in de Haarlemmermeer",
     "personen": [
@@ -878,7 +932,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t7",
+    "id": "t11",
     "datum": "1 februari 1857",
     "tekst": "Rocus overlijdt",
     "personen": [
@@ -886,7 +940,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t8",
+    "id": "t12",
     "datum": "4 juli 1857",
     "tekst": "Kleinzoon Rocus geboren",
     "personen": [
@@ -894,7 +948,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t9",
+    "id": "t13",
     "datum": "20 september 1905",
     "tekst": "Johannes Jurij Voogt overlijdt in Klundert",
     "personen": [
@@ -902,7 +956,7 @@ window.VERHALEN = [
     ]
    },
    {
-    "id": "t10",
+    "id": "t14",
     "datum": "11 februari 1915",
     "tekst": "Zoon Rocus overlijdt, 87 jaar oud",
     "personen": [
@@ -932,8 +986,257 @@ window.VERHALEN = [
     "https://www.openarchieven.nl/bhi:967efab8-dd2c-1642-c7ee-68183f867fd4"
    ],
    [
+    "Drogtrop, nakomelingen van Jan Claesz Eland",
+    "http://www.drogtrop.com/jan_claesz_elant%20generatie%20a/"
+   ],
+   [
+    "Doop Klundert 31-05-1750",
+    "https://www.openarchieven.nl/bhi:a7f78b27-868f-6716-d263-8cf04a0c5d31"
+   ],
+   [
     "Family Tree Keith: Rocus Corneliszn Eland",
     "https://www.genealogieonline.nl/en/family-tree-keith/P9618.php"
+   ]
+  ]
+ },
+ {
+  "id": "hanegraaff",
+  "titel": "De timmerlieden Hanegraaff",
+  "ondertitel": "Van een leen in 1522 naar Rotterdam, 1522 tot 1843",
+  "personen": [
+   "k52224",
+   "k26112",
+   "k13056",
+   "k6528",
+   "k3264",
+   "k1632",
+   "k816",
+   "k408",
+   "k204",
+   "k102"
+  ],
+  "beeld": "openbaar-rotterdam",
+  "delen": [
+   {
+    "tekst": [
+     "De langste lijn in deze stamboom is die van de familie Hanegraaff. Hij begint met [[k52224|Wouter Michielsz]], die in 1522 acht morgen land bij het Crayevelt in leen kreeg."
+    ]
+   },
+   {
+    "tekst": [
+     "Zijn zoon [[k26112|Wouter Woutersz]] ging naar 's-Hertogenbosch. Hij was schrijnmaker: hij maakte kisten, kasten en ander fijn houtwerk. In 1575 stond hij te boek als poorter van de stad, en vier keer koos het timmerliedenambacht hem tot deken."
+    ]
+   },
+   {
+    "tekst": [
+     "[[k13056|De volgende Wouter]] trok naar Werkendam. Hij bleef timmerman, maar zat ook in het dorpsbestuur. Dat deden zijn nakomelingen hem na. [[k3264|Joost]] was schepen, en [[k1632|Bastiaen]] was achter elkaar kerkmeester, schepen, diaken en ouderling."
+    ]
+   },
+   {
+    "tekst": [
+     "Daarna lokte het water. [[k408|Een latere Bastiaan]] werd schipper en ging in Brakel aan de Waal wonen. [[k204|Zijn zoon Jan]] werd ook schipper. Die trouwde vijf keer, voor het laatst op zijn 63e."
+    ]
+   },
+   {
+    "tekst": [
+     "[[k102|De volgende Jan]] kwam in Rotterdam terecht en overleed daar in 1843. Zijn dochter [[k51|Alida Maria]] trouwde er met Christiaan Röttger uit Westfalen. Hun dochter [[k25|Anna Maria]] werd de vrouw van Rocus Eland."
+    ]
+   },
+   {
+    "tekst": [
+     "In de kwartierstaat staat nog iets moois. Wouter Michielsz zou waarschijnlijk afstammen van Jan, heer van Endhoven, een ridder die in 1380 overleed. Dat is niet bewezen, dus de ridder staat nog niet in de stamboom."
+    ],
+    "foto": {
+     "id": "openbaar-rotterdam",
+     "bij": "Rotterdam rond 1895. Hier eindigde de lijn Hanegraaff, na ruim driehonderd jaar."
+    }
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "1522",
+    "tekst": "Wouter Michielsz krijgt land in leen",
+    "personen": [
+     "k52224"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "10 oktober 1575",
+    "tekst": "Wouter Woutersz is poorter van Den Bosch",
+    "personen": [
+     "k26112"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "15 maart 1642",
+    "tekst": "De volgende Wouter wordt begraven in Werkendam",
+    "personen": [
+     "k13056"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "2 september 1660",
+    "tekst": "Joost trouwt in Werkendam",
+    "personen": [
+     "k3264"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "1718",
+    "tekst": "Bastiaen wordt schepen",
+    "personen": [
+     "k1632"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "24 april 1757",
+    "tekst": "Bastiaan trouwt in Brakel",
+    "personen": [
+     "k408"
+    ]
+   },
+   {
+    "id": "t7",
+    "datum": "2 december 1822",
+    "tekst": "Jan trouwt voor de vijfde keer",
+    "personen": [
+     "k204"
+    ]
+   },
+   {
+    "id": "t8",
+    "datum": "2 februari 1843",
+    "tekst": "De laatste Jan overlijdt in Rotterdam",
+    "personen": [
+     "k102"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Kwartierstaat Eland-Voogt, op papier bewaard door de familie",
+    ""
+   ],
+   [
+    "Hagenbeek, Hanegraef uit Werkendam",
+    "https://www.hagenbeekgenealogie.nl/GDP/hagenbeek004061.htm"
+   ],
+   [
+    "John Ooms, geslacht Hanegraaf",
+    "https://johnooms.nl/welgeborenen/hanegraaf/"
+   ]
+  ]
+ },
+ {
+  "id": "troost",
+  "titel": "De andere rietdekker",
+  "ondertitel": "Jacob Troost uit de Hoeksche Waard, 1536 tot 1807",
+  "personen": [
+   "k13058",
+   "k6977",
+   "k6976",
+   "k3488",
+   "k1744",
+   "k872",
+   "k436",
+   "k218",
+   "k109"
+  ],
+  "beeld": "openbaar-rietdekkers2",
+  "delen": [
+   {
+    "tekst": [
+     "Bij de familie Pot waren ze rietdekker van vader op zoon. Maar aan de andere kant van de stamboom klom ook iemand het dak op, ruim honderd jaar eerder."
+    ]
+   },
+   {
+    "tekst": [
+     "[[k1744|Jacob [[k3488|Leendert]]s Troost]] werd rond 1659 geboren in Heinenoord, in de Hoeksche Waard. Hij was meester rietdekker. In de rekeningen van Mijnsheerenland staat dat hij in 1686 en 1687 werd betaald voor de korenmolen. In 1719 kreeg hij nog geld voor het herstel van het armenhuis in de Hitsert, het huidige Zuid-Beijerland."
+    ],
+    "foto": {
+     "id": "openbaar-rietdekkers2",
+     "bij": "Rietdekkers bij een huis, begin twintigste eeuw. Zo ging het in de tijd van Jacob ook."
+    }
+   },
+   {
+    "tekst": [
+     "[[k872|Zijn zoon Ary]] koos een ander vak. Hij werd meester gareelmaker en maakte tuig voor trekpaarden."
+    ]
+   },
+   {
+    "tekst": [
+     "De naam Troost komt eigenlijk van een vrouw. [[k6977|Anne Jansdochter Troost]] trouwde met [[k6976|Jacob Pietersz]], die geen achternaam gebruikte. Hun zoon Leendert nam de naam van zijn moeder over. Haar vader [[k13058|Jan Adriaense Troost]] was dan ook iemand: hij was in 1566 schout van Heinenoord."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "1566",
+    "tekst": "Jan Adriaense Troost is schout van Heinenoord",
+    "personen": [
+     "k13058"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "1624",
+    "tekst": "Leendert Jacobsz Troost geboren",
+    "personen": [
+     "k3488"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "1683",
+    "tekst": "Jacob trouwt in Mijnsheerenland",
+    "personen": [
+     "k1744"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "1686",
+    "tekst": "Jacob werkt aan de korenmolen",
+    "personen": [
+     "k1744"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "1704",
+    "tekst": "Ary geboren in Zuid-Beijerland",
+    "personen": [
+     "k872"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "ca. 1807",
+    "tekst": "Reinburgje Troost geboren",
+    "personen": [
+     "k109"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Kwartierstaat Eland-Voogt, op papier bewaard door de familie",
+    ""
+   ],
+   [
+    "André den Haan, genealogie Hoeksche Waard",
+    "https://andredenhaan.mijnstamboomonline.nl/genealogie-hoeksche-waard/"
+   ],
+   [
+    "André den Haan, kwartierstaat",
+    "https://andredenhaan.mijnstamboomonline.nl/de-voorouders-van-a-b-den-haan/kwartierstaat-van-a-b-den-haan-generatie-xiii-en-volgende/"
    ]
   ]
  }

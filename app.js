@@ -163,7 +163,7 @@ $('#lijnen').addEventListener('click', e => { const b = e.target.closest('[data-
 /* ---------- families: nakomelingen ---------- */
 let stamouder = 'k32'; try { stamouder = localStorage.potStam || stamouder; } catch {}
 function tekenFamilies() {
-  const keus = [['k32', 'Pot en Pot'], ['k16', 'Pot in Utah'], ['k8', 'Pot en Rolleman'], ['k34', 'Omvlee en Oostenbrink'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k192', 'Eland en Borstlap'], ['k208', 'Voogt en Eland'], ['k108', 'Hartman en Troost'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
+  const keus = [['k32', 'Pot en Pot'], ['k16', 'Pot in Utah'], ['k8', 'Pot en Rolleman'], ['k34', 'Omvlee en Oostenbrink'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k3072', 'Eland sinds 1579'], ['k52224', 'Hanegraaff'], ['k6976', 'Troost'], ['k108', 'Hartman en Troost'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
   let aantal = 0, dicht = 0;
   const tak = (p, pad) => {
     const ps = [...partners(p)].map(([q]) => P.get(q)), ks = pad.includes(p.id) ? [] : kinderen(p); aantal++; if (p.afgeschermd) dicht++;
@@ -233,7 +233,7 @@ function toonPersoon(id) {
   const broers = [...P.values()].filter(q => q.id !== id && ((p.vader && q.vader === p.vader) || (p.moeder && q.moeder === p.moeder)));
   const lijst = l => l.map(q => `<li>${plink(q)}</li>`).join('');
   paneel(`<h2>${esc(naam(p))}</h2>
-    ${bewezen(p) ? '' : `<p class="zonderakte">${losseLijn(p) ? `Nog niet bevestigd. ${(p.bronnen || []).some(b => b.soort === 'akte') ? 'De akten van deze persoon zijn echt, maar' : 'De gegevens komen uit een online stamboom, en'} het is nog niet bewezen dat ${esc(naam(P.get(p.koppeling)))} van deze familie afstamt.` : onzeker(p) ? 'Onzeker. Het is niet bewezen dat deze persoon bij jullie voorouders hoort. Dit moet verder worden uitgezocht.' : 'Van deze persoon hebben we zelf nog geen akte gezien. Alles hieronder komt uit een online stamboom.'}</p>`}
+    ${bewezen(p) ? '' : `<p class="zonderakte">${losseLijn(p) ? `Nog niet bevestigd. ${(p.bronnen || []).some(b => b.soort === 'akte') ? 'De akten van deze persoon zijn echt, maar' : 'De gegevens komen uit stambomen van anderen, en'} het is nog niet bewezen dat ${esc(naam(P.get(p.koppeling)))} van deze familie afstamt.` : onzeker(p) ? 'Onzeker. Het is niet bewezen dat deze persoon bij jullie voorouders hoort. Dit moet verder worden uitgezocht.' : 'Van deze persoon hebben we zelf nog geen akte gezien. Alles hieronder komt uit stambomen van anderen.'}</p>`}
     <dl>${rij('Roepnaam', esc(p.roepnaam))}${rij('Geboren', esc([p.geb, p.gebplaats].filter(Boolean).join(', ')))}${rij('Overleden', esc([p.ovl, p.ovlplaats].filter(Boolean).join(', ')))}${rij('Beroep', esc(p.beroep))}
     ${rij('Vader', va && plink(va))}${rij('Moeder', mo && plink(mo))}
     ${[...partners(p)].map(([q, h]) => rij('Partner', plink(P.get(q)) + (h.datum || h.plaats ? `<br><span class="stil">Getrouwd ${esc([h.datum, h.plaats].filter(Boolean).join(', '))}</span>` : ''))).join('')}</dl>
@@ -504,7 +504,7 @@ function plaatsSleutel(t) {
   let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();
   if (PL[s]) return s;
   s = s.replace(/\s*\(.*?\)\s*/g, ' ').trim().split(',')[0].trim();
-  const vast = { dedemsvaart: 'avereest', 'stad ommen': 'ommen', 'ambt ommen': 'ommen', 'ambt hardenberg': 'hardenberg', 'fijnaart en heijningen': 'fijnaart', 'dinteloord en prinsenland': 'dinteloord' };
+  const vast = { dedemsvaart: 'avereest', 'stad ommen': 'ommen', 'ambt ommen': 'ommen', 'ambt hardenberg': 'hardenberg', 'fijnaart en heijningen': 'fijnaart', 'dinteloord en prinsenland': 'dinteloord', buitensluis: 'numansdorp' };
   s = vast[s] || s;
   return PL[s] ? s : null;
 }
