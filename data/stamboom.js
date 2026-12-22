@@ -1000,12 +1000,12 @@ window.STAMBOOM = {
    "voornamen": "Arend",
    "achternaam": "Pot",
    "geslacht": "m",
-   "geb": "20-03-1828",
+   "geb": "22-03-1828",
    "gebplaats": "Avereest",
    "ovl": "19-12-1912",
    "ovlplaats": "Ogden, Utah (Verenigde Staten)",
-   "beroep": "Arbeider en rietdekker",
-   "notitie": "De rietdekker uit Avereest die in Amerika stierf. Arend en zijn vrouw vertrokken op latere leeftijd naar Ogden in Utah. Daar werd hun naam als Pott geschreven.\n\nHun dochter Jentien stierf in 1882, en dochter Johanna trouwde in januari 1893 al in Utah. Het vertrek zelf is nog niet gevonden. Hun zonen Johannes en Jacobus bleven in Avereest.\n\nIn de familie wordt verteld dat er in Utah veel Potten wonen, in een mormoonse gemeenschap. Dat past bij deze gegevens: Ogden trok veel Nederlandse mormonen. Of Arend en Jeltje zelf lid waren van die kerk, is nog niet bewezen.\n\nVolgens de historische vereniging kregen zij elf kinderen. Zijn geboorte- en sterfdatum komen uit die stamboom.",
+   "beroep": "Rietdekker",
+   "notitie": "De rietdekker die op zijn 64e naar Amerika vertrok.\n\nOp 27 augustus 1892 emigreerden Arend en Jeltje uit Avereest. Op 14 september 1892 staan zij in Amerika ingeschreven als passagiers van het stoomschip Alaska, samen met hun dochter Diena van 23. Bij hun herkomst staat Germany. Zij gingen wonen in Ogden, Utah, waar de naam Pott werd. Hun kinderen Willem en Johanna woonden daar later ook. De zonen Johannes en Jacobus bleven in Avereest.\n\nWaren zij mormoons? Daar wijst veel op. Ogden trok veel Nederlandse mormonen, en de Alaska voer voor de Guion Line, de rederij die bijna alle mormoonse emigranten vervoerde. Een doop- of lidmaatregister is nog niet gevonden, dus bewezen is het niet.\n\nZijn grafsteen en een uittreksel uit 1855 geven 22 maart als geboortedag. De historische vereniging in Hardenberg noemt 20 maart.",
    "vader": "k32",
    "moeder": "k33",
    "huwelijken": [
@@ -1028,6 +1028,21 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
+     "tekst": "FamilySearch: Arend Pot, met uittreksel geboorteregister en grafsteen",
+     "url": "https://ancestors.familysearch.org/en/KWJF-KY8/arend-pot-1828-1912"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stichting Historische Projecten, emigranten: gezin Pot-Omvlee",
+     "url": "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+    },
+    {
+     "soort": "stamboom",
      "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot",
      "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
     }
@@ -1038,12 +1053,12 @@ window.STAMBOOM = {
    "voornamen": "Jeltje (Jantje)",
    "achternaam": "Omvlee",
    "geslacht": "v",
-   "roepnaam": "Gertje (in Amerika)",
-   "geb": "08-06-1834",
+   "roepnaam": "Gertje",
+   "geb": "08-07-1834",
    "gebplaats": "Ambt Ommen",
    "ovl": "09-12-1919",
    "ovlplaats": "Ogden, Utah (Verenigde Staten)",
-   "notitie": "Zij werd 85 en ligt begraven in Ogden. In haar trouwakte van 1855 heet zij Jeltje, in latere Nederlandse akten Jantje. De historische vereniging in Hardenberg gaat ook uit van een en dezelfde vrouw. Haar geboorte was niet in het register ingeschreven. WikiTree noemt 8 juli als geboortedag, de trouwakte 8 juni.",
+   "notitie": "Van haar bestaan foto's. Ze staan op haar pagina bij FamilySearch, zie Bronnen. Op een ervan staat ze met haar dochters Anna (Johanna) en Dina.\n\nVolgens haar overlijdensakte was zij weduwe en woonde zij 28 jaar in Ogden. Haar dochter Dina gaf het overlijden aan. Zij werd 85. Op haar grafsteen staat Yelta Onvlay Pott. In haar overlijdensakte heet zij Gertje, in Nederlandse akten Jeltje of Jantje.\n\nHaar geboorte was niet in het register ingeschreven. De trouwakte noemt 8 juni, haar overlijdensakte en grafsteen 8 juli.",
    "vader": "k34",
    "moeder": "k35",
    "bronnen": [
@@ -1059,8 +1074,18 @@ window.STAMBOOM = {
     },
     {
      "soort": "stamboom",
-     "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot en Jeltje Omvlee",
-     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
+     "tekst": "FamilySearch: Jeltje Omvlee, met foto, overlijdensakte en grafsteen",
+     "url": "https://ancestors.familysearch.org/en/LC52-4DH/jeltje-omvlee-1834-1919"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stichting Historische Projecten, emigranten: gezin Pot-Omvlee",
+     "url": "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
     },
     {
      "soort": "stamboom",
@@ -1092,12 +1117,15 @@ window.STAMBOOM = {
   },
   {
    "id": "k16b",
-   "voornamen": "Willem",
+   "voornamen": "Willem (William)",
    "achternaam": "Pot",
    "geslacht": "m",
    "geb": "04-12-1861",
-   "gebplaats": "Dedemsvaart",
-   "notitie": "Uit te zoeken: ging hij mee naar Amerika?",
+   "gebplaats": "Lutten",
+   "ovl": "21-12-1932",
+   "ovlplaats": "Ogden, Utah (Verenigde Staten)",
+   "beroep": "Klompenmaker",
+   "notitie": "Trouwde op 8 april 1899 in Ogden met Lammertje (Lena) Kramer. In Amerika schreef hij zijn naam als Potts.",
    "vader": "k16",
    "moeder": "k17",
    "bronnen": [
@@ -1105,6 +1133,16 @@ window.STAMBOOM = {
      "soort": "stamboom",
      "tekst": "Historische Vereniging Hardenberg en Omgeving: Willem Pot",
      "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I55689.php"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Stichting Historische Projecten, emigranten: gezin Pot-Omvlee",
+     "url": "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
     }
    ]
   },
@@ -1113,20 +1151,29 @@ window.STAMBOOM = {
    "voornamen": "Diena",
    "achternaam": "Pot",
    "geslacht": "v",
-   "geb": "1869",
-   "notitie": "In Amerika bekend als Diena Pott.",
+   "roepnaam": "Dina",
+   "geb": "04-03-1869",
+   "gebplaats": "Avereest",
+   "ovl": "21-12-1959",
+   "ovlplaats": "San Diego, Californie (Verenigde Staten)",
+   "notitie": "Reisde in 1892 met haar ouders mee op de Alaska. Zij werd 90 en is begraven in Ogden.",
    "vader": "k16",
    "moeder": "k17",
    "bronnen": [
     {
      "soort": "stamboom",
-     "tekst": "Historische Vereniging Hardenberg en Omgeving: Arend Pot en Jeltje Omvlee",
-     "url": "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I85031.php"
+     "tekst": "Stichting Historische Projecten, emigranten: gezin Pot-Omvlee",
+     "url": "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
     },
     {
      "soort": "stamboom",
-     "tekst": "WikiTree: Jeltje Omvlee, begraven in Ogden City Cemetery",
-     "url": "https://www.wikitree.com/wiki/Omvlee-6"
+     "tekst": "Genealogische Database Avereest: gezin Pot-Omvlee",
+     "url": "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "FamilySearch: Jeltje Omvlee, met foto, overlijdensakte en grafsteen",
+     "url": "https://ancestors.familysearch.org/en/LC52-4DH/jeltje-omvlee-1834-1919"
     }
    ]
   },
@@ -2113,6 +2160,22 @@ window.STAMBOOM = {
    ],
    "bron": "Foto G.Lanting, CC BY 4.0, via Wikimedia Commons",
    "bronurl": "https://commons.wikimedia.org/wiki/File:Stadhuis_Klundert_P1170489.jpg",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-alaska",
+   "bestand": "Guion Line ocean liner SS Alaska (1881) photographed sometime in the 1890's..tif",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guion_Line_ocean_liner_SS_Alaska_%281881%29_photographed_sometime_in_the_1890%27s..tif?width=960",
+   "titel": "De Alaska, het schip naar Amerika",
+   "jaar": "jaren 1890",
+   "plaats": "New York",
+   "personen": [
+    "k16",
+    "k17",
+    "k16c"
+   ],
+   "bron": "Foto John S. Johnston, rechtenvrij, via Wikimedia Commons",
+   "bronurl": "https://commons.wikimedia.org/wiki/File:Guion_Line_ocean_liner_SS_Alaska_%281881%29_photographed_sometime_in_the_1890%27s..tif",
    "achterop": ""
   },
   {
