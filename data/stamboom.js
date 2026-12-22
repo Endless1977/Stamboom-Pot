@@ -1058,7 +1058,7 @@ window.STAMBOOM = {
    "gebplaats": "Ambt Ommen",
    "ovl": "09-12-1919",
    "ovlplaats": "Ogden, Utah (Verenigde Staten)",
-   "notitie": "Van haar bestaan foto's. Ze staan op haar pagina bij FamilySearch, zie Bronnen. Op een ervan staat ze met haar dochters Anna (Johanna) en Dina.\n\nVolgens haar overlijdensakte was zij weduwe en woonde zij 28 jaar in Ogden. Haar dochter Dina gaf het overlijden aan. Zij werd 85. Op haar grafsteen staat Yelta Onvlay Pott. In haar overlijdensakte heet zij Gertje, in Nederlandse akten Jeltje of Jantje.\n\nHaar geboorte was niet in het register ingeschreven. De trouwakte noemt 8 juni, haar overlijdensakte en grafsteen 8 juli.",
+   "notitie": "Van haar zijn drie foto's bewaard, dankzij familie in Amerika. Op een ervan staat ze met haar dochters Anna (Johanna) en Dina.\n\nVolgens haar overlijdensakte was zij weduwe en woonde zij 28 jaar in Ogden. Haar dochter Dina gaf het overlijden aan. Zij werd 85. Op haar grafsteen staat Yelta Onvlay Pott. In haar overlijdensakte heet zij Gertje, in Nederlandse akten Jeltje of Jantje.\n\nHaar geboorte was niet in het register ingeschreven. De trouwakte noemt 8 juni, haar overlijdensakte en grafsteen 8 juli.",
    "vader": "k34",
    "moeder": "k35",
    "bronnen": [
@@ -2014,6 +2014,53 @@ window.STAMBOOM = {
   }
  ],
  "fotos": [
+  {
+   "id": "openbaar-portret",
+   "bestand": "jeltje-portret.jpg",
+   "url": "img/jeltje-portret.jpg",
+   "familie": true,
+   "titel": "Jeltje Omvlee",
+   "jaar": "voor 1920",
+   "plaats": "",
+   "personen": [
+    "k17"
+   ],
+   "bron": "Familiefoto, gedeeld door familie in Amerika via FamilySearch",
+   "bronurl": "https://ancestors.familysearch.org/en/LC52-4DH/jeltje-omvlee-1834-1919",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-dochters",
+   "bestand": "jeltje-dochters.jpg",
+   "url": "img/jeltje-dochters.jpg",
+   "familie": true,
+   "titel": "Jeltje met haar dochters Anna (Johanna) en Dina",
+   "jaar": "voor 1920",
+   "plaats": "Verenigde Staten",
+   "personen": [
+    "k17",
+    "k16d",
+    "k16c"
+   ],
+   "bron": "Familiefoto, gedeeld door familie in Amerika via FamilySearch",
+   "bronurl": "https://ancestors.familysearch.org/en/LC52-4DH/jeltje-omvlee-1834-1919",
+   "achterop": ""
+  },
+  {
+   "id": "openbaar-stoel",
+   "bestand": "jeltje-stoel.jpg",
+   "url": "img/jeltje-stoel.jpg",
+   "familie": true,
+   "titel": "Jeltje Omvlee op latere leeftijd",
+   "jaar": "voor 1920",
+   "plaats": "Verenigde Staten",
+   "personen": [
+    "k17"
+   ],
+   "bron": "Familiefoto, gedeeld door familie in Amerika via FamilySearch",
+   "bronurl": "https://ancestors.familysearch.org/en/LC52-4DH/jeltje-omvlee-1834-1919",
+   "achterop": ""
+  },
   {
    "id": "openbaar-tegel",
    "bestand": "Beroepentegel, blauw, rietdekker, hoekmotief voluut, objectnr 17616.JPG",
