@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen staan alleen in het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-22b",
+ "uitgave": "2026-12-22c",
  "start": "k1",
  "personen": [
   {
@@ -923,7 +923,7 @@ window.STAMBOOM = {
    "gebplaats": "Rotterdam",
    "ovl": "13-09-1946",
    "ovlplaats": "Rotterdam",
-   "notitie": "Het huwelijk met Willemina Voogt werd op 25 februari 1927 ontbonden door de rechtbank in Rotterdam. Volgens een online stamboom hertrouwde hij in 1935 met Hendrika Bartelink. Ook zijn sterfdatum komt uit die stamboom.",
+   "notitie": "Het huwelijk met Willemina Voogt werd op 25 februari 1927 ontbonden door de rechtbank in Rotterdam. Volgens een online stamboom hertrouwde hij in 1935 met Hendrika Bartelink. Ook zijn sterfdatum komt uit die stamboom.\n\nDe kwartierstaat van de familie noemt Rotterdam als trouwplaats. De akte is van Klundert.",
    "vader": "k24",
    "moeder": "k25",
    "huwelijken": [
@@ -954,6 +954,10 @@ window.STAMBOOM = {
      "tekst": "Bevestigd door de familie, december 2026"
     },
     {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
      "soort": "stamboom",
      "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
      "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
@@ -973,6 +977,11 @@ window.STAMBOOM = {
    "vader": "k26",
    "moeder": "k27",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Geboorte Klundert 12-05-1898",
+     "url": "https://www.openarchieven.nl/bhi:943c4626-4629-11e3-a747-d206bceb4d38"
+    },
     {
      "soort": "akte",
      "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
@@ -1507,7 +1516,7 @@ window.STAMBOOM = {
    "gebplaats": "Klundert",
    "ovl": "23-07-1919",
    "ovlplaats": "Rotterdam",
-   "notitie": "De trouwakte van zijn zoon Jan bewijst dat hij diens vader is. De data komen uit een online stamboom. Volgens die stamboom was hij eerder getrouwd met Johanna Spuijbroek (1855-1894).",
+   "notitie": "De trouwakte van zijn zoon Jan bewijst dat hij diens vader is. Zijn geboortedatum staat ook in de kwartierstaat van de familie, zijn sterfdatum in een online stamboom. Volgens die stamboom was hij eerder getrouwd met Johanna Spuijbroek (1855-1894).",
    "vader": "k48",
    "moeder": "k49",
    "huwelijken": [
@@ -1520,8 +1529,17 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 18-09-1895, akte 1136",
+     "url": "https://www.openarchieven.nl/srt:30f87372-1426-2b78-a836-58a7ee3374b9"
+    },
+    {
+     "soort": "akte",
      "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
      "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -1535,16 +1553,26 @@ window.STAMBOOM = {
    "voornamen": "Anna Maria",
    "achternaam": "Röttger",
    "geslacht": "v",
-   "geb": "1853",
+   "geb": "ca. 1854",
+   "gebplaats": "Rotterdam",
    "ovl": "1927",
-   "notitie": "De jaartallen komen uit een online stamboom.",
+   "notitie": "Zij was 41 bij haar trouwen in september 1895. Een online stamboom geeft 1853 als geboortejaar.",
    "vader": "k50",
    "moeder": "k51",
    "bronnen": [
     {
      "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 18-09-1895, akte 1136",
+     "url": "https://www.openarchieven.nl/srt:30f87372-1426-2b78-a836-58a7ee3374b9"
+    },
+    {
+     "soort": "akte",
      "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
      "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -1558,16 +1586,33 @@ window.STAMBOOM = {
    "voornamen": "Hendrik",
    "achternaam": "Voogt",
    "geslacht": "m",
+   "geb": "29-11-1871",
+   "gebplaats": "Fijnaart en Heijningen",
+   "ovl": "30-12-1951",
+   "ovlplaats": "Klundert",
+   "vader": "k52",
+   "moeder": "k53",
    "huwelijken": [
     {
-     "partner": "k27"
+     "partner": "k27",
+     "datum": "01-08-1895",
+     "plaats": "Klundert"
     }
    ],
    "bronnen": [
     {
      "soort": "akte",
+     "tekst": "Huwelijk Klundert 01-08-1895, akte 24",
+     "url": "https://www.openarchieven.nl/bhi:6d6697dc-c25f-af75-4b13-131299355119"
+    },
+    {
+     "soort": "akte",
      "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
      "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
    ]
   },
@@ -1576,11 +1621,27 @@ window.STAMBOOM = {
    "voornamen": "Johanna",
    "achternaam": "Hartman",
    "geslacht": "v",
+   "geb": "ca. 1872",
+   "gebplaats": "Dinteloord en Prinsenland",
+   "ovl": "06-05-1904",
+   "ovlplaats": "Klundert",
+   "notitie": "Zij overleed toen haar dochter Willemina bijna zes was.",
+   "vader": "k54",
+   "moeder": "k55",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 01-08-1895, akte 24",
+     "url": "https://www.openarchieven.nl/bhi:6d6697dc-c25f-af75-4b13-131299355119"
+    },
     {
      "soort": "akte",
      "tekst": "Huwelijk Klundert 26-10-1916, akte 28",
      "url": "https://www.openarchieven.nl/bhi:c32331f3-64b5-a400-c6c6-9401a6b73447"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
    ]
   },
@@ -2195,23 +2256,37 @@ window.STAMBOOM = {
   },
   {
    "id": "k48",
-   "voornamen": "Rokus",
+   "voornamen": "Rocus",
    "achternaam": "Eland",
    "geslacht": "m",
-   "geb": "1827",
-   "ovl": "1915",
+   "geb": "16-07-1827",
+   "gebplaats": "Klundert",
+   "ovl": "11-02-1915",
+   "ovlplaats": "Zevenbergen",
+   "notitie": "Hij werd 87. Volgens een online stamboom hertrouwde hij in 1877 met Bastiaanthe van Endhoven.",
    "vader": "k96",
    "moeder": "k97",
    "huwelijken": [
     {
-     "partner": "k49"
+     "partner": "k49",
+     "datum": "22-05-1852",
+     "plaats": "Klundert"
     }
    ],
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 18-09-1895, akte 1136",
+     "url": "https://www.openarchieven.nl/srt:30f87372-1426-2b78-a836-58a7ee3374b9"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
      "soort": "stamboom",
-     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
-     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+     "tekst": "Family Tree Keith (Arthur Keith), Rokus Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P11134.php"
     }
    ]
   },
@@ -2221,10 +2296,20 @@ window.STAMBOOM = {
    "achternaam": "den Hollander",
    "geslacht": "v",
    "geb": "1830",
+   "gebplaats": "Klundert",
    "ovl": "1874",
    "vader": "k98",
    "moeder": "k99",
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 18-09-1895, akte 1136",
+     "url": "https://www.openarchieven.nl/srt:30f87372-1426-2b78-a836-58a7ee3374b9"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
     {
      "soort": "stamboom",
      "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
@@ -2234,19 +2319,30 @@ window.STAMBOOM = {
   },
   {
    "id": "k50",
-   "voornamen": "Christiaan Fredrick",
+   "voornamen": "Christiaan Friedrich Wilhelm",
    "achternaam": "Röttger",
    "geslacht": "m",
+   "geb": "ca. 1822",
+   "gebplaats": "Alswede (Duitsland)",
+   "notitie": "Hij kwam uit Duitsland, uit een dorp in Westfalen.",
+   "vader": "k100",
+   "moeder": "k101",
    "huwelijken": [
     {
-     "partner": "k51"
+     "partner": "k51",
+     "datum": "08-04-1846",
+     "plaats": "Rotterdam"
     }
    ],
    "bronnen": [
     {
-     "soort": "stamboom",
-     "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
-     "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 18-09-1895, akte 1136",
+     "url": "https://www.openarchieven.nl/srt:30f87372-1426-2b78-a836-58a7ee3374b9"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
    ]
   },
@@ -2255,11 +2351,160 @@ window.STAMBOOM = {
    "voornamen": "Alida Maria",
    "achternaam": "Hanegraaff",
    "geslacht": "v",
+   "geb": "11-08-1826",
+   "gebplaats": "Rotterdam",
+   "vader": "k102",
+   "moeder": "k103",
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Huwelijk Rotterdam 18-09-1895, akte 1136",
+     "url": "https://www.openarchieven.nl/srt:30f87372-1426-2b78-a836-58a7ee3374b9"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k52",
+   "voornamen": "Johannes Jurij",
+   "achternaam": "Voogt",
+   "geslacht": "m",
+   "geb": "30-08-1837",
+   "gebplaats": "Klundert",
+   "ovl": "20-09-1905",
+   "ovlplaats": "Klundert",
+   "notitie": "Uit te zoeken: de kwartierstaat van de familie zegt dat hij in 1873 naar Amerika vertrok. Maar een online stamboom noemt kinderen tot in 1879, en zijn overlijdensakte is van Klundert, 1905. Misschien kwam hij terug, of hoort de aantekening bij iemand anders, zoals een broer of zoon.\n\nIn de kwartierstaat staat 1873 ook als geboortejaar. Dat is een verschrijving, want hij trouwde in 1861.",
+   "vader": "k104",
+   "moeder": "k105",
+   "huwelijken": [
+    {
+     "partner": "k53",
+     "datum": "29-06-1861",
+     "plaats": "Fijnaart en Heijningen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 20-09-1905, akte 34",
+     "url": "https://www.openarchieven.nl/bhi:967efab8-dd2c-1642-c7ee-68183f867fd4"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 01-08-1895, akte 24",
+     "url": "https://www.openarchieven.nl/bhi:6d6697dc-c25f-af75-4b13-131299355119"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
      "soort": "stamboom",
-     "tekst": "Family Tree Keith (Arthur Keith), Jan Eland",
-     "url": "https://www.genealogieonline.nl/family-tree-keith/P16085.php"
+     "tekst": "Family Tree Keith (Arthur Keith), Johannes Jurie Voogd",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P16191.php"
+    }
+   ]
+  },
+  {
+   "id": "k53",
+   "voornamen": "Christina",
+   "achternaam": "de Gast",
+   "geslacht": "v",
+   "roepnaam": "Stijntje",
+   "geb": "27-08-1837",
+   "gebplaats": "Fijnaart en Heijningen",
+   "ovl": "05-04-1914",
+   "ovlplaats": "Klundert",
+   "notitie": "De kwartierstaat schrijft De Garst, de akten De Gast. Volgens een online stamboom kreeg zij dertien kinderen, van wie er zeker acht jong stierven.",
+   "vader": "k106",
+   "moeder": "k107",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 20-09-1905, akte 34",
+     "url": "https://www.openarchieven.nl/bhi:967efab8-dd2c-1642-c7ee-68183f867fd4"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 01-08-1895, akte 24",
+     "url": "https://www.openarchieven.nl/bhi:6d6697dc-c25f-af75-4b13-131299355119"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Christina de Gast",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P21201.php"
+    }
+   ]
+  },
+  {
+   "id": "k54",
+   "voornamen": "Cornelis",
+   "achternaam": "Hartman",
+   "geslacht": "m",
+   "geb": "05-05-1829",
+   "gebplaats": "Dinteloord en Prinsenland",
+   "ovl": "23-08-1888",
+   "ovlplaats": "Dinteloord en Prinsenland",
+   "beroep": "Arbeider",
+   "notitie": "Hij woonde in 1858 en 1859 ook in Nieuwe-Tonge, waar twee van zijn kinderen werden geboren.",
+   "vader": "k108",
+   "moeder": "k109",
+   "huwelijken": [
+    {
+     "partner": "k55",
+     "datum": "16-03-1858",
+     "plaats": "Fijnaart en Heijningen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Fijnaart en Heijningen 16-03-1858, akte 2",
+     "url": "https://www.openarchieven.nl/bhi:4d2d51be-e639-e424-d14b-e1b103c2cf27"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 01-08-1895, akte 24",
+     "url": "https://www.openarchieven.nl/bhi:6d6697dc-c25f-af75-4b13-131299355119"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k55",
+   "voornamen": "Willemijntje",
+   "achternaam": "van de Meeberg",
+   "geslacht": "v",
+   "geb": "ca. 1836",
+   "gebplaats": "Fijnaart en Heijningen",
+   "ovl": "1919",
+   "notitie": "In haar trouwakte heet zij Willemijna. Haar sterfjaar komt uit een online stamboom.",
+   "vader": "k110",
+   "moeder": "k111",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Fijnaart en Heijningen 16-03-1858, akte 2",
+     "url": "https://www.openarchieven.nl/bhi:4d2d51be-e639-e424-d14b-e1b103c2cf27"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Klundert 01-08-1895, akte 24",
+     "url": "https://www.openarchieven.nl/bhi:6d6697dc-c25f-af75-4b13-131299355119"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
    ]
   },
@@ -2333,13 +2578,52 @@ window.STAMBOOM = {
    "achternaam": "Eland",
    "geslacht": "m",
    "geb": "1794",
-   "ovl": "1857",
+   "gebplaats": "Zevenbergen",
+   "ovl": "01-02-1857",
+   "ovlplaats": "Haarlemmermeer",
+   "beroep": "Bouwman, dagloner, landbouwer en vrachtrijder",
+   "notitie": "Hij is gedoopt op 5 oktober 1794.\n\nDe kwartierstaat noemt hem Rochusz, zoon van Rochus. Bij zijn tweede huwelijk in 1841 staat zijn vader als Cornelis Eland in de akte. Dat is hier aangehouden.\n\nNa de dood van Adriana trouwde hij met Teuna de Graaf. In 1855 stond hij ingeschreven in de Haarlemmermeer.",
+   "vader": "k192",
+   "moeder": "k193",
    "huwelijken": [
     {
-     "partner": "k97"
+     "partner": "k97",
+     "datum": "04-05-1815",
+     "plaats": "Terheijden"
     }
    ],
    "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
+     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Corneliszn Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P9618.php"
+    }
+   ]
+  },
+  {
+   "id": "k97",
+   "voornamen": "Adriana Klazina",
+   "achternaam": "Kerkhof",
+   "geslacht": "v",
+   "geb": "ca. 1794",
+   "gebplaats": "Terheijden",
+   "ovl": "24-10-1840",
+   "ovlplaats": "Klundert",
+   "notitie": "Volgens de kwartierstaat is zij gedoopt op 26 augustus 1794. Een online stamboom geeft 1792 als geboortejaar.",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
     {
      "soort": "stamboom",
      "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
@@ -2348,17 +2632,48 @@ window.STAMBOOM = {
    ]
   },
   {
-   "id": "k97",
-   "voornamen": "Adriana Klasina",
-   "achternaam": "Kerkhof",
-   "geslacht": "v",
-   "geb": "1792",
-   "ovl": "1840",
+   "id": "k192",
+   "voornamen": "Cornelis Benjamin",
+   "achternaam": "Eland",
+   "geslacht": "m",
+   "geb": "1758",
+   "ovl": "1832",
+   "notitie": "Zijn jaartallen en tweede naam komen uit een online stamboom.",
+   "huwelijken": [
+    {
+     "partner": "k193"
+    }
+   ],
    "bronnen": [
     {
+     "soort": "akte",
+     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
+     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
+    },
+    {
      "soort": "stamboom",
-     "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
-     "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Corneliszn Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P9618.php"
+    }
+   ]
+  },
+  {
+   "id": "k193",
+   "voornamen": "Adriana",
+   "achternaam": "Borstlap",
+   "geslacht": "v",
+   "geb": "1767",
+   "ovl": "1837",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Tweede huwelijk, Hooge en Lage Zwaluwe 20-08-1841, akte 22",
+     "url": "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Rocus Corneliszn Eland",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P9618.php"
     }
    ]
   },
@@ -2368,13 +2683,20 @@ window.STAMBOOM = {
    "achternaam": "den Hollander",
    "geslacht": "m",
    "geb": "1798",
-   "ovl": "1861",
+   "gebplaats": "Fijnaart",
+   "ovl": "28-09-1861",
+   "ovlplaats": "Klundert",
+   "notitie": "Gedoopt op 13 mei 1798.",
    "huwelijken": [
     {
      "partner": "k99"
     }
    ],
    "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
     {
      "soort": "stamboom",
      "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
@@ -2385,15 +2707,331 @@ window.STAMBOOM = {
   {
    "id": "k99",
    "voornamen": "Helena",
-   "achternaam": "den Lange",
+   "achternaam": "de Lange",
    "geslacht": "v",
    "geb": "1801",
-   "ovl": "1867",
+   "gebplaats": "Dinteloord en Prinsenland",
+   "ovl": "20-03-1867",
+   "ovlplaats": "Klundert",
+   "notitie": "Gedoopt op 16 juli 1801. Ook gespeld als Den Lange.",
    "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
     {
      "soort": "stamboom",
      "tekst": "Family Tree Keith (Arthur Keith), Rocus Eland",
      "url": "https://www.genealogieonline.nl/family-tree-keith/P13601.php"
+    }
+   ]
+  },
+  {
+   "id": "k100",
+   "voornamen": "Christiaan Ludwig",
+   "achternaam": "Röttger",
+   "geslacht": "m",
+   "huwelijken": [
+    {
+     "partner": "k101"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k101",
+   "voornamen": "Anna Maria",
+   "achternaam": "Schriers",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k102",
+   "voornamen": "Jan",
+   "achternaam": "Hanegraaff",
+   "geslacht": "m",
+   "geb": "ca. 1783",
+   "gebplaats": "Brakel",
+   "ovl": "02-02-1843",
+   "ovlplaats": "Rotterdam",
+   "huwelijken": [
+    {
+     "partner": "k103"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k103",
+   "voornamen": "Maria",
+   "achternaam": "van Leenhoff",
+   "geslacht": "v",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k104",
+   "voornamen": "Engel",
+   "achternaam": "Voogt",
+   "geslacht": "m",
+   "geb": "14-10-1804",
+   "gebplaats": "Klundert",
+   "ovl": "25-09-1839",
+   "ovlplaats": "Klundert",
+   "notitie": "Hij werd maar 34. Zijn moeder was ook een Eland.",
+   "vader": "k208",
+   "moeder": "k209",
+   "huwelijken": [
+    {
+     "partner": "k105",
+     "datum": "27-05-1830",
+     "plaats": "Klundert"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 25-09-1839, akte 27",
+     "url": "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 20-09-1905, akte 34",
+     "url": "https://www.openarchieven.nl/bhi:967efab8-dd2c-1642-c7ee-68183f867fd4"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Engel Voogd",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P14300.php"
+    }
+   ]
+  },
+  {
+   "id": "k105",
+   "voornamen": "Hendrika",
+   "achternaam": "Schot",
+   "geslacht": "v",
+   "geb": "1806",
+   "gebplaats": "Klundert",
+   "ovl": "27-03-1872",
+   "ovlplaats": "Klundert",
+   "notitie": "Haar achternaam wisselt: Schot, Schet of Sohet.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 25-09-1839, akte 27",
+     "url": "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
+    },
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 20-09-1905, akte 34",
+     "url": "https://www.openarchieven.nl/bhi:967efab8-dd2c-1642-c7ee-68183f867fd4"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Engel Voogd",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P14300.php"
+    }
+   ]
+  },
+  {
+   "id": "k208",
+   "voornamen": "Johannes Jurij",
+   "achternaam": "Voogt",
+   "geslacht": "m",
+   "geb": "1781",
+   "ovl": "1838",
+   "huwelijken": [
+    {
+     "partner": "k209"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 25-09-1839, akte 27",
+     "url": "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Engel Voogd",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P14300.php"
+    }
+   ]
+  },
+  {
+   "id": "k209",
+   "voornamen": "Teuntje",
+   "achternaam": "Eland",
+   "geslacht": "v",
+   "geb": "1780",
+   "ovl": "1811",
+   "notitie": "Ook een Eland. Of zij familie was van Rocus Eland is nog niet uitgezocht. Haar jaartallen komen uit een online stamboom.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Overlijden Klundert 25-09-1839, akte 27",
+     "url": "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
+    },
+    {
+     "soort": "stamboom",
+     "tekst": "Family Tree Keith (Arthur Keith), Engel Voogd",
+     "url": "https://www.genealogieonline.nl/family-tree-keith/P14300.php"
+    }
+   ]
+  },
+  {
+   "id": "k106",
+   "voornamen": "Hendrik",
+   "achternaam": "de Gast",
+   "geslacht": "m",
+   "gebplaats": "Fijnaart en Heijningen",
+   "ovl": "24-12-1866",
+   "ovlplaats": "Fijnaart en Heijningen",
+   "huwelijken": [
+    {
+     "partner": "k107",
+     "datum": "13-05-1837",
+     "plaats": "Fijnaart en Heijningen"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k107",
+   "voornamen": "Elizabeth (Maria)",
+   "achternaam": "Ronge",
+   "geslacht": "v",
+   "gebplaats": "Willemstad",
+   "bronnen": [
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k108",
+   "voornamen": "Frederik",
+   "achternaam": "Hartman",
+   "geslacht": "m",
+   "geb": "16-04-1800",
+   "gebplaats": "Oudenbosch",
+   "ovl": "17-11-1864",
+   "ovlplaats": "Dinteloord",
+   "notitie": "De kwartierstaat noemt Gastel en Oudenbosch als plaats van geboorte en doop, op 16 en 20 april 1800. Uit het huwelijk kwamen elf kinderen.",
+   "huwelijken": [
+    {
+     "partner": "k109",
+     "datum": "20-11-1828",
+     "plaats": "Dinteloord"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Fijnaart en Heijningen 16-03-1858, akte 2",
+     "url": "https://www.openarchieven.nl/bhi:4d2d51be-e639-e424-d14b-e1b103c2cf27"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k109",
+   "voornamen": "Reinburgje",
+   "achternaam": "Troost",
+   "geslacht": "v",
+   "geb": "ca. 1807",
+   "gebplaats": "Dinteloord en Prinsenland",
+   "ovl": "20-10-1873",
+   "ovlplaats": "Dinteloord",
+   "notitie": "De kwartierstaat geeft 9 april 1797 als geboorte of doop. Dat kan bijna niet: volgens een online stamboom kreeg zij in 1853 nog een kind. Andere stambomen noemen 1807 tot 1810.",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Fijnaart en Heijningen 16-03-1858, akte 2",
+     "url": "https://www.openarchieven.nl/bhi:4d2d51be-e639-e424-d14b-e1b103c2cf27"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k110",
+   "voornamen": "Arie",
+   "achternaam": "van de Meeberg",
+   "geslacht": "m",
+   "ovl": "05-04-1849",
+   "ovlplaats": "Fijnaart en Heijningen",
+   "huwelijken": [
+    {
+     "partner": "k111"
+    }
+   ],
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Fijnaart en Heijningen 16-03-1858, akte 2",
+     "url": "https://www.openarchieven.nl/bhi:4d2d51be-e639-e424-d14b-e1b103c2cf27"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
+    }
+   ]
+  },
+  {
+   "id": "k111",
+   "voornamen": "Adriana",
+   "achternaam": "Agterdenbos",
+   "geslacht": "v",
+   "ovl": "na 1849",
+   "bronnen": [
+    {
+     "soort": "akte",
+     "tekst": "Huwelijk Fijnaart en Heijningen 16-03-1858, akte 2",
+     "url": "https://www.openarchieven.nl/bhi:4d2d51be-e639-e424-d14b-e1b103c2cf27"
+    },
+    {
+     "soort": "papier",
+     "tekst": "Kwartierstaat Eland-Voogt, op papier bewaard door de familie"
     }
    ]
   }
@@ -2588,7 +3226,11 @@ window.STAMBOOM = {
    "personen": [
     "k24",
     "k13",
-    "k12"
+    "k12",
+    "k48",
+    "k26",
+    "k52",
+    "k104"
    ],
    "bron": "Foto G.Lanting, CC BY 4.0, via Wikimedia Commons",
    "bronurl": "https://commons.wikimedia.org/wiki/File:Stadhuis_Klundert_P1170489.jpg",

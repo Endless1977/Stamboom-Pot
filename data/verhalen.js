@@ -776,5 +776,165 @@ window.VERHALEN = [
     "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6196.php"
    ]
   ]
+ },
+ {
+  "id": "eland",
+  "titel": "De Elanden van Klundert",
+  "ondertitel": "Drie keer Rocus en een raadsel, 1794 tot 1915",
+  "personen": [
+   "k96",
+   "k97",
+   "k48",
+   "k24",
+   "k104",
+   "k209",
+   "k52"
+  ],
+  "beeld": "openbaar-klundert",
+  "delen": [
+   {
+    "tekst": [
+     "De familie Eland komt uit de klei van westelijk Brabant: Zevenbergen, Klundert, Fijnaart. [[k96|Rocus Eland]] werd in 1794 in Zevenbergen geboren. Hij was bouwman, dagloner, landbouwer en vrachtrijder, wat er maar te doen was."
+    ]
+   },
+   {
+    "tekst": [
+     "In 1815 trouwde hij in Terheijden met [[k97|Adriana Klazina Kerkhof]]. Volgens een online stamboom kregen zij twaalf kinderen. Adriana stierf in 1840, en een jaar later hertrouwde Rocus met Teuna de Graaf. Daar kwamen nog eens zeven kinderen bij."
+    ]
+   },
+   {
+    "tekst": [
+     "Op zijn oude dag trok hij naar de Haarlemmermeer. Dat meer was in 1852 drooggevallen, en er was nieuw land te bewerken. In 1855 stond hij er ingeschreven. Hij overleed er op 1 februari 1857."
+    ]
+   },
+   {
+    "tekst": [
+     "[[k48|Zijn zoon]] heette ook Rocus. Die bleef in Brabant en werd 87. En diens zoon, alweer een Rocus, werd in 1857 in Klundert geboren, vijf maanden na de dood van zijn grootvader. Hij ging naar Rotterdam en trouwde daar in 1895. Zijn zoon Jan zocht zijn vrouw toch weer in Klundert: [[k13|Willemina Voogt]]."
+    ],
+    "foto": {
+     "id": "openbaar-klundert",
+     "bij": "Het stadhuis van Klundert, nu nog het hart van het stadje."
+    }
+   },
+   {
+    "tekst": [
+     "Bij de familie Voogt zit nog een verrassing. De moeder van [[k104|Engel Voogt]] heette [[k209|Teuntje Eland]]. Er zit dus aan twee kanten een Eland in de stamboom. Of dat familie van elkaar was, is nog niet uitgezocht."
+    ]
+   },
+   {
+    "tekst": [
+     "En er is een raadsel. Volgens de kwartierstaat van de familie vertrok [[k52|Johannes Jurij Voogt]] in 1873 naar Amerika. Maar hij overleed in 1905 gewoon in Klundert. Kwam hij terug, of ging er iemand anders? Dat moet nog worden uitgezocht."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "5 oktober 1794",
+    "tekst": "Rocus gedoopt in Zevenbergen",
+    "personen": [
+     "k96"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "4 mei 1815",
+    "tekst": "Trouwt met Adriana Kerkhof",
+    "personen": [
+     "k96",
+     "k97"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "16 juli 1827",
+    "tekst": "Zoon Rocus geboren",
+    "personen": [
+     "k48"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "25 september 1839",
+    "tekst": "Engel Voogt overlijdt, 34 jaar oud",
+    "personen": [
+     "k104"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "24 oktober 1840",
+    "tekst": "Adriana overlijdt",
+    "personen": [
+     "k97"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "1855",
+    "tekst": "Rocus woont in de Haarlemmermeer",
+    "personen": [
+     "k96"
+    ]
+   },
+   {
+    "id": "t7",
+    "datum": "1 februari 1857",
+    "tekst": "Rocus overlijdt",
+    "personen": [
+     "k96"
+    ]
+   },
+   {
+    "id": "t8",
+    "datum": "4 juli 1857",
+    "tekst": "Kleinzoon Rocus geboren",
+    "personen": [
+     "k24"
+    ]
+   },
+   {
+    "id": "t9",
+    "datum": "20 september 1905",
+    "tekst": "Johannes Jurij Voogt overlijdt in Klundert",
+    "personen": [
+     "k52"
+    ]
+   },
+   {
+    "id": "t10",
+    "datum": "11 februari 1915",
+    "tekst": "Zoon Rocus overlijdt, 87 jaar oud",
+    "personen": [
+     "k48"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Kwartierstaat Eland-Voogt, op papier bewaard door de familie",
+    ""
+   ],
+   [
+    "Huwelijk Hooge en Lage Zwaluwe 20-08-1841, akte 22",
+    "https://www.openarchieven.nl/bhi:25811c4d-8269-2b61-f873-4d39a3beca28"
+   ],
+   [
+    "Bevolkingsregister Haarlemmermeer, 1855",
+    "https://www.openarchieven.nl/nha:45A345C7-1598-4B12-8490-0A620FA5C12C"
+   ],
+   [
+    "Overlijden Klundert 25-09-1839, akte 27",
+    "https://www.openarchieven.nl/bhi:d8275617-c179-7faa-8603-c4aaec4ccd1f"
+   ],
+   [
+    "Overlijden Klundert 20-09-1905, akte 34",
+    "https://www.openarchieven.nl/bhi:967efab8-dd2c-1642-c7ee-68183f867fd4"
+   ],
+   [
+    "Family Tree Keith: Rocus Corneliszn Eland",
+    "https://www.genealogieonline.nl/en/family-tree-keith/P9618.php"
+   ]
+  ]
  }
 ];

@@ -12,7 +12,7 @@ const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).sl
 const DB = {
   open() {
     return this.p ??= new Promise((ok, fout) => {
-      setTimeout(() => fout(new Error('De opslag reageert niet.')), 4000); // nooit blijven wachten op een ander tabblad
+      setTimeout(() => fout(new Error('wacht')), 5000); // nooit blijven wachten op een ander tabblad
       const r = indexedDB.open('stamboom-pot-archief', 1);
       r.onupgradeneeded = () => ['personen', 'fotos', 'taken'].forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
       r.onsuccess = () => ok(r.result); r.onerror = () => fout(r.error);
@@ -41,7 +41,7 @@ async function laad() {
   try {
     [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
     eigen = new Map(eigen.map(p => [p.id, p]));
-  } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  } catch (x) { eigen = new Map(); fotos = []; taken = []; meld(x?.message === 'wacht' ? 'Je eigen gegevens zijn nu niet bereikbaar, maar ze zijn niet weg. Sluit andere tabbladen met deze site en ververs de pagina.' : 'Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
   zetVerhalen();
   fotos = [...(STAMBOOM.fotos || []), ...fotos]; // openbare afbeeldingen horen bij de site en gaan niet mee in de zip
   voegSamen();
@@ -163,7 +163,7 @@ $('#lijnen').addEventListener('click', e => { const b = e.target.closest('[data-
 /* ---------- families: nakomelingen ---------- */
 let stamouder = 'k32'; try { stamouder = localStorage.potStam || stamouder; } catch {}
 function tekenFamilies() {
-  const keus = [['k32', 'Pot en Pot'], ['k16', 'Pot in Utah'], ['k8', 'Pot en Rolleman'], ['k34', 'Omvlee en Oostenbrink'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k96', 'Eland en Kerkhof'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
+  const keus = [['k32', 'Pot en Pot'], ['k16', 'Pot in Utah'], ['k8', 'Pot en Rolleman'], ['k34', 'Omvlee en Oostenbrink'], ['k40', 'Wieten en Wolf'], ['k46', 'Schokker en Tuinier'], ['k192', 'Eland en Borstlap'], ['k208', 'Voogt en Eland'], ['k108', 'Hartman en Troost'], ['k56', 'Maas en Bischoff'], ['k480', 'Monster en Meeldijk']].filter(([i]) => P.has(i));
   let aantal = 0, dicht = 0;
   const tak = (p, pad) => {
     const ps = [...partners(p)].map(([q]) => P.get(q)), ks = pad.includes(p.id) ? [] : kinderen(p); aantal++; if (p.afgeschermd) dicht++;
@@ -504,7 +504,7 @@ function plaatsSleutel(t) {
   let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();
   if (PL[s]) return s;
   s = s.replace(/\s*\(.*?\)\s*/g, ' ').trim().split(',')[0].trim();
-  const vast = { dedemsvaart: 'avereest', 'stad ommen': 'ommen', 'ambt ommen': 'ommen', 'ambt hardenberg': 'hardenberg' };
+  const vast = { dedemsvaart: 'avereest', 'stad ommen': 'ommen', 'ambt ommen': 'ommen', 'ambt hardenberg': 'hardenberg', 'fijnaart en heijningen': 'fijnaart', 'dinteloord en prinsenland': 'dinteloord' };
   s = vast[s] || s;
   return PL[s] ? s : null;
 }
@@ -540,7 +540,7 @@ function popupHtml(o) {
 function tipHtml(o) {
   const ps = [...new Map(o.regels.map(r => [r.p.id, r.p])).values()], j = o.regels.map(r => +jaar(r.wat)).filter(Boolean), van = Math.min(...j), tot = Math.max(...j);
   const namen = [...new Set(ps.map(p => p.achternaam).filter(Boolean))];
-  return `<b class="kplek">${esc(o.naam)}</b><br>${ps.length} ${ps.length === 1 ? 'persoon' : 'personen'}${j.length ? `, ${van === tot ? van : `${van} tot ${tot}`}` : ''}${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<span class="stil">${esc(namen.slice(0, 6).join(', '))}${namen.length > 6 ? ' en anderen' : ''}</span>`;
+  return `<b class="kplek">${esc(o.naam)}</b><br>${ps.length} ${ps.length === 1 ? 'persoon' : 'personen'}${j.length ? `, ${van === tot ? van : `${van} tot ${tot}`}` : ''}${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : '<br>'}<span class="stil">${esc(namen.slice(0, 6).join(', '))}${namen.length > 6 ? ' en anderen' : ''}</span>`;
 }
 async function tekenKaart() {
   const el = $('#tab-kaart'), { uit, los } = plekken(), kant = kanten(), filter = el.querySelector('#kaartFilter')?.value || '';
@@ -592,8 +592,9 @@ $('#zoekNaam').addEventListener('change', e => {
   const p = [...P.values()].filter(p => !p.afgeschermd), met = q => (naam(q) + (jaren(q) ? ` (${jaren(q)})` : '')).toLowerCase();
   const r = p.find(q => met(q) === t) || p.find(q => met(q).includes(t)); if (r) { toonPersoon(r.id); e.target.value = ''; } else meld(`Niemand gevonden met de naam "${e.target.value}".`);
 });
-// Eerst het openbare deel tonen. De opslag op dit apparaat komt daarna en mag de pagina nooit ophouden.
-fotos = [...(STAMBOOM.fotos || [])]; voegSamen(); teken(); tab(location.hash.slice(1));
+// Duurt de opslag lang, toon dan alvast het openbare deel.
+const eerstBegin = begin;
+const alvast = setTimeout(() => { fotos = [...(STAMBOOM.fotos || [])]; voegSamen(); teken(); tab(location.hash.slice(1)); begin = midden = eerstBegin; }, 700);
 // Gegevens uit de eerdere opslag van deze site eenmalig overnemen, als die bereikbaar is.
 async function neemOver() {
   if (eigen.size || taken.length || eigenFotos().length) return;
@@ -606,7 +607,6 @@ async function neemOver() {
   oud.close(); await laad(); teken();
 }
 laad().then(() => {
-  neemOver().catch(() => {});
-  teken(); tab(location.hash.slice(1));
+  clearTimeout(alvast); teken(); neemOver().catch(() => {}); tab(location.hash.slice(1));
   if (eigen.size && uitgave() < (STAMBOOM.uitgave || '')) meld('De privégegevens op dit apparaat zijn van een oudere zip. Open de nieuwste zip onder Archief om alles te zien.');
 });
