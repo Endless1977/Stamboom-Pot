@@ -128,7 +128,7 @@ window.KAART = {
 "verhaal": "v-friesland"
 },
 {
-"naam": "Koudum en omgeving",
+"naam": "Koudum e.o.",
 "zoek": "Hemelumer",
 "x": 1591,
 "y": -5476,
