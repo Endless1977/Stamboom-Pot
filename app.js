@@ -12,7 +12,8 @@ const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).sl
 const DB = {
   open() {
     return this.p ??= new Promise((ok, fout) => {
-      const r = indexedDB.open('stamboom-pot');
+      setTimeout(() => fout(new Error('De opslag reageert niet.')), 4000); // nooit blijven wachten op een ander tabblad
+      const r = indexedDB.open('stamboom-pot-archief', 1);
       r.onupgradeneeded = () => ['personen', 'fotos', 'taken'].forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
       r.onsuccess = () => ok(r.result); r.onerror = () => fout(r.error);
     });
@@ -591,7 +592,21 @@ $('#zoekNaam').addEventListener('change', e => {
   const p = [...P.values()].filter(p => !p.afgeschermd), met = q => (naam(q) + (jaren(q) ? ` (${jaren(q)})` : '')).toLowerCase();
   const r = p.find(q => met(q) === t) || p.find(q => met(q).includes(t)); if (r) { toonPersoon(r.id); e.target.value = ''; } else meld(`Niemand gevonden met de naam "${e.target.value}".`);
 });
+// Eerst het openbare deel tonen. De opslag op dit apparaat komt daarna en mag de pagina nooit ophouden.
+fotos = [...(STAMBOOM.fotos || [])]; voegSamen(); teken(); tab(location.hash.slice(1));
+// Gegevens uit de eerdere opslag van deze site eenmalig overnemen, als die bereikbaar is.
+async function neemOver() {
+  if (eigen.size || taken.length || eigenFotos().length) return;
+  const oud = await new Promise(k => { const q = indexedDB.open('stamboom-pot'); q.onupgradeneeded = () => q.transaction.abort(); q.onsuccess = () => k(q.result); q.onerror = () => k(null); setTimeout(() => k(null), 3000); });
+  if (!oud) return;
+  for (const n of ['personen', 'fotos', 'taken']) if (oud.objectStoreNames.contains(n)) {
+    const l = await new Promise(k => { const q = oud.transaction(n).objectStore(n).getAll(); q.onsuccess = () => k(q.result); q.onerror = () => k([]); });
+    if (l.length) await DB.zet(n, l);
+  }
+  oud.close(); await laad(); teken();
+}
 laad().then(() => {
+  neemOver().catch(() => {});
   teken(); tab(location.hash.slice(1));
   if (eigen.size && uitgave() < (STAMBOOM.uitgave || '')) meld('De privégegevens op dit apparaat zijn van een oudere zip. Open de nieuwste zip onder Archief om alles te zien.');
 });
