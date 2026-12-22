@@ -2376,7 +2376,7 @@ window.STAMBOOM = {
    "gebplaats": "Klundert",
    "ovl": "20-09-1905",
    "ovlplaats": "Klundert",
-   "notitie": "Uit te zoeken: de kwartierstaat van de familie zegt dat hij in 1873 naar Amerika vertrok. Maar een online stamboom noemt kinderen tot in 1879, en zijn overlijdensakte is van Klundert, 1905. Misschien kwam hij terug, of hoort de aantekening bij iemand anders, zoals een broer of zoon.\n\nIn de kwartierstaat staat 1873 ook als geboortejaar. Dat is een verschrijving, want hij trouwde in 1861.",
+   "notitie": "Uit te zoeken: de kwartierstaat van de familie zegt dat hij in 1873 naar Amerika vertrok. Maar een online stamboom noemt kinderen tot in 1879, en zijn overlijdensakte is van Klundert, 1905. Misschien kwam hij terug, of hoort de aantekening bij iemand anders, zoals een broer of zoon.\n\nIn de kwartierstaat staat 1873 ook als geboortejaar. Dat is een schrijffout: 73 en 37 zijn omgedraaid. Hij werd in 1837 geboren.",
    "vader": "k104",
    "moeder": "k105",
    "huwelijken": [
