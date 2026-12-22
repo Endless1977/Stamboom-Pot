@@ -10,7 +10,7 @@ Website met stamboom, kwartierstaat, kaart, verhalen en fotoalbum. Zonder eigen 
 
 De foto's van Jeltje Omvlee komen van FamilySearch, waar familie in Amerika ze deelde. De andere beelden bij *Foto's* zijn geen familiefoto's. Ze worden rechtstreeks geladen van Wikimedia Commons en zijn rechtenvrij of hebben een Creative Commons-licentie. Maker, licentie en link staan op de site bij elk beeld.
 
-Bronnen: Open Archieven (Collectie Overijssel, Drents Archief, AlleFriezen, BHIC, Stadsarchief Rotterdam) en Family Tree Keith van Arthur Keith op Genealogie Online.
+Bronnen: Open Archieven (Collectie Overijssel, Drents Archief, AlleFriezen, BHIC, Stadsarchief Rotterdam) Family Tree Keith van Arthur Keith op Genealogie Online, en de kwartierstaat Eland-Voogt van Johan Dijk.
 
 Kaart: OpenStreetMap, getoond met Leaflet (meegeleverd in `lib/`). Plaatsen: GeoNames (CC BY 4.0) en Wikipedia.
 

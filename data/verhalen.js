@@ -966,7 +966,7 @@ window.VERHALEN = [
   ],
   "bronnen": [
    [
-    "Kwartierstaat Eland-Voogt, op papier bewaard door de familie",
+    "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie",
     ""
    ],
    [
@@ -1044,7 +1044,7 @@ window.VERHALEN = [
    },
    {
     "tekst": [
-     "In de kwartierstaat staat nog iets moois. Wouter Michielsz zou waarschijnlijk afstammen van Jan, heer van Endhoven, een ridder die in 1380 overleed. Dat is niet bewezen, dus de ridder staat nog niet in de stamboom."
+     "In de kwartierstaat, het werk van amateurgenealoog Johan Dijk, staat nog iets moois. Wouter Michielsz zou waarschijnlijk afstammen van Jan, heer van Endhoven, een ridder die in 1380 overleed. Dat is niet bewezen, dus de ridder staat nog niet in de stamboom."
     ],
     "foto": {
      "id": "openbaar-rotterdam",
@@ -1120,7 +1120,7 @@ window.VERHALEN = [
   ],
   "bronnen": [
    [
-    "Kwartierstaat Eland-Voogt, op papier bewaard door de familie",
+    "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie",
     ""
    ],
    [
@@ -1227,7 +1227,7 @@ window.VERHALEN = [
   ],
   "bronnen": [
    [
-    "Kwartierstaat Eland-Voogt, op papier bewaard door de familie",
+    "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie",
     ""
    ],
    [
