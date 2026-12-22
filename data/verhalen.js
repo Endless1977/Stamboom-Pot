@@ -1,0 +1,780 @@
+// Verhalen bij de stamboom. Alleen overleden personen bij naam.
+// In de tekst: [[k14|Naam]] wordt een knop naar die persoon.
+window.VERHALEN = [
+ {
+  "id": "ommerschans",
+  "titel": "De boer van de Ommerschans",
+  "ondertitel": "Jacobus Omvlee, van Leiden naar het veen en terug, 1790 tot 1869",
+  "personen": [
+   "k34",
+   "k35",
+   "k34b",
+   "k17"
+  ],
+  "beeld": "openbaar-ommerschans",
+  "delen": [
+   {
+    "tekst": [
+     "[[k34|Jacobus Omvlee]] kwam rond 1790 in Leiden ter wereld. Hij werkte er op het land rond de stad en trouwde met [[k34b|Elisabeth Kerkvliet]]. Zij kregen zes kinderen. Ergens tussen 1823 en 1826 verhuisde het gezin naar een heel andere wereld: de Ommerschans, een oud fort in het veen bij Ommen."
+    ]
+   },
+   {
+    "tekst": [
+     "Daar had de Maatschappij van Weldadigheid een kolonie ingericht. In het gesticht zaten bedelaars en landlopers opgesloten. Rondom lagen ruim twintig boerderijen. Jacobus zat niet in het gesticht. Hij was hoevenaar: de boer op een van die hoeven. Volgens de ene bron was dat hoeve 7, volgens de andere hoeve 19."
+    ],
+    "foto": {
+     "id": "openbaar-ommerschans",
+     "bij": "Het gesticht voor bedelaars in de Ommerschans. De boerderij van Jacobus lag daarbuiten."
+    }
+   },
+   {
+    "tekst": [
+     "Op 26 juni 1826 overleed Elisabeth, 41 jaar oud. Ruim vijf maanden later, op 7 december, hertrouwde Jacobus met [[k35|Jeltje Jans Oostenbrink]] uit Vledder. Hij was 36, zij 34. Samen kregen ze nog vijf kinderen: Cornelis, Reintje, Keetje, Jan en in 1834 Jeltje. Het familieboek noemt een gezin van negen kinderen. In de akten en stambomen zijn er elf te vinden, uit twee huwelijken."
+    ]
+   },
+   {
+    "tekst": [
+     "In 1836 sloeg het noodlot twee keer toe. In mei stierf Keetje, vijf jaar oud. In juli werd Jacobus als hoevenaar ontslagen. Het gezin begon opnieuw in Dedemsvaart, en daar overleed in maart 1837 ook Reintje."
+    ]
+   },
+   {
+    "tekst": [
+     "Jacobus werd hovenier en later visser. Jeltje Oostenbrink stierf in juli 1865. Een half jaar later, op 3 januari 1866, ging de oude man terug naar de stad waar hij was geboren. Hij overleed in Leiden op 21 december 1869 en werd 79."
+    ]
+   },
+   {
+    "tekst": [
+     "Zijn jongste dochter Jeltje trouwde met de rietdekker [[k16|Arend Pot]]. Haar verhaal eindigt nog veel verder van huis."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "ca. 1790",
+    "tekst": "Jacobus geboren in Leiden",
+    "personen": [
+     "k34"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "26 juni 1826",
+    "tekst": "Elisabeth overlijdt op de Ommerschans",
+    "personen": [
+     "k34b"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "7 december 1826",
+    "tekst": "Jacobus trouwt met Jeltje Oostenbrink",
+    "personen": [
+     "k34",
+     "k35"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "8 juli 1834",
+    "tekst": "Dochter Jeltje geboren. De trouwakte noemt 8 juni",
+    "personen": [
+     "k17"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "12 mei 1836",
+    "tekst": "Keetje overlijdt, vijf jaar oud",
+    "personen": [
+     "k17c"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "25 juli 1836",
+    "tekst": "Jacobus wordt ontslagen als hoevenaar",
+    "personen": [
+     "k34"
+    ]
+   },
+   {
+    "id": "t7",
+    "datum": "7 maart 1837",
+    "tekst": "Reintje overlijdt",
+    "personen": [
+     "k17b"
+    ]
+   },
+   {
+    "id": "t8",
+    "datum": "27 juli 1865",
+    "tekst": "Jeltje Oostenbrink overlijdt",
+    "personen": [
+     "k35"
+    ]
+   },
+   {
+    "id": "t9",
+    "datum": "3 januari 1866",
+    "tekst": "Terug naar Leiden",
+    "personen": [
+     "k34"
+    ]
+   },
+   {
+    "id": "t10",
+    "datum": "21 december 1869",
+    "tekst": "Jacobus overlijdt in Leiden",
+    "personen": [
+     "k34"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Familieboek Pot, passage doorgegeven in december 2026",
+    ""
+   ],
+   [
+    "Huwelijk Stad Ommen 07-12-1826, akte 14",
+    "https://www.openarchieven.nl/hco:4706D2D6-396D-4AC6-A2FC-F67817FCC6E7"
+   ],
+   [
+    "Overlijden Elisabeth Kerkvliet, Ommerschans 26-06-1826, akte 205",
+    "https://www.openarchieven.nl/hco:906A10CB-EDE8-4C70-AD55-8E61EC6AF929"
+   ],
+   [
+    "Overlijden Avereest 27-07-1865, akte 114",
+    "https://www.openarchieven.nl/hco:6AA1FA82-AC04-4039-A594-90157483E4F5"
+   ],
+   [
+    "Overlijden Leiden 21-12-1869, akte 1069",
+    "https://www.openarchieven.nl/elo:21f145bd-a3d3-f037-0260-e0acbcdb4db6"
+   ],
+   [
+    "Helmuth Rijnhart, Voorouders van de Ommerschans, d'Avereester Kroniek, september 2016",
+    "https://www.hvavereest.nl/wp-content/uploads/2021/01/2016_3_dAvereester-Kroniek.pdf"
+   ],
+   [
+    "Vereniging De Ommerschans, MijnStadMijnDorp",
+    "https://mijnstadmijndorp.nl/app/vereniging-de-ommerschans/verhalen/toegang-tot-historische-bronnen-bedelaarskolonie-ommerschans"
+   ]
+  ]
+ },
+ {
+  "id": "riet",
+  "titel": "Riet op het dak",
+  "ondertitel": "Drie generaties rietdekkers, 1791 tot 1944",
+  "personen": [
+   "k32",
+   "k16",
+   "k8",
+   "k16a"
+  ],
+  "beeld": "openbaar-rietdekkers",
+  "delen": [
+   {
+    "tekst": [
+     "Als er één vak bij de familie Pot hoort, dan is het rietdekken. [[k32|Jannes Pot]], geboren in 1791 in Nieuwleusen, was rietdekker. Zijn zoon Arend werd het ook. En diens zonen Johannes en Jacobus gingen weer het dak op."
+    ]
+   },
+   {
+    "tekst": [
+     "Rijk werd je er niet van. In de akten staan dezelfde mannen net zo vaak als arbeider. Een rietdekker had werk als er gebouwd of hersteld werd, en deed daarnaast wat er te doen was."
+    ],
+    "foto": {
+     "id": "openbaar-rietdekkers",
+     "bij": "Rietdekkers aan het werk in 1940. Geen familie, wel hetzelfde vak."
+    }
+   },
+   {
+    "tekst": [
+     "Jacobus is de laatste bij wie het vak in de akten staat. Hij werd in 1859 in Avereest geboren en stierf daar in 1944, 84 jaar oud. Zijn zoon Arend, geboren in 1899, staat bij zijn trouwen als arbeider te boek."
+    ]
+   },
+   {
+    "tekst": [
+     "Daarom staat er op het schild van deze site een huis met een rieten dak. Het is geen oud familiewapen, maar een knipoog naar deze mannen."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "14 november 1791",
+    "tekst": "Jannes geboren in Nieuwleusen",
+    "personen": [
+     "k32"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "22 maart 1828",
+    "tekst": "Arend geboren in Avereest",
+    "personen": [
+     "k16"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "1 september 1857",
+    "tekst": "Johannes geboren",
+    "personen": [
+     "k16a"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "25 juli 1859",
+    "tekst": "Jacobus geboren",
+    "personen": [
+     "k8"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "24 maart 1867",
+    "tekst": "Jannes overlijdt",
+    "personen": [
+     "k32"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "16 oktober 1943",
+    "tekst": "Johannes overlijdt",
+    "personen": [
+     "k16a"
+    ]
+   },
+   {
+    "id": "t7",
+    "datum": "17 mei 1944",
+    "tekst": "Jacobus overlijdt",
+    "personen": [
+     "k8"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Huwelijk Avereest 03-05-1855, akte 15",
+    "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+   ],
+   [
+    "Huwelijk Avereest 25-07-1885, akte 35",
+    "https://www.openarchieven.nl/hco:7089C05F-CCD2-4932-B095-7E0669A4D681"
+   ],
+   [
+    "Historische Vereniging Hardenberg: Jannes Pot",
+    "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6196.php"
+   ]
+  ]
+ },
+ {
+  "id": "alaska",
+  "titel": "Op je 64e naar Amerika",
+  "ondertitel": "Arend Pot en Jeltje Omvlee vertrekken naar Utah, 1892 tot 1912",
+  "personen": [
+   "k16",
+   "k17",
+   "k16c",
+   "k16b",
+   "k16d"
+  ],
+  "beeld": "openbaar-alaska",
+  "delen": [
+   {
+    "tekst": [
+     "De meeste landverhuizers waren jong. [[k16|Arend Pot]] was 64 toen hij op 27 augustus 1892 uit Avereest vertrok. Zijn vrouw [[k17|Jeltje]] was 58. Hun dochter [[k16c|Diena]] van 23 ging mee."
+    ]
+   },
+   {
+    "tekst": [
+     "Op 14 september 1892 staan zij in Amerika ingeschreven als passagiers van het stoomschip Alaska. Ze reisden door naar Ogden in Utah, aan de voet van de bergen en zo'n duizend kilometer van de oceaan. Daar werd Pot al snel Pott."
+    ],
+    "foto": {
+     "id": "openbaar-alaska",
+     "bij": "De Alaska, het schip waarmee Arend, Jeltje en Diena overstaken."
+    }
+   },
+   {
+    "tekst": [
+     "Arend en Jeltje hadden elf kinderen gekregen, allemaal in Nederland. Zes daarvan waren al gestorven, onder wie drie meisjes die alle drie Jantje heetten. Vijf waren er in 1892 nog over."
+    ]
+   },
+   {
+    "tekst": [
+     "Dat gezin viel in tweeën. Ook de kinderen [[k16b|Willem]] en [[k16d|Johanna]] kwamen in Ogden terecht. Willem noemde zich William, trouwde er in 1899 en was klompenmaker van beroep. Johanna trouwde er al in januari 1893 met Pouwel van Komen. Hun kinderen werden Amerikanen. Een dochter kreeg de naam Yelta, net als oma. Johannes en [[k8|Jacobus]] bleven in Avereest. Jacobus werd de stamvader van de Nederlandse tak."
+    ]
+   },
+   {
+    "tekst": [
+     "Waarom gingen ze? Volgens de overlevering was de familie mormoons. Ogden lag midden in het gebied van de mormonen, en veel Nederlandse bekeerlingen trokken daarheen. De Alaska voer bovendien voor de rederij die de meeste mormoonse reizigers vervoerde. Het past allemaal bij elkaar. Alleen een doopinschrijving is nog niet gevonden."
+    ]
+   },
+   {
+    "tekst": [
+     "Arend overleed in Ogden op 19 december 1912. Hij werd 84."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "3 mei 1855",
+    "tekst": "Arend en Jeltje trouwen in Avereest",
+    "personen": [
+     "k16",
+     "k17"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "27 augustus 1892",
+    "tekst": "Vertrek uit Avereest",
+    "personen": [
+     "k16",
+     "k17",
+     "k16c"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "14 september 1892",
+    "tekst": "Ingeschreven in Amerika als passagiers van de Alaska",
+    "personen": [
+     "k16",
+     "k17",
+     "k16c"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "23 januari 1893",
+    "tekst": "Johanna trouwt in Utah",
+    "personen": [
+     "k16d"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "8 april 1899",
+    "tekst": "Willem trouwt in Ogden",
+    "personen": [
+     "k16b"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "19 december 1912",
+    "tekst": "Arend overlijdt in Ogden",
+    "personen": [
+     "k16"
+    ]
+   },
+   {
+    "id": "t7",
+    "datum": "9 december 1919",
+    "tekst": "Jeltje overlijdt in Ogden",
+    "personen": [
+     "k17"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Familieboek Pot, passage doorgegeven in december 2026",
+    ""
+   ],
+   [
+    "Stichting Historische Projecten: gezin Pot-Omvlee",
+    "https://www.historischeprojecten.nl/publicaties/Emigratie/emigranten/emigranten-000021.htm"
+   ],
+   [
+    "Genealogische Database Avereest: gezin Pot-Omvlee",
+    "https://www.beeldbankavereest.nl/humo-gen/family/1/F66356?main_person=I2068"
+   ],
+   [
+    "FamilySearch: Arend Pot",
+    "https://ancestors.familysearch.org/en/KWJF-KY8/arend-pot-1828-1912"
+   ],
+   [
+    "Historische Vereniging Hardenberg: Johanna Pot",
+    "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I98477.php"
+   ]
+  ]
+ },
+ {
+  "id": "jeltje",
+  "titel": "Drie foto's van Jeltje",
+  "ondertitel": "Een gezicht uit het verleden, 1834 tot 1919",
+  "personen": [
+   "k17",
+   "k16c",
+   "k16d",
+   "k34"
+  ],
+  "beeld": "openbaar-portret",
+  "delen": [
+   {
+    "tekst": [
+     "Van bijna niemand in deze stamboom weten we hoe hij eruitzag. Van [[k17|Jeltje Omvlee]] wel. Familie in Amerika bewaarde drie foto's van haar."
+    ],
+    "foto": {
+     "id": "openbaar-portret",
+     "bij": "Jeltje Omvlee, foto van voor 1920."
+    }
+   },
+   {
+    "tekst": [
+     "Op de eerste kijkt ze recht in de lens, met een broche op haar jurk. Op de tweede zit ze met haar handen in haar schoot, en achter haar lijkt een versierde kerstboom te staan. Op de derde zit ze buiten bij een hek, met een wit mutsje op. Haar dochters [[k16d|Anna]] en [[k16c|Dina]] staan bij haar."
+    ],
+    "foto": {
+     "id": "openbaar-dochters",
+     "bij": "Jeltje zit, met achter haar Anna en Dina."
+    }
+   },
+   {
+    "tekst": [
+     "Ze was geboren in 1834 in Ambt Ommen, als dochter van [[k34|een boer bij de Ommerschans]]. Haar geboorte werd nooit ingeschreven. Toen ze in 1855 trouwde moest dat worden uitgelegd, en nog altijd is niet zeker of ze op 8 juni of op 8 juli jarig was."
+    ]
+   },
+   {
+    "tekst": [
+     "Ook haar naam bleef schuiven. In Nederland was ze Jeltje of Jantje, in haar Amerikaanse overlijdensakte Gertje. Op haar grafsteen in Ogden staat Yelta Onvlay Pott."
+    ],
+    "foto": {
+     "id": "openbaar-stoel",
+     "bij": "Jeltje op latere leeftijd."
+    }
+   },
+   {
+    "tekst": [
+     "Jeltje overleed op 9 december 1919, 85 jaar oud. Dina gaf het overlijden aan."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "1834",
+    "tekst": "Geboren in Ambt Ommen, op 8 juni of 8 juli",
+    "personen": [
+     "k17"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "3 mei 1855",
+    "tekst": "Trouwt met Arend Pot",
+    "personen": [
+     "k17",
+     "k16"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "1892",
+    "tekst": "Naar Amerika",
+    "personen": [
+     "k17"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "9 december 1919",
+    "tekst": "Overlijdt in Ogden",
+    "personen": [
+     "k17"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "FamilySearch: Jeltje Omvlee",
+    "https://ancestors.familysearch.org/en/LC52-4DH/jeltje-omvlee-1834-1919"
+   ],
+   [
+    "Huwelijk Avereest 03-05-1855, akte 15",
+    "https://www.openarchieven.nl/hco:5D104D46-BE09-4383-981F-A1A3C9AD513F"
+   ]
+  ]
+ },
+ {
+  "id": "friesland",
+  "titel": "Het spoor naar Friesland",
+  "ondertitel": "Bontje Tuinier uit Balk en de naam Wieten, 1813 tot 1893",
+  "personen": [
+   "k47",
+   "k46",
+   "k94",
+   "k23",
+   "k11",
+   "k5"
+  ],
+  "beeld": "openbaar-balk",
+  "delen": [
+   {
+    "tekst": [
+     "In de familie wordt verteld dat Wieten vroeger Tuinier heette en uit Gaasterland kwam. Half klopt dat, en die helft is mooi."
+    ]
+   },
+   {
+    "tekst": [
+     "[[k47|Bontje Geerts Tuinier]] werd rond 1813 geboren in Balk, in Gaasterland. Op 18 maart 1838 deed ze belijdenis in de hervormde kerk van Oudega en Kolderwolde. Op 16 januari 1840 trouwde ze met [[k46|Klaas Gerrits Schokker]] uit Oudehaske. En nog geen drie weken later, op 3 februari, vertrok ze naar Dedemsvaart. Daar was werk in het veen, en Klaas werd turfmaker."
+    ],
+    "foto": {
+     "id": "openbaar-balk",
+     "bij": "Balk rond 1785, het dorp waar Bontje werd geboren."
+    }
+   },
+   {
+    "tekst": [
+     "Hun dochter [[k23|Antje Schokker]] trouwde met [[k22|Douwe Zagers]]. Hún dochter [[k11|Hendrika]] trouwde in 1893 met [[k10|Derk Jan Wieten]]. Zo kwam het Friese bloed bij de familie Wieten: via de moeders."
+    ],
+    "foto": {
+     "id": "openbaar-turf",
+     "bij": "Turf te drogen. Klaas werd turfmaker in Dedemsvaart."
+    }
+   },
+   {
+    "tekst": [
+     "De Wietens zelf kwamen uit Meppel. Dat zij ooit Tuinier heetten, is in geen akte gevonden. Waarschijnlijk zijn twee namen uit dezelfde familie in het doorvertellen één verhaal geworden."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "ca. 1813",
+    "tekst": "Bontje geboren in Balk",
+    "personen": [
+     "k47"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "18 maart 1838",
+    "tekst": "Belijdenis in Oudega en Kolderwolde",
+    "personen": [
+     "k47"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "16 januari 1840",
+    "tekst": "Bontje en Klaas trouwen",
+    "personen": [
+     "k47",
+     "k46"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "3 februari 1840",
+    "tekst": "Vertrek naar Dedemsvaart",
+    "personen": [
+     "k47",
+     "k46"
+    ]
+   },
+   {
+    "id": "t5",
+    "datum": "13 maart 1849",
+    "tekst": "Dochter Antje geboren",
+    "personen": [
+     "k23"
+    ]
+   },
+   {
+    "id": "t6",
+    "datum": "28 april 1893",
+    "tekst": "Hendrika Zagers trouwt met Derk Jan Wieten",
+    "personen": [
+     "k11",
+     "k10"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Huwelijk Hemelumer Oldeferd 16-01-1840, akte 1",
+    "https://www.openarchieven.nl/frl:84e832c5-6233-af5a-e9e6-5f69bfce30a7"
+   ],
+   [
+    "Lidmatenregister Oudega en Kolderwolde",
+    "https://www.openarchieven.nl/frl:e0b29007-5ece-47a0-9c73-cf74fe2a8187"
+   ],
+   [
+    "Huwelijk Avereest 28-04-1893, akte 15",
+    "https://www.openarchieven.nl/hco:3E29215C-524C-4288-8466-FF6D30571321"
+   ]
+  ]
+ },
+ {
+  "id": "monster",
+  "titel": "Van voogdij naar de Marine",
+  "ondertitel": "De familie Monster uit Numansdorp, 1843 tot 1933",
+  "personen": [
+   "k60",
+   "k61",
+   "k30",
+   "k31",
+   "k15"
+  ],
+  "beeld": "openbaar-vlissingen",
+  "delen": [
+   {
+    "tekst": [
+     "[[k60|Kornelis Monster]] was 19 toen hij op 4 juli 1862 in Numansdorp trouwde met [[k61|Maria Hoek]]. Hij stond toen onder voogdij. Bastiaan Monster was zijn voogd en Christiaan Bos hield toezicht. Zijn vader Arie was al bijna vijftig toen Kornelis werd geboren."
+    ]
+   },
+   {
+    "tekst": [
+     "Kornelis en Maria kregen rond 1864 een zoon, Pieter. Die koos voor de Marine. Als hij op 19 juni 1889 in Vlissingen trouwt met [[k31|Wesselina Johanna Jobse]], staat hij in de akte als botteliersmaat: de hulp van de man die aan boord over de voorraden ging."
+    ],
+    "foto": {
+     "id": "openbaar-vlissingen",
+     "bij": "De haven van Vlissingen, ergens tussen 1883 en 1900. Pieter trouwde er in 1889."
+    }
+   },
+   {
+    "tekst": [
+     "Het gezin kwam in Rotterdam terecht. Daar werd in 1900 dochter [[k15|Trijntje]] geboren, en daar overleed Pieter in 1933."
+    ],
+    "foto": {
+     "id": "openbaar-rotterdam",
+     "bij": "Rotterdam rond 1895. Het gezin ging er wonen."
+    }
+   },
+   {
+    "tekst": [
+     "Over de familie Monster bestaat een heel boek, met alle zijtakken. Wie weet staan Kornelis en zijn voogd daar ook in."
+    ]
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "4 juli 1862",
+    "tekst": "Kornelis trouwt met Maria Hoek",
+    "personen": [
+     "k60",
+     "k61"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "19 juni 1889",
+    "tekst": "Pieter trouwt in Vlissingen",
+    "personen": [
+     "k30",
+     "k31"
+    ]
+   },
+   {
+    "id": "t3",
+    "datum": "21 februari 1900",
+    "tekst": "Trijntje geboren in Rotterdam",
+    "personen": [
+     "k15"
+    ]
+   },
+   {
+    "id": "t4",
+    "datum": "19 mei 1933",
+    "tekst": "Pieter overlijdt",
+    "personen": [
+     "k30"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Huwelijk Numansdorp 04-07-1862, akte 28",
+    "https://www.openarchieven.nl/rad:1415ff60-077e-eac4-bff7-ebf227f66551"
+   ],
+   [
+    "Huwelijk Vlissingen 19-06-1889, akte 46",
+    "https://www.openarchieven.nl/zar:8FE0365C-E56B-4526-B8A9-FF453DDD7DCB"
+   ],
+   [
+    "Geboorte Rotterdam, akte 1866",
+    "https://www.openarchieven.nl/srt:1342AEF9-67E0-4809-A643-FA2A05ADF86C"
+   ]
+  ]
+ },
+ {
+  "id": "polpot",
+  "titel": "De legende van Pol Pot",
+  "ondertitel": "Een sterk verhaal nagezocht",
+  "personen": [
+   "k32",
+   "k64"
+  ],
+  "beeld": "openbaar-tegel",
+  "delen": [
+   {
+    "tekst": [
+     "Iedere familie heeft een sterk verhaal. Dat van de familie Pot is dat ze afstamt van Pol Pot, de dictator van Cambodja."
+    ]
+   },
+   {
+    "tekst": [
+     "Jammer voor het verhaal: Pol Pot heette helemaal geen Pot. Het was een schuilnaam. Hij werd in 1925 geboren als Saloth Sâr."
+    ]
+   },
+   {
+    "tekst": [
+     "In 1925 trouwde in Avereest juist een [[k4|Arend Pot]] met [[k5|Geesje Wieten]]. De Potten woonden toen al ruim een eeuw in de streek. De oudste die tot nu toe is gevonden heet [[k64|Jan Podt]], en zijn [[k32|zoon Jannes]] werd in 1791 in Nieuwleusen geboren."
+    ]
+   },
+   {
+    "tekst": [
+     "Geen dictators dus, maar rietdekkers."
+    ],
+    "foto": {
+     "id": "openbaar-tegel",
+     "bij": "Een rietdekker met een bos riet, op een tegel uit de zeventiende eeuw."
+    }
+   }
+  ],
+  "tijdlijn": [
+   {
+    "id": "t1",
+    "datum": "14 november 1791",
+    "tekst": "Jannes Pot geboren in Nieuwleusen",
+    "personen": [
+     "k32"
+    ]
+   },
+   {
+    "id": "t2",
+    "datum": "mei 1925",
+    "tekst": "Saloth Sâr geboren in Cambodja. Hij noemt zich later Pol Pot",
+    "personen": []
+   },
+   {
+    "id": "t3",
+    "datum": "31 juli 1925",
+    "tekst": "Arend Pot trouwt met Geesje Wieten",
+    "personen": [
+     "k4",
+     "k5"
+    ]
+   }
+  ],
+  "bronnen": [
+   [
+    "Pol Pot, Wikipedia",
+    "https://en.wikipedia.org/wiki/Pol_Pot"
+   ],
+   [
+    "Historische Vereniging Hardenberg: Jannes Pot",
+    "https://www.genealogieonline.nl/en/genealogische-gegevens-uit-noord-oost-overijssel/I6196.php"
+   ]
+  ]
+ }
+];

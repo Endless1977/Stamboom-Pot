@@ -126,22 +126,28 @@ form.veld .breed{grid-column:1/-1}
 }
 @media print{.kop nav,.balk>:not(h2),.melding{display:none!important} body{background:#fff}}
 
-.kaarten{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:1.5rem 2rem;align-items:start}.kaarten figure{margin:0;outline-offset:4px}.kaarten svg{display:block;width:100%;height:auto;background:#dcd8e8}.kaarten figcaption{color:var(--stil);padding-top:.3rem}
-.land path{fill:#fff;stroke:#b3abcd;stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
-.punt,.streek{cursor:pointer;outline:none}.punt circle{fill:var(--stil);stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}.punt .raak{fill:transparent;stroke:none}
-.punt.v circle:not(.raak),.stip.v{fill:var(--oranje);background:var(--oranje)}.punt.m circle:not(.raak),.stip.m{fill:var(--golf);background:var(--golf)}.punt.beide circle:not(.raak){fill:var(--schild)}
-.punt text,.streek text{font-family:"Alegreya Sans",sans-serif;font-weight:700;fill:var(--inkt);stroke:#fff;paint-order:stroke;stroke-linejoin:round}
-.punt:hover circle:not(.raak),.punt:focus-visible circle:not(.raak){stroke:var(--inkt);stroke-width:3}
-.streek rect{fill:var(--oranje);fill-opacity:.3;stroke:var(--oranje);stroke-width:2.5;vector-effect:non-scaling-stroke}.streek text{text-anchor:middle;stroke-width:14}.streek:hover rect,.streek:focus-visible rect{fill-opacity:.55}
-.stip{display:inline-block;width:.9em;height:.9em;border-radius:50%;margin-right:.45em;vertical-align:-.08em}
-.plekken{list-style:none;padding:0;margin:.5rem 0 1rem;display:flex;flex-wrap:wrap;gap:.5rem}.plekken button{font:inherit;color:inherit;background:var(--zwaan);border:1.5px solid var(--lijn);border-radius:3px;padding:.35rem .8rem;min-height:44px;cursor:pointer;text-align:left}.plekken button:hover{border-color:var(--oranje)}
-#tip{position:fixed;z-index:5;max-width:min(19rem,calc(100vw - 16px));background:var(--schild);color:#fff;padding:.7rem .9rem;border-top:4px solid var(--oranje);pointer-events:none;line-height:1.35}#tip b{display:block;font:700 1.25rem/1.1 Grenze,serif}#tip p{margin:.3rem 0}#tip span{color:#d5cfee}
-@media(max-width:800px){.kaarten{grid-template-columns:minmax(0,1fr)}}
+/* verhalen */
+.vlijst{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin-top:1rem}
+.vkaart{display:block;background:var(--zwaan);border:1.5px solid var(--inkt);color:inherit;text-decoration:none}
+.vkaart img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.vkaart span{display:block;padding:.7rem .9rem}
+.vkaart:hover{box-shadow:inset 0 -4px 0 var(--oranje)}
+.verhaal{max-width:72ch}
+.verhaal h2{font-size:2.6rem;margin:.3rem 0}
+.vfoto{margin:1.2rem 0}
+.vfoto img{display:block;width:100%;height:auto;border:1.5px solid var(--inkt)}
+.vfoto figcaption{font-size:.95rem;margin-top:.35rem}
+.tijdlijn{list-style:none;padding:0;margin:.5rem 0;border-left:3px solid var(--golf)}
+.tijdlijn li{display:grid;grid-template-columns:11rem 1fr;gap:.2rem 1rem;padding:.45rem .8rem;scroll-margin:5rem}
+.tijdlijn li.nu{background:#ffe2bd}
+@media (max-width:600px){.tijdlijn li{grid-template-columns:1fr}}
+#waaier .verhaalstip{fill:var(--oranje);stroke:var(--inkt);stroke-width:1.5;pointer-events:none}
+.uitleg i.vstip{border-radius:50%;background:var(--oranje);border:1.5px solid var(--inkt)}
+.prive{color:#7a2a00;font-style:normal;font-weight:700}
+#kaartvak{height:min(70vh,640px);border:1.5px solid var(--inkt);background:#dfe6ea;margin:.6rem 0}
+#kaartvak .leaflet-popup-content{font:400 16px/1.4 "Alegreya Sans",sans-serif;margin:.7rem .9rem}
+.kplek{font:700 1.3rem Grenze,serif}.kmensen{padding-left:1.1rem;margin:.4rem 0;max-height:14rem;overflow:auto}
+.plaatslijst{columns:14rem;padding-left:1.2rem}
 
 .voet{display:flex;align-items:center;gap:.8rem;background:var(--schild);color:#d5cfee;padding:.8rem clamp(1rem,3vw,2.5rem)} .voet p{margin:0}
-.verhalen{list-style:none;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:1rem}
-.verhalen button{width:100%;height:100%;text-align:left;font:inherit;color:inherit;background:var(--zwaan);border:0;border-top:5px solid var(--oranje);padding:1rem 1.1rem;cursor:pointer;display:flex;flex-direction:column;gap:.2rem}
-.verhalen button:hover{background:#faf8ff}
-.verhalen b{font:700 1.4rem/1.1 Grenze,serif}.verhalen span{color:var(--stil)}.verhalen p{margin:.3rem 0 0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.verhaal{font-size:1.12rem;line-height:1.6;max-width:62ch}
-dialog .verhaalfoto{padding:0;border:0;display:block;width:100%}.verhaalfoto img{display:block;max-width:100%;max-height:24rem;margin:0 auto}
+.leaflet-tooltip.ktip{white-space:normal;width:17rem;font:400 16px/1.35 "Alegreya Sans",sans-serif;color:var(--inkt);border:1.5px solid var(--inkt);border-radius:0;padding:.5rem .7rem}.ktip p{margin:.25rem 0}

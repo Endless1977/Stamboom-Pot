@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Familiearchief Pot en Eland</title>
 <link rel="icon" href="img/pot.svg" type="image/svg+xml">
-<link rel="stylesheet" href="stijl.css?v=20261222f">
+<link rel="stylesheet" href="stijl.css?v=20261222p">
 </head>
 <body>
 <header class="kop">
@@ -19,9 +19,9 @@
     <button data-tab="waaier" aria-current="page">Stamboom</button>
     <button data-tab="families">Families</button>
     <button data-tab="lijst">Kwartierstaat</button>
-    <button data-tab="kaart">Kaart</button>
-    <button data-tab="verhalen">Verhalen</button>
     <button data-tab="fotos">Foto's</button>
+    <button data-tab="verhalen">Verhalen</button>
+    <button data-tab="kaart">Kaart</button>
     <button data-tab="zoek">Uitzoeken</button>
     <button data-tab="beheer">Archief</button>
   </nav>
@@ -60,10 +60,6 @@
 
   <section id="tab-lijst" hidden></section>
 
-  <section id="tab-kaart" hidden></section>
-
-  <section id="tab-verhalen" hidden></section>
-
   <section id="tab-fotos" hidden>
     <div class="balk">
       <h2>Foto's</h2>
@@ -72,6 +68,10 @@
     </div>
     <div id="album"></div>
   </section>
+
+  <section id="tab-verhalen" hidden></section>
+
+  <section id="tab-kaart" hidden></section>
 
   <section id="tab-zoek" hidden></section>
 
@@ -93,9 +93,10 @@
 <footer class="voet"><img src="img/endless.png" alt="Wapen van Endless" width="34" height="44"><p>Een Endless-productie</p></footer>
 
 <dialog id="paneel" aria-label="Details"></dialog>
-<script src="data/stamboom.js?v=20261222f"></script>
-<script src="data/kaart.js?v=20261222f"></script>
-<script src="zip.js?v=20261222f"></script>
-<script src="app.js?v=20261222f"></script>
+<script src="data/stamboom.js?v=20261222p"></script>
+<script src="data/plaatsen.js?v=20261222p"></script>
+<script src="data/verhalen.js?v=20261222p"></script>
+<script src="zip.js?v=20261222p"></script>
+<script src="app.js?v=20261222p"></script>
 </body>
 </html>

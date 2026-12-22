@@ -1,22 +1,24 @@
 'use strict';
 const $ = s => document.querySelector(s);
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Een door de browser bewaarde oudere pagina kent niet alle onderdelen. Maak ze dan zelf.
+for (const [id, n] of [['verhalen', 'Verhalen'], ['kaart', 'Kaart']]) if (!$('#tab-' + id)) {
+  $('main').insertAdjacentHTML('beforeend', `<section id="tab-${id}" hidden></section>`);
+  if (!$(`nav [data-tab=${id}]`)) $('nav [data-tab=zoek]').insertAdjacentHTML('beforebegin', `<button data-tab="${id}">${n}</button>`);
+}
 const nieuwId = v => v + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
 /* ---------- opslag in deze browser ---------- */
 const DB = {
-  // Zonder versienummer: zo hoeft de site nooit te wachten op een ander tabblad.
-  p: {},
-  open(vak) {
-    const los = vak === 'verhalen', naam = los ? 'stamboom-pot-verhalen' : 'stamboom-pot';
-    return this.p[naam] ??= new Promise((ok, fout) => {
-      const r = indexedDB.open(naam);
-      r.onupgradeneeded = () => (los ? ['verhalen'] : ['personen', 'fotos', 'taken']).forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
-      r.onsuccess = () => { r.result.onversionchange = () => r.result.close(); ok(r.result); }; r.onblocked = () => fout(new Error('Sluit andere tabbladen met deze site.')); r.onerror = () => fout(r.error);
+  open() {
+    return this.p ??= new Promise((ok, fout) => {
+      const r = indexedDB.open('stamboom-pot');
+      r.onupgradeneeded = () => ['personen', 'fotos', 'taken'].forEach(n => r.result.createObjectStore(n, { keyPath: 'id' }));
+      r.onsuccess = () => ok(r.result); r.onerror = () => fout(r.error);
     });
   },
   async doe(vak, wijze, werk) {
-    const db = await this.open(vak);
+    const db = await this.open();
     return new Promise((ok, fout) => {
       const t = db.transaction(vak, wijze), r = werk(t.objectStore(vak));
       t.oncomplete = () => ok(r?.result); t.onerror = t.onabort = () => fout(t.error);
@@ -29,16 +31,17 @@ const DB = {
 };
 
 /* ---------- toestand ---------- */
-let eigen = new Map(), P = new Map(), fotos = [], taken = [], priveVerhalen = [];
+let eigen = new Map(), P = new Map(), fotos = [], taken = [];
 // Een zip kan zeggen vanuit wie de stamboom wordt bekeken.
 let begin = STAMBOOM.start; try { begin = localStorage.potBegin || begin; } catch {}
 let midden = begin, metOnbewezen = true;
 
 async function laad() {
   try {
-    [eigen, fotos, taken, priveVerhalen] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken'), DB.alles('verhalen')]);
+    [eigen, fotos, taken] = await Promise.all([DB.alles('personen'), DB.alles('fotos'), DB.alles('taken')]);
     eigen = new Map(eigen.map(p => [p.id, p]));
-  } catch { eigen = new Map(); fotos = []; taken = []; priveVerhalen = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  } catch { eigen = new Map(); fotos = []; taken = []; meld('Deze browser staat opslaan niet toe. Je kunt kijken, maar toevoegingen blijven niet bewaard.'); }
+  zetVerhalen();
   fotos = [...(STAMBOOM.fotos || []), ...fotos]; // openbare afbeeldingen horen bij de site en gaan niet mee in de zip
   voegSamen();
 }
@@ -115,16 +118,17 @@ function tekenWaaier() {
       const max = g === 0 ? 17 : g === 1 ? 24 : g === 2 ? 20 : g === 3 ? 17 : g === 6 ? 24 : 19;
       rg = regels(kort(p, g === 6 ? 19 : g === 5 ? 34 : 46), max).slice(0, g === 6 ? 1 : g === 5 ? 2 : 3).map(t => ['naam', t]);
       if (jaren(p)) rg.push(['', jaren(p)]);
-      klas += g ? '' : ' midden'; if (!bewezen(p)) klas += ' zonder'; label = `${naam(p)} ${jaren(p)}`;
+      klas += g ? '' : ' midden'; if (!bewezen(p)) klas += ' zonder'; label = `${naam(p)} ${jaren(p)}${verhalenVan(p.id).length ? ', heeft een verhaal' : ''}`;
     } else { rg = [['', verborgen(kind, w) ? 'Geen akte' : kind.afgeschermd ? '' : `+ ${w}`]]; klas += ' leeg'; label = `${w} van ${naam(kind)} ontbreekt`; }
     const lh = maat * 1.08, y0 = -(rg.length - 1) * lh / 2 + maat * .33;
     h += `<g class="${klas}" tabindex="0" role="button" aria-label="${esc(label)}" data-${p ? `id="${esc(p.id)}"` : `kind="${esc(kind.id)}" data-w="${w}"`}><path d="${d}"${p && kleur ? ` fill="${kleur}"` : ''}/>`
       + `<text transform="${plek}" font-size="${maat}">${rg.map(([k, t], n) => `<tspan class="${k}" x="0" y="${(y0 + n * lh).toFixed(1)}">${esc(t)}</tspan>`).join('')}</text>`
-      + (p && g === 6 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 1, m).split(' ')[0]}" cy="${punt(r2 - 1, m).split(' ')[1]}" r="4.5"/>` : '') + '</g>';
+      + (p && g === 6 && (ouder(p, 'vader') || ouder(p, 'moeder')) ? `<circle class="meer" cx="${punt(r2 - 1, m).split(' ')[0]}" cy="${punt(r2 - 1, m).split(' ')[1]}" r="4.5"/>` : '')
+      + (p && verhalenVan(p.id).length ? (([x, y]) => `<circle class="verhaalstip" cx="${x}" cy="${y}" r="${g > 4 ? 5 : 7}"/>`)(punt(g ? r1 + (g > 4 ? 8 : 11) : 100, g ? m : Math.PI / 2).split(' ')) : '') + '</g>';
   }));
   s.innerHTML = h;
   const v = ['vader', 'moeder'], leg = vakken[2].map((p, i) => p ? `<li><i style="background:${TINT[i]}"></i>${esc(p.achternaam || naam(p))}</li>` : '').join('');
-  $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li>'
+  $('#legenda').innerHTML = leg + '<li>Leeg vak: voorouder nog niet gevonden. Klik om toe te voegen.</li><li>Zwarte stip: deze lijn gaat verder terug. Klik en kies "Zet in het midden".</li><li><i class="vstip"></i>Oranje stip: over deze persoon is een verhaal. Klik op de persoon en kies het verhaal.</li>'
     + (metOnbewezen ? '<li>Lichte kleur met stippellijn: zonder akte of onzeker.</li>' : '');
 }
 function kiesVak(e) {
@@ -202,12 +206,12 @@ const fotoUrl = (f, maat) => { if (f.url) return f.url; const b = f[maat]; const
 function paneel(html) { dlg.innerHTML = `<button class="sluit" data-sluit>Sluiten</button>${html}`; if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; }
 dlg.addEventListener('close', () => { tijdelijk.forEach(URL.revokeObjectURL); tijdelijk = []; });
 dlg.addEventListener('click', e => {
+  const a = e.target.closest('a[data-sluit]'); if (a && a.getAttribute('href') === location.hash) tab(location.hash.slice(1)); // zelfde adres geeft geen hashchange
   if (e.target === dlg || e.target.closest('[data-sluit]')) return dlg.close();
   const b = e.target.closest('[data-doe]'); if (!b) return;
   const { doe, id } = b.dataset;
   if (doe === 'persoon') toonPersoon(id);
   if (doe === 'foto') toonFoto(id);
-  if (doe === 'verhaal') toonVerhaal(id);
   if (doe === 'midden') { midden = id; dlg.close(); teken(); scrollTo(0, 0); }
   if (doe === 'bewerk') bewerkPersoon(id);
   if (doe === 'ouder') bewerkPersoon(null, { kind: id, w: b.dataset.w });
@@ -219,31 +223,6 @@ dlg.addEventListener('click', e => {
 const plink = p => `<button class="link" data-doe="persoon" data-id="${esc(p.id)}">${esc(naam(p))}</button>${jaren(p) ? ` <span class="stil">${jaren(p)}</span>` : ''} ${merk(p)}`;
 const SOORT = { akte: 'Akte', familie: 'Familie', stamboom: 'Online stamboom', naslag: 'Naslagwerk' };
 const veiligeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
-
-/* ---------- verhalen ---------- */
-// Openbare verhalen horen bij de site. Privéverhalen komen uit de zip en blijven op dit apparaat.
-const verhalen = () => [...priveVerhalen.map(v => ({ ...v, prive: true })), ...(STAMBOOM.verhalen || [])];
-const alineas = t => String(t).split(/\n{2,}/);
-function toonVerhaal(id) {
-  const v = verhalen().find(x => x.id === id); if (!v) return;
-  const f = fotos.find(x => x.id === v.foto);
-  paneel(`<h2>${esc(v.titel)}</h2><p class="stil">${esc([v.jaren, v.prive && 'Privé, alleen op dit apparaat'].filter(Boolean).join('. '))}</p>
-    ${f ? `<button class="verhaalfoto" data-doe="foto" data-id="${esc(f.id)}"><img src="${esc(fotoUrl(f, 'blob'))}" alt="${esc(f.titel)}"></button><p class="stil">${esc([f.titel, f.jaar].filter(Boolean).join(', '))}</p>` : ''}
-    <div class="verhaal">${alineas(v.tekst).map(a => `<p>${esc(a)}</p>`).join('')}</div>
-    <h3>In dit verhaal</h3><ul>${(v.personen || []).map(i => P.get(i)).filter(Boolean).map(p => `<li>${plink(p)}</li>`).join('')}</ul>
-    <h3>Bronnen</h3><ul>${(v.bronnen || []).map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>`);
-}
-function tekenVerhalen() {
-  const kaart = v => `<li><button data-id="${esc(v.id)}"><b>${esc(v.titel)}</b><span>${esc(v.jaren)}</span><p>${esc(alineas(v.tekst)[0])}</p></button></li>`;
-  const eigenV = verhalen().filter(v => v.prive), rest = verhalen().filter(v => !v.prive);
-  $('#tab-verhalen').innerHTML = `<h2>Verhalen</h2>${eigenV.length ? `<h3>Alleen voor de familie</h3><p class="stil">Deze verhalen staan alleen op dit apparaat, niet op internet.</p><ul class="verhalen">${eigenV.map(kaart).join('')}</ul><h3>Voor iedereen</h3>` : ''}<ul class="verhalen">${rest.map(kaart).join('')}</ul>`;
-}
-// Een door de browser bewaarde oudere pagina kent dit onderdeel nog niet. Maak het dan zelf.
-if (!$('#tab-verhalen')) {
-  $('#tab-fotos').insertAdjacentHTML('beforebegin', '<section id="tab-verhalen" hidden></section>');
-  $('nav [data-tab=fotos]').insertAdjacentHTML('beforebegin', '<button data-tab="verhalen">Verhalen</button>');
-}
-$('#tab-verhalen').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) toonVerhaal(b.dataset.id); });
 
 function toonPersoon(id) {
   const p = P.get(id); if (!p) return;
@@ -262,90 +241,9 @@ function toonPersoon(id) {
       ${va ? '' : `<button data-doe="ouder" data-w="vader" data-id="${esc(id)}">Vader toevoegen</button>`}${mo ? '' : `<button data-doe="ouder" data-w="moeder" data-id="${esc(id)}">Moeder toevoegen</button>`}<button data-doe="kindvan" data-id="${esc(id)}">Kind toevoegen</button></div>
     ${kinderen(p).length ? `<h3>Kinderen</h3><ul>${lijst(kinderen(p))}</ul>` : ''}
     ${broers.length ? `<h3>Broers en zussen</h3><ul>${lijst(broers)}</ul>` : ''}
-    ${verhalen().some(v => v.personen.includes(id)) ? `<h3>Verhalen</h3><ul>${verhalen().filter(v => v.personen.includes(id)).map(v => `<li><button class="link" data-doe="verhaal" data-id="${esc(v.id)}">${esc(v.titel)}</button></li>`).join('')}</ul>` : ''}
+    ${verhalenVan(id).length ? `<h3>Verhalen</h3><ul>${verhalenVan(id).map(v => { const t = v.tijdlijn.find(x => (x.personen || []).includes(id)); return `<li><a href="#verhaal-${esc(v.id)}" data-sluit>${esc(v.titel)}</a>${t ? ` <span class="stil">of</span> <a href="#verhaal-${esc(v.id)}:${esc(t.id)}" data-sluit>op de tijdlijn: ${esc(t.datum)}</a>` : ''}</li>`; }).join('')}</ul>` : ''}
     ${zelf.length ? `<h3>Foto's</h3><div class="mini">${zelf.map(f => `<button data-doe="foto" data-id="${esc(f.id)}"><img src="${fotoUrl(f, 'klein')}" alt="${esc(f.titel || f.bestand)}"></button>`).join('')}</div>` : ''}
     ${(p.bronnen || []).length ? `<h3>Bronnen</h3><ul>${p.bronnen.map(b => `<li><b>${SOORT[b.soort] || 'Bron'}:</b> ${veiligeUrl(b.url) ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.tekst)}</a>` : esc(b.tekst)}</li>`).join('')}</ul>` : '<p class="stil">Nog geen bron vermeld.</p>'}`);
-}
-
-/* ---------- kaart ---------- */
-const plaatsVan = t => t ? KAART.plaatsen.find(p => new RegExp(p.zoek).test(t)) : null;
-function plaatsen() {
-  const uit = new Map(), kant = kanten();
-  const erbij = (t, p, wat) => {
-    if (!t) return;
-    const d = plaatsVan(t) || { naam: t, ver: true, tekst: 'Deze plaats staat nog niet op de kaart.' };
-    if (!uit.has(d.naam)) uit.set(d.naam, { ...d, wie: new Map(), kanten: new Set(), jaren: [] });
-    const u = uit.get(d.naam), j = jaar(wat[1]);
-    if (!u.wie.has(p.id)) u.wie.set(p.id, []);
-    u.wie.get(p.id).push(`${wat[0]}${j ? ' ' + (/ca/.test(wat[1]) ? 'ca. ' : '') + j : ''}`); if (j) u.jaren.push(+j);
-    (kant.get(p.id) || []).forEach(k => u.kanten.add(k));
-  };
-  for (const p of P.values()) {
-    if (p.afgeschermd) continue;
-    erbij(p.gebplaats, p, ['geboren', p.geb]);
-    for (const [q, h] of partners(p)) if (h.plaats) erbij(h.plaats, p, ['getrouwd', h.datum]);
-    erbij(p.ovlplaats, p, ['overleden', p.ovl]);
-  }
-  return uit;
-}
-const mensen = n => `${n} ${n === 1 ? 'persoon' : 'personen'}`;
-const periode = u => u.jaren.length ? (Math.min(...u.jaren) === Math.max(...u.jaren) ? String(u.jaren[0]) : `${Math.min(...u.jaren)}–${Math.max(...u.jaren)}`) : '';
-const kantKlas = u => u.kanten.has('v') && u.kanten.has('m') ? 'beide' : u.kanten.has('m') ? 'm' : u.kanten.has('v') ? 'v' : 'geen';
-const STREEK = { x: 2030, y: -5290, b: 460, h: 285 };
-let plekken = new Map();
-function tekenKaart() {
-  if (!window.KAART || !$('#tab-kaart')) return;
-  plekken = plaatsen();
-  const op = [...plekken.values()].filter(u => !u.ver).sort((a, b) => b.wie.size - a.wie.size);
-  const inStreek = u => u.x > STREEK.x && u.x < STREEK.x + STREEK.b && u.y > STREEK.y && u.y < STREEK.y + STREEK.h;
-  const land = `<g class="land">${KAART.vlakken.map(d => `<path d="${d}"/>`).join('')}</g>`;
-  const punt = s => u => {
-    const r = (4.5 + 1.7 * Math.sqrt(u.wie.size)) * s, a = r + 5 * s;
-    const [dx, dy, anker] = { r: [a, 5 * s, 'start'], l: [-a, 5 * s, 'end'], boven: [0, -a - 2 * s, 'middle'], onder: [0, a + 13 * s, 'middle'] }[u.label];
-    return `<g class="punt ${kantKlas(u)}" data-plek="${esc(u.naam)}" tabindex="0" role="button" aria-label="${esc(`${u.naam}, ${mensen(u.wie.size)}`)}"><circle class="raak" cx="${u.x}" cy="${u.y}" r="${Math.max(r, 9 * s)}"/><circle cx="${u.x}" cy="${u.y}" r="${r}"/><text x="${u.x + dx}" y="${u.y + dy}" text-anchor="${anker}" font-size="${17 * s}" stroke-width="${4 * s}">${esc(u.naam)}</text></g>`;
-  };
-  const dichtbij = op.filter(inStreek), samen = new Set(dichtbij.flatMap(u => [...u.wie.keys()])).size;
-  const knop = u => `<li><button data-plek="${esc(u.naam)}"><b>${esc(u.naam)}</b> <span class="stil">${mensen(u.wie.size)}</span></button></li>`;
-  const ver = [...plekken.values()].filter(u => u.ver);
-  $('#tab-kaart').innerHTML = `<h2>Waar woonde de familie?</h2><p>Een punt is een plaats waar iemand werd geboren, trouwde of overleed. Hoe groter het punt, hoe meer mensen. Tik of klik erop om te zien wie dat waren.</p>
-    <ul class="uitleg"><li><i class="stip v"></i>${esc(kantnaam('v'))}, de kant van vader</li><li><i class="stip m"></i>${esc(kantnaam('m'))}, de kant van moeder</li></ul>
-    <div class="kaarten"><figure><svg id="kaartNL" viewBox="100 -6220 2720 3180" role="group" aria-label="Kaart van Nederland">${land}
-      <g class="streek" data-streek tabindex="0" role="button" aria-label="Streek rond Dedemsvaart, ${mensen(samen)}"><rect x="${STREEK.x}" y="${STREEK.y}" width="${STREEK.b}" height="${STREEK.h}"/><text x="${STREEK.x + STREEK.b / 2}" y="${STREEK.y + 125}" font-size="68">Dedemsvaart</text><text x="${STREEK.x + STREEK.b / 2}" y="${STREEK.y + 200}" font-size="68">e.o.</text></g>
-      ${op.filter(u => !inStreek(u)).map(punt(4.2)).join('')}</svg><figcaption>Nederland. Het oranje kader is op de tweede kaart uitvergroot.</figcaption></figure>
-    <figure id="kaartStreek" tabindex="-1"><svg viewBox="${STREEK.x} ${STREEK.y} ${STREEK.b} ${STREEK.h}" role="group" aria-label="Streek rond Dedemsvaart">${land}${dichtbij.map(punt(.78)).join('')}</svg><figcaption>De streek rond Dedemsvaart, met ${mensen(samen)}</figcaption>
-      ${ver.length ? `<h3>Buiten de kaart</h3><ul class="plekken">${ver.map(knop).join('')}</ul>` : ''}</figure></div>
-    <h3>Alle plaatsen</h3><ul class="plekken">${op.map(knop).join('')}</ul>
-    <p class="stil">Mensen zonder bekende plaats en afgeschermde familieleden staan er niet op. Kaart: CBS en Kadaster via PDOK, bewerkt door cartomap. Plaatsen: GeoNames en Wikipedia.</p><div id="tip" role="tooltip" hidden></div>`;
-}
-function toonPlek(n) {
-  const u = plekken.get(n); if (!u) return;
-  const v = verhalen().find(x => x.id === u.verhaal), wie = [...u.wie].map(([id, w]) => [P.get(id), w]).sort((a, b) => (jaar(a[0].geb) || '9999').localeCompare(jaar(b[0].geb) || '9999'));
-  paneel(`<h2>${esc(u.naam)}</h2><p class="stil">${esc([mensen(wie.length), periode(u)].filter(Boolean).join(', '))}</p><p>${esc(u.tekst)}</p>
-    ${v ? `<h3>Verhaal</h3><p><button class="link" data-doe="verhaal" data-id="${esc(v.id)}">${esc(v.titel)}</button></p>` : ''}
-    <h3>Wie</h3><ul>${wie.map(([p, w]) => `<li>${plink(p)}<br><span class="stil">${esc(w.join(', '))}</span></li>`).join('')}</ul>`);
-}
-if (window.KAART && $('#tab-kaart')) { // een oudere, door de browser bewaarde pagina heeft nog geen kaart
-  const vak = $('#tab-kaart'), weg = () => { const t = $('#tip'); if (t) t.hidden = true; };
-  const kies = e => {
-    const b = e.target.closest('[data-plek]'); weg();
-    if (b) toonPlek(b.dataset.plek); else if (e.target.closest('[data-streek]')) { $('#kaartStreek').scrollIntoView({ block: 'center' }); $('#kaartStreek').focus({ preventScroll: true }); }
-  };
-  const tip = e => {
-    const g = e.target.closest('svg [data-plek], [data-streek]'), t = $('#tip'); if (!g || !t) return weg();
-    const u = plekken.get(g.dataset.plek);
-    t.innerHTML = u ? `<b>${esc(u.naam)}</b><span>${esc([mensen(u.wie.size), periode(u)].filter(Boolean).join(', '))}</span><p>${esc(u.tekst)}</p><span>${esc([...new Set([...u.wie.keys()].map(i => P.get(i).achternaam).filter(Boolean))].slice(0, 6).join(', '))}</span>` : '<b>Streek rond Dedemsvaart</b><p>Klik voor de uitvergroting.</p>';
-    t.hidden = false;
-    const r = (g.querySelector('circle:not(.raak), rect')).getBoundingClientRect(), b = t.getBoundingClientRect();
-    t.style.left = Math.max(8, Math.min(innerWidth - b.width - 8, r.left + r.width / 2 - b.width / 2)) + 'px';
-    t.style.top = (r.top - b.height - 10 > 0 ? r.top - b.height - 10 : r.bottom + 10) + 'px';
-  };
-  vak.addEventListener('click', kies);
-  vak.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('svg g')) { e.preventDefault(); kies(e); } if (e.key === 'Escape') weg(); });
-  vak.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') tip(e); });
-  vak.addEventListener('pointerleave', weg);
-  vak.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) tip(e); });
-  vak.addEventListener('focusout', weg);
-  addEventListener('scroll', weg, { passive: true });
 }
 
 /* ---------- persoon bewerken ---------- */
@@ -491,7 +389,7 @@ $('#bewaar').onclick = async e => {
   e.target.disabled = true;
   try {
     const mijn = eigenFotos(), lijst = mijn.map(({ blob, klein, ...f }) => ({ ...f, type: blob.type, pad: `fotos/${f.id}-${f.bestand.replace(/[^\w.\-]+/g, '_')}` }));
-    const j = { type: 'stamboom-pot', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, verhalen: priveVerhalen, fotos: lijst };
+    const j = { type: 'stamboom-pot', versie: 1, uitgave: uitgave(), stam: stamouder, begin, gemaakt: vandaag(), personen: [...eigen.values()], taken, fotos: lijst, verhalen: eigenVerhalen() };
     bewaarBestand(await Zip.maak([{ naam: 'archief.json', blob: new Blob([JSON.stringify(j, null, 1)]) }, ...lijst.map((f, i) => ({ naam: f.pad, blob: mijn[i].blob }))]), `stamboom-pot-${vandaag()}.zip`);
   } catch (x) { alert(x.message); }
   e.target.disabled = false;
@@ -507,17 +405,17 @@ $('#open').onchange = $('#openBegin').onchange = async e => {
     if (dubbel && !confirm(`${dubbel} personen staan al op dit apparaat. Vervangen door de versie uit het bestand?`)) return;
     const fs = []; let mis = 0;
     for (const { pad, type, ...x } of j.fotos || []) { const b = zip?.get(pad); if (!b) { mis++; continue; } const blob = new Blob([await b.arrayBuffer()], { type }); fs.push({ ...x, blob, klein: await verklein(blob) }); }
-    if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('verhalen', j.verhalen || []) && await bewaar('fotos', fs))) return;
-    try { localStorage.potUitgave = j.uitgave || ''; if (j.stam) localStorage.potStam = j.stam; if (j.begin) localStorage.potBegin = j.begin; } catch {}
+    if (!(await bewaar('personen', ps) && await bewaar('taken', j.taken || []) && await bewaar('fotos', fs))) return;
+    try { localStorage.potUitgave = j.uitgave || ''; if (j.stam) localStorage.potStam = j.stam; if (j.begin) localStorage.potBegin = j.begin; if ((j.verhalen || []).length) localStorage.potVerhalen = JSON.stringify(j.verhalen); else localStorage.removeItem('potVerhalen'); } catch {}
     if (j.begin) begin = midden = j.begin;
     if (j.stam) stamouder = j.stam;
-    await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's, ${(j.verhalen || []).length} verhalen en ${(j.taken || []).length} zoekvragen.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
+    await laad(); teken(); meld(`Geopend: ${ps.length} personen, ${fs.length} foto's en ${(j.taken || []).length} zoekvragen${(j.verhalen || []).length ? `, met ${j.verhalen.length} verhalen` : ''}.${mis ? ` ${mis} foto's ontbraken in de zip.` : ''}`);
     if (location.hash === '#begin') { location.hash = 'families'; scrollTo(0, 0); }
   } catch (x) { alert(x.message); }
 };
 $('#wis').onclick = async () => {
   if (!confirm('Alle eigen gegevens en foto\'s van dit apparaat wissen? Dit kan niet ongedaan worden gemaakt. Heb je een zip opgeslagen?')) return;
-  await Promise.all(['personen', 'fotos', 'taken', 'verhalen'].map(v => DB.leeg(v))); try { ['potUitgave', 'potStam', 'potBegin'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k32'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
+  await Promise.all(['personen', 'fotos', 'taken'].map(v => DB.leeg(v))); try { ['potUitgave', 'potStam', 'potBegin', 'potVerhalen'].forEach(k => localStorage.removeItem(k)); } catch {} begin = midden = STAMBOOM.start; stamouder = 'k32'; await laad(); teken(); meld('Alles van dit apparaat is gewist.');
 };
 $('#gedcom').onclick = () => {
   const M = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
@@ -550,9 +448,133 @@ function teken() {
   $('#waaierTitel').textContent = m.afgeschermd ? 'Voorouders' : `Voorouders van ${naam(m)}`;
   $('#terug').hidden = midden === begin;
   $('#namen').innerHTML = [...P.values()].filter(p => !p.afgeschermd).map(p => `<option value="${esc(naam(p) + (jaren(p) ? ` (${jaren(p)})` : ''))}">`).join('');
-  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenVerhalen(); tekenKaart(); tekenFotos(); tekenZoek(); stand();
+  tekenWaaier(); tekenLijnen(); tekenFamilies(); tekenLijst(); tekenFotos(); tekenZoek(); stand();
 }
+/* ---------- verhalen ---------- */
+// Openbare verhalen staan in data/verhalen.js. Privéverhalen komen uit een zip en blijven in deze browser.
+let VH = window.VERHALEN || [];
+const eigenVerhalen = () => { try { return JSON.parse(localStorage.potVerhalen || '[]').filter(v => v.delen && v.tijdlijn); } catch { return []; } };
+function zetVerhalen() { const e = eigenVerhalen(); VH = [...(window.VERHALEN || []).filter(v => !e.some(x => x.id === v.id)), ...e.map(v => ({ ...v, prive: true }))]; }
+let verhaalUrls = [];
+// Een foto-id wijst naar een openbare foto of naar een foto uit de zip op dit apparaat.
+function beeldVan(id) {
+  if (!id || /[/.]/.test(id)) return id ? { src: id } : null;
+  const o = (STAMBOOM.fotos || []).find(x => x.id === id); if (o) return { src: o.url, alt: o.titel, bron: o.bron, url: o.bronurl || '' };
+  const f = fotos.find(x => x.id === id && x.blob); if (!f) return null;
+  const u = URL.createObjectURL(f.blob); verhaalUrls.push(u); return { src: u, alt: f.titel, bron: f.bron, url: '' };
+}
+const verhalenVan = id => VH.filter(v => v.personen.includes(id) || v.tijdlijn.some(t => (t.personen || []).includes(id)));
+// [[k14|tekst]] wordt een knop naar die persoon, [[#1923|tekst]] een sprong naar de tijdlijn.
+const vtekst = t => esc(t).replace(/\[\[([#@]?)([^|\]]+)\|([^\]]+)\]\]/g, (_, h, d, w) => h === '#' ? `<a href="#" data-tl="${d}">${w}</a>` : h === '@' ? `<a href="#verhaal-${d}">${w}</a>` : P.get(d) && !P.get(d).afgeschermd ? `<button class="link" data-persoon="${d}">${w}</button>` : w);
+const vfoto = f => { if (f.id) { const o = beeldVan(f.id); if (!o) return ''; f = { ...o, ...f }; } return `<figure class="vfoto"><img src="${esc(f.src)}" alt="${esc(f.alt)}"><figcaption>${esc(f.bij)} <span class="stil">${esc(f.bron)}. ${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">Origineel</a>` : ''}</span></figcaption></figure>`; };
+function tekenVerhalen(id, tl) {
+  verhaalUrls.forEach(URL.revokeObjectURL); verhaalUrls = [];
+  const v = VH.find(x => x.id === id), el = $('#tab-verhalen');
+  if (!v) {
+    el.innerHTML = `<h2>Verhalen</h2><p>Verhalen over het leven van de voorouders: hun werk, hun reizen en hun tijd.</p><div class="vlijst">${VH.map(x => `<a class="vkaart" href="#verhaal-${esc(x.id)}"><img src="${esc(beeldVan(x.beeld)?.src || '')}" alt=""><span><b>${esc(x.titel)}</b><br>${esc(x.ondertitel)}${x.prive ? '<br><em class="prive">Alleen in jouw archief</em>' : ''}</span></a>`).join('')}</div>`;
+    return;
+  }
+  el.innerHTML = `<article class="verhaal"><p><a href="#verhalen">Alle verhalen</a></p><h2>${esc(v.titel)}</h2><p class="stil">${esc(v.ondertitel)}. <a href="#" data-tl="">Naar de tijdlijn</a></p>${v.prive ? '<p class="prive">Dit verhaal komt uit jouw zip en staat niet op de openbare site.</p>' : ''}
+    <p>Over: ${v.personen.map(i => P.get(i)).filter(p => p && !p.afgeschermd).map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(', ')}</p>
+    ${v.delen.map(d => `${d.kop ? `<h3>${esc(d.kop)}</h3>` : ''}${(d.tekst || []).map(t => `<p>${vtekst(t)}</p>`).join('')}${d.lijst ? `<ul>${d.lijst.map(l => `<li>${l}</li>`).join('')}</ul>` : ''}${d.foto ? vfoto(d.foto) : ''}`).join('')}
+    <h3 id="tijdlijn">Tijdlijn</h3><ol class="tijdlijn">${v.tijdlijn.map(t => `<li id="tl-${esc(t.id)}"><b>${esc(t.datum)}</b><span>${esc(t.tekst)}${(t.personen || []).map(i => P.get(i)).filter(p => p && !p.afgeschermd).map(p => `<button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>`).join(', ').replace(/^(?=.)/, '<br>')}</span></li>`).join('')}</ol>
+    <h3>Bronnen</h3><ul>${v.bronnen.map(([t, u]) => `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)}</li>`).join('')}</ul></article>`;
+  springTl(tl);
+}
+function springTl(tl) {
+  if (tl === undefined) return scrollTo(0, 0);
+  const doel = document.getElementById(tl ? 'tl-' + tl : 'tijdlijn') || $('#tijdlijn');
+  document.querySelectorAll('.tijdlijn .nu').forEach(x => x.classList.remove('nu'));
+  if (tl) doel.classList.add('nu');
+  doel.scrollIntoView({ block: 'center' });
+}
+$('#tab-verhalen').addEventListener('click', e => {
+  const p = e.target.closest('[data-persoon]'), t = e.target.closest('[data-tl]');
+  if (p) toonPersoon(p.dataset.persoon);
+  if (t) { e.preventDefault(); springTl(t.dataset.tl); }
+});
+
+
+/* ---------- landkaart ---------- */
+const PL = window.PLAATSEN || {}, PLAATSNAAM = window.PLAATSNAAM || {}, PLAATSUITLEG = window.PLAATSUITLEG || {};
+// Plekken die niet als geboorte-, trouw- of sterfplaats in de gegevens staan, maar wel in de verhalen.
+const EXTRA = [];
+function plaatsSleutel(t) {
+  let s = String(t || '').toLowerCase().replace(/^waarschijnlijk\s+/, '').trim();
+  if (PL[s]) return s;
+  s = s.replace(/\s*\(.*?\)\s*/g, ' ').trim().split(',')[0].trim();
+  const vast = { dedemsvaart: 'avereest', 'stad ommen': 'ommen', 'ambt ommen': 'ommen', 'ambt hardenberg': 'hardenberg' };
+  s = vast[s] || s;
+  return PL[s] ? s : null;
+}
+function plekken() {
+  const uit = new Map(), los = new Map(), zet = (plaats, p, wat) => {
+    if (!plaats || !p || p.afgeschermd) return;
+    const k = plaatsSleutel(plaats), m = k ? uit : los, sl = k || plaats;
+    if (!m.has(sl)) m.set(sl, { naam: PLAATSNAAM[sl] || plaats.replace(/\s*\(.*?\)/g, '').split(',')[0], regels: [] });
+    m.get(sl).regels.push({ p, wat });
+  };
+  for (const p of P.values()) {
+    zet(p.gebplaats, p, `geboren${jaar(p.geb) ? ' ' + jaar(p.geb) : ''}`);
+    zet(p.ovlplaats, p, `overleden${jaar(p.ovl) ? ' ' + jaar(p.ovl) : ''}`);
+    for (const h of p.huwelijken || []) zet(h.plaats, p, `getrouwd${jaar(h.datum) ? ' ' + jaar(h.datum) : ''}${P.get(h.partner) && !P.get(h.partner).afgeschermd ? ' met ' + naam(P.get(h.partner)) : ''}`);
+  }
+  for (const [k, n, wat, ids, v] of EXTRA) { const ps = ids.map(i => P.get(i)).filter(p => p && !p.afgeschermd); if (!ps.length) continue; if (!uit.has(k)) uit.set(k, { naam: n, regels: [] }); const o = uit.get(k); o.uitleg = wat; o.verhaal = v; ps.forEach(p => o.regels.push({ p, wat: '' })); }
+  for (const [k, o] of uit) if (PLAATSUITLEG[k]) [o.uitleg, o.verhaal] = PLAATSUITLEG[k];
+  return { uit, los };
+}
+let kaartObj = null, kaartLaag = null, leafletBezig = null;
+function laadLeaflet() {
+  if (window.L) return Promise.resolve();
+  return leafletBezig ??= new Promise((ok, fout) => {
+    const c = document.createElement('link'); c.rel = 'stylesheet'; c.href = 'lib/leaflet/leaflet.css'; document.head.append(c);
+    const s = document.createElement('script'); s.src = 'lib/leaflet/leaflet.js'; s.onload = ok; s.onerror = fout; document.head.append(s);
+  });
+}
+const KANTKLEUR = { v: '#f08a1c', m: '#6a58b5', vm: '#2f8f7a', '': '#8a82a6' };
+function popupHtml(o) {
+  const per = new Map(); o.regels.forEach(r => { if (!per.has(r.p.id)) per.set(r.p.id, { p: r.p, wat: [] }); if (r.wat) per.get(r.p.id).wat.push(r.wat); });
+  return `<b class="kplek">${esc(o.naam)}</b>${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<ul class="kmensen">${[...per.values()].map(({ p, wat }) => `<li><button class="link" data-persoon="${esc(p.id)}">${esc(naam(p))}</button>${wat.length ? ` <span class="stil">${esc(wat.join(', '))}</span>` : ''}</li>`).join('')}</ul>${o.verhaal && VH.some(v => v.id === o.verhaal) ? `<p><a href="#verhaal-${esc(o.verhaal)}">Lees het verhaal</a></p>` : ''}`;
+}
+function tipHtml(o) {
+  const ps = [...new Map(o.regels.map(r => [r.p.id, r.p])).values()], j = o.regels.map(r => +jaar(r.wat)).filter(Boolean), van = Math.min(...j), tot = Math.max(...j);
+  const namen = [...new Set(ps.map(p => p.achternaam).filter(Boolean))];
+  return `<b class="kplek">${esc(o.naam)}</b><br>${ps.length} ${ps.length === 1 ? 'persoon' : 'personen'}${j.length ? `, ${van === tot ? van : `${van} tot ${tot}`}` : ''}${o.uitleg ? `<p>${esc(o.uitleg)}.</p>` : ''}<span class="stil">${esc(namen.slice(0, 6).join(', '))}${namen.length > 6 ? ' en anderen' : ''}</span>`;
+}
+async function tekenKaart() {
+  const el = $('#tab-kaart'), { uit, los } = plekken(), kant = kanten(), filter = el.querySelector('#kaartFilter')?.value || '';
+  const kantVan = o => { const d = new Set(o.regels.flatMap(r => [...(kant.get(r.p.id) || [])])); return (d.has('v') ? 'v' : '') + (d.has('m') ? 'm' : ''); };
+  const lijst = [...uit.values()].filter(o => !filter || kantVan(o).includes(filter)).sort((a, b) => b.regels.length - a.regels.length);
+  el.innerHTML = `<div class="balk"><h2>Kaart</h2><select id="kaartFilter" aria-label="Toon plaatsen van"><option value="">Alle plaatsen</option><option value="v"${filter === 'v' ? ' selected' : ''}>Kant van ${esc(kantnaam('v'))}</option><option value="m"${filter === 'm' ? ' selected' : ''}>Kant van ${esc(kantnaam('m'))}</option></select></div>
+    <p class="stil">Waar de familie werd geboren, trouwde en overleed. Een grotere stip betekent meer gebeurtenissen. Houd de muis op een stip voor uitleg, of klik erop voor de namen.</p>
+    <div id="kaartvak"><p class="stil">De kaart wordt geladen...</p></div>
+    <ul class="uitleg"><li><i style="background:${KANTKLEUR.v}"></i>Kant van ${esc(kantnaam('v'))}</li><li><i style="background:${KANTKLEUR.m}"></i>Kant van ${esc(kantnaam('m'))}</li><li><i style="background:${KANTKLEUR.vm}"></i>Beide kanten</li><li><i style="background:${KANTKLEUR['']}"></i>Aangetrouwd of nog niet ingedeeld</li></ul>
+    <h3>Alle plaatsen</h3><ul class="plaatslijst">${lijst.map(o => `<li><button class="link" data-plek="${esc(o.naam)}">${esc(o.naam)}</button> <span class="stil">${o.regels.length}</span></li>`).join('')}</ul>
+    ${los.size ? `<p class="stil">Nog niet op de kaart: ${[...los.values()].map(o => esc(o.naam)).join(', ')}.</p>` : ''}`;
+  el.querySelector('#kaartFilter').onchange = tekenKaart;
+  try { await laadLeaflet(); } catch { $('#kaartvak').innerHTML = '<p class="stil">De kaart kon niet worden geladen. Is er internet? De plaatsen staan hieronder.</p>'; return; }
+  kaartObj?.remove(); $('#kaartvak').innerHTML = '';
+  kaartObj = L.map('kaartvak', { scrollWheelZoom: false }); L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(kaartObj);
+  kaartObj.on('popupopen', e => e.popup.getElement().addEventListener('click', x => { const b = x.target.closest('[data-persoon]'); if (b) toonPersoon(b.dataset.persoon); }));
+  const stippen = [];
+  for (const [k, o] of [...uit].sort((a, b) => b[1].regels.length - a[1].regels.length)) { // grote stippen onderop
+    if (!lijst.includes(o)) continue;
+    const m = L.circleMarker(PL[k], { radius: Math.min(22, 6 + Math.sqrt(o.regels.length) * 3), color: '#241c3b', weight: 1.5, fillColor: KANTKLEUR[kantVan(o)], fillOpacity: .85 }).bindPopup(popupHtml(o), { maxWidth: 320 }).bindTooltip(tipHtml(o), { className: 'ktip', direction: 'top' }).on('popupopen', e => e.target.closeTooltip());
+    m.addTo(kaartObj); m.plek = o.naam; stippen.push(m);
+  }
+  kaartLaag = stippen;
+  if (stippen.length) kaartObj.fitBounds(L.featureGroup(stippen.filter(m => m.getLatLng().lng > -30).length ? stippen.filter(m => m.getLatLng().lng > -30) : stippen).getBounds().pad(.1)); else kaartObj.setView([52.1, 5.2], 7); // de plaatsen in Amerika staan er ook op, maar buiten het eerste beeld
+}
+$('#tab-kaart').addEventListener('click', e => {
+  const p = e.target.closest('[data-persoon]'), pl = e.target.closest('[data-plek]');
+  if (p) toonPersoon(p.dataset.persoon);
+  if (pl && kaartLaag) { const m = kaartLaag.find(x => x.plek === pl.dataset.plek); if (m) { $('#kaartvak').scrollIntoView({ block: 'center' }); kaartObj.setView(m.getLatLng(), 10); m.openPopup(); } }
+});
+
 function tab(n) {
+  const m = n.match(/^verhaal-([\w-]+)(?::([\w-]+))?$/);
+  if (n === 'verhalen' || m) { tekenVerhalen(m?.[1], m?.[2]); n = 'verhalen'; }
+  if (n === 'kaart') setTimeout(tekenKaart);
   if (!document.getElementById('tab-' + n)) n = 'waaier';
   document.querySelectorAll('main>section').forEach(s => s.hidden = s.id !== 'tab-' + n);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tab === n ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
