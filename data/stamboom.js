@@ -1,7 +1,7 @@
 // Openbare gegevens: alleen mensen die zijn overleden of ruim 100 jaar geleden zijn geboren.
 // De rest staat hier als "afgeschermd". Hun namen staan alleen in het privébestand, dat nooit in deze repo hoort.
 window.STAMBOOM = {
- "uitgave": "2026-12-22e",
+ "uitgave": "2026-12-23a",
  "start": "k1",
  "personen": [
   {
@@ -955,7 +955,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -1539,7 +1539,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -1572,7 +1572,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -1612,7 +1612,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -1641,7 +1641,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2281,7 +2281,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2308,7 +2308,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2342,7 +2342,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2363,7 +2363,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2399,7 +2399,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2434,7 +2434,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2476,7 +2476,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2504,7 +2504,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2600,7 +2600,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2622,7 +2622,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2651,7 +2651,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2673,7 +2673,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2695,7 +2695,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2707,7 +2707,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -2728,7 +2728,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k204",
@@ -2742,7 +2742,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k206",
@@ -2781,7 +2781,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2813,7 +2813,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2846,7 +2846,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -2873,7 +2873,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     },
     {
      "soort": "stamboom",
@@ -3094,7 +3094,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k384",
@@ -3123,7 +3123,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k386",
@@ -3142,7 +3142,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3154,7 +3154,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3179,7 +3179,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k408",
@@ -3194,7 +3194,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3212,7 +3212,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "koppeling": "k103"
@@ -3226,7 +3226,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "koppeling": "k103"
@@ -3244,7 +3244,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3256,7 +3256,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3275,7 +3275,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k424",
@@ -3292,7 +3292,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3315,7 +3315,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k428",
@@ -3332,7 +3332,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k430",
@@ -3358,7 +3358,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k432",
@@ -3377,7 +3377,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k434",
@@ -3403,7 +3403,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k436",
@@ -3422,7 +3422,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3439,7 +3439,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3451,7 +3451,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3473,7 +3473,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k444",
@@ -3487,7 +3487,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3517,7 +3517,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k768",
@@ -3541,7 +3541,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k770",
@@ -3567,7 +3567,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k772",
@@ -3586,7 +3586,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k774",
@@ -3613,7 +3613,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k816",
@@ -3632,7 +3632,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k818",
@@ -3658,7 +3658,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k848",
@@ -3677,7 +3677,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k850",
@@ -3697,7 +3697,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3710,7 +3710,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3728,7 +3728,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3740,7 +3740,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3764,7 +3764,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k864",
@@ -3783,7 +3783,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3800,7 +3800,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k868",
@@ -3814,7 +3814,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3837,7 +3837,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k872",
@@ -3856,7 +3856,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k874",
@@ -3880,7 +3880,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k888",
@@ -3897,7 +3897,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k890",
@@ -3929,7 +3929,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1536",
@@ -3953,7 +3953,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1538",
@@ -3979,7 +3979,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -3991,7 +3991,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4015,7 +4015,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1544",
@@ -4034,7 +4034,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4054,7 +4054,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1548",
@@ -4073,7 +4073,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1550",
@@ -4097,7 +4097,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1632",
@@ -4114,7 +4114,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1634",
@@ -4135,7 +4135,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4147,7 +4147,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4170,7 +4170,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1696",
@@ -4187,7 +4187,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1698",
@@ -4206,7 +4206,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4218,7 +4218,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4241,7 +4241,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1728"
@@ -4259,7 +4259,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1730",
@@ -4278,7 +4278,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4291,7 +4291,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4316,7 +4316,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1744",
@@ -4332,7 +4332,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1746",
@@ -4355,7 +4355,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4369,7 +4369,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4390,7 +4390,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1776",
@@ -4405,7 +4405,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k1778",
@@ -4424,7 +4424,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4436,7 +4436,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4466,7 +4466,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3072"
@@ -4488,7 +4488,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3074",
@@ -4507,7 +4507,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4519,7 +4519,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4540,7 +4540,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3088",
@@ -4557,7 +4557,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4576,7 +4576,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3096",
@@ -4590,7 +4590,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4612,7 +4612,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4626,7 +4626,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4651,7 +4651,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3264",
@@ -4668,7 +4668,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3266",
@@ -4687,7 +4687,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4700,7 +4700,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4722,7 +4722,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3392",
@@ -4737,7 +4737,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3394",
@@ -4756,7 +4756,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4769,7 +4769,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4782,7 +4782,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4802,7 +4802,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4817,7 +4817,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3462",
@@ -4847,7 +4847,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k3488",
@@ -4863,7 +4863,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4881,7 +4881,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4893,7 +4893,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4910,7 +4910,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4923,7 +4923,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4941,7 +4941,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4953,7 +4953,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4972,7 +4972,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -4993,7 +4993,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5007,7 +5007,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5027,7 +5027,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5039,7 +5039,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5063,7 +5063,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5080,7 +5080,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5105,7 +5105,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k6528",
@@ -5121,7 +5121,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k6530",
@@ -5143,7 +5143,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5155,7 +5155,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5173,7 +5173,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5185,7 +5185,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5202,7 +5202,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5214,7 +5214,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5234,7 +5234,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k6924"
@@ -5247,7 +5247,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5266,7 +5266,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k6976",
@@ -5281,7 +5281,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5309,7 +5309,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k13056",
@@ -5325,7 +5325,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k13058",
@@ -5347,7 +5347,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5359,7 +5359,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5375,7 +5375,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5393,7 +5393,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5409,7 +5409,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k13954",
@@ -5440,7 +5440,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k26112",
@@ -5456,7 +5456,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5473,7 +5473,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5485,7 +5485,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5513,7 +5513,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5530,7 +5530,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5562,7 +5562,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k52224",
@@ -5576,7 +5576,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5601,7 +5601,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5613,7 +5613,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ]
   },
@@ -5635,7 +5635,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k212",
@@ -5650,7 +5650,7 @@ window.STAMBOOM = {
    "bronnen": [
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k214",
@@ -5681,7 +5681,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k216",
@@ -5705,7 +5705,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k218",
@@ -5731,7 +5731,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k220",
@@ -5751,7 +5751,7 @@ window.STAMBOOM = {
     },
     {
      "soort": "papier",
-     "tekst": "Kwartierstaat Eland-Voogt door Johan Dijk, op papier bewaard door de familie"
+     "tekst": "Kwartierstaat Eland-Voogt, gemaakt door twee particuliere amateurgenealogen, op papier bewaard door de familie"
     }
    ],
    "vader": "k222",
